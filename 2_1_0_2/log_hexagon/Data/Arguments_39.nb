@@ -1,0 +1,71 @@
+Notebook[
+ {Cell[BoxData[RowBox[{"{", RowBox[{RowBox[{"\"FR\"", "[", "\"Fib\"", "]"}], 
+        ",", "z", ",", RowBox[{"{", RowBox[{"\"Knowns\"", "\[Rule]", 
+            RowBox[{"{", RowBox[{RowBox[{RowBox[{"\[ScriptCapitalF]", "[", 
+                    RowBox[{"1", ",", "1", ",", "1", ",", "1", ",", "1", ",", 
+                      "1"}], "]"}], "\[Rule]", "1"}], ",", RowBox[
+                 {RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"1", ",", "1", 
+                      ",", "2", ",", "2", ",", "1", ",", "2"}], "]"}], 
+                  "\[Rule]", "1"}], ",", RowBox[{RowBox[{"\[ScriptCapitalF]", 
+                    "[", RowBox[{"1", ",", "2", ",", "1", ",", "2", ",", "2", 
+                      ",", "2"}], "]"}], "\[Rule]", "1"}], ",", 
+                RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"1", ",", 
+                      "2", ",", "2", ",", "1", ",", "2", ",", "1"}], "]"}], 
+                  "\[Rule]", "1"}], ",", RowBox[{RowBox[{"\[ScriptCapitalF]", 
+                    "[", RowBox[{"1", ",", "2", ",", "2", ",", "2", ",", "2", 
+                      ",", "2"}], "]"}], "\[Rule]", "1"}], ",", 
+                RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                      "1", ",", "1", ",", "2", ",", "2", ",", "1"}], "]"}], 
+                  "\[Rule]", "1"}], ",", RowBox[{RowBox[{"\[ScriptCapitalF]", 
+                    "[", RowBox[{"2", ",", "1", ",", "2", ",", "1", ",", "2", 
+                      ",", "2"}], "]"}], "\[Rule]", "1"}], ",", 
+                RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                      "1", ",", "2", ",", "2", ",", "2", ",", "2"}], "]"}], 
+                  "\[Rule]", "1"}], ",", RowBox[{RowBox[{"\[ScriptCapitalF]", 
+                    "[", RowBox[{"2", ",", "2", ",", "1", ",", "1", ",", "1", 
+                      ",", "2"}], "]"}], "\[Rule]", "1"}], ",", 
+                RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                      "2", ",", "1", ",", "2", ",", "2", ",", "2"}], "]"}], 
+                  "\[Rule]", "1"}], ",", RowBox[{RowBox[{"\[ScriptCapitalF]", 
+                    "[", RowBox[{"2", ",", "2", ",", "2", ",", "1", ",", "2", 
+                      ",", "2"}], "]"}], "\[Rule]", "1"}], ",", 
+                RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                      "2", ",", "2", ",", "2", ",", "1", ",", "1"}], "]"}], 
+                  "\[Rule]", RowBox[{FractionBox["1", "2"], " ", RowBox[
+                     {"(", RowBox[{RowBox[{"-", "1"}], "+", SqrtBox["5"]}], 
+                      ")"}]}]}], ",", RowBox[{RowBox[{"\[ScriptCapitalF]", 
+                    "[", RowBox[{"2", ",", "2", ",", "2", ",", "2", ",", "1", 
+                      ",", "2"}], "]"}], "\[Rule]", TemplateBox[
+                   <|"icon" -> "Root", "small" -> InterpretationBox[StyleBox[
+                       TemplateBox[{"\"0.786\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                       ShowStringCharacters -> False], 
+                      0.78615137775742327530537068014382384717`15.95458977019\
+1003, Editable -> False], "approx" -> 0.7861513777574233, "interp" -> 
+                     InterpretationBox["", Root[-1 + #1^2 + #1^4 & , 2, 0]], 
+                    "head" -> "Root", "big" -> RowBox[{RowBox[{RowBox[
+                          {"-", "1"}], "+", SuperscriptBox["#1", "2"], "+", 
+                         SuperscriptBox["#1", "4"]}], "&"}], "degree" -> "4", 
+                    "shortDegree" -> "4", "number" -> 2|>, 
+                   "NumericalApproximationInterp"]}], ",", RowBox[
+                 {RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", 
+                      ",", "2", ",", "2", ",", "2", ",", "1"}], "]"}], 
+                  "\[Rule]", TemplateBox[<|"icon" -> "Root", "small" -> 
+                     InterpretationBox[StyleBox[TemplateBox[{"\"0.786\"", 
+                         DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                        "RowDefault"], ShowStringCharacters -> False], 
+                      0.78615137775742327530537068014382384717`15.95458977019\
+1003, Editable -> False], "approx" -> 0.7861513777574233, "interp" -> 
+                     InterpretationBox["", Root[-1 + #1^2 + #1^4 & , 2, 0]], 
+                    "head" -> "Root", "big" -> RowBox[{RowBox[{RowBox[
+                          {"-", "1"}], "+", SuperscriptBox["#1", "2"], "+", 
+                         SuperscriptBox["#1", "4"]}], "&"}], "degree" -> "4", 
+                    "shortDegree" -> "4", "number" -> 2|>, 
+                   "NumericalApproximationInterp"]}], ",", RowBox[
+                 {RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", 
+                      ",", "2", ",", "2", ",", "2", ",", "2"}], "]"}], 
+                  "\[Rule]", RowBox[{FractionBox["1", "2"], " ", RowBox[
+                     {"(", RowBox[{"1", "-", SqrtBox["5"]}], ")"}]}]}]}], 
+              "}"}]}], "}"}]}], "}"}]], "Input"]}]
