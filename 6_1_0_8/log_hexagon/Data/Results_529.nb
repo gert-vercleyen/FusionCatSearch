@@ -1,0 +1,2931 @@
+Notebook[{Cell[BoxData[InterpretationBox[DynamicModuleBox[
+      {Typeset`open = False}, TemplateBox[
+       {"List", StyleBox["\"Large amount of data\"", "IconizedCustomName", 
+         StripOnInput -> False], GridBox[
+         {{RowBox[{TagBox["\"Head: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["List", "IconizedItem"]}]}, 
+          {RowBox[{TagBox["\"Length: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["81", "IconizedItem"]}]}, 
+          {RowBox[{TagBox["\"Byte count: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["1729928", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+          "Column", GridBoxItemSize -> {"Columns" -> {{Automatic}}, 
+           "Rows" -> {{Automatic}}}], Dynamic[Typeset`open]}, 
+       "IconizedObject"]], {<|"Equations" -> {}, "Solution" -> 
+        Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> 1, \[ScriptCapitalR][6, 3, 5] -> 1, 
+          \[ScriptCapitalR][6, 4, 3] -> 1, \[ScriptCapitalR][6, 4, 5] -> 1, 
+          \[ScriptCapitalR][6, 5, 3] -> 1, \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 6, 1] -> 1, \[ScriptCapitalR][6, 6, 2] -> -1, 
+          \[ScriptCapitalR][6, 6, 6] -> 1}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> 1, \[ScriptCapitalR][3, 3, 2] -> -1, 
+          \[ScriptCapitalR][3, 3, 3] -> 1, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> 1, \[ScriptCapitalR][6, 3, 5] -> 1, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> 1, \[ScriptCapitalR][5, 5, 2] -> -1, 
+          \[ScriptCapitalR][5, 5, 5] -> 1, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> 1, \[ScriptCapitalR][6, 3, 5] -> 1, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> 1, \[ScriptCapitalR][6, 3, 5] -> 1, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> 1, \[ScriptCapitalR][6, 4, 5] -> 1, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 + I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> 1, \[ScriptCapitalR][3, 3, 2] -> -1, 
+          \[ScriptCapitalR][3, 3, 3] -> 1, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> 1, \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> 1, \[ScriptCapitalR][5, 5, 2] -> -1, 
+          \[ScriptCapitalR][5, 5, 5] -> 1, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> 1, \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 + I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> 1, \[ScriptCapitalR][3, 3, 2] -> -1, 
+          \[ScriptCapitalR][3, 3, 3] -> 1, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 1, 
+          \[ScriptCapitalR][3, 6, 5] -> 1, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> 1, \[ScriptCapitalR][3, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> 1, \[ScriptCapitalR][5, 5, 2] -> -1, 
+          \[ScriptCapitalR][5, 5, 5] -> 1, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> 1, \[ScriptCapitalR][6, 4, 5] -> 1, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> 1, \[ScriptCapitalR][6, 3, 5] -> 1, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 + I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> 1, \[ScriptCapitalR][3, 3, 2] -> -1, 
+          \[ScriptCapitalR][3, 3, 3] -> 1, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> 1, \[ScriptCapitalR][6, 3, 5] -> 1, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> 1, \[ScriptCapitalR][5, 5, 2] -> -1, 
+          \[ScriptCapitalR][5, 5, 5] -> 1, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> 1, \[ScriptCapitalR][6, 4, 5] -> 1, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 + I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> 1, \[ScriptCapitalR][3, 3, 2] -> -1, 
+          \[ScriptCapitalR][3, 3, 3] -> 1, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> 1, \[ScriptCapitalR][5, 5, 2] -> -1, 
+          \[ScriptCapitalR][5, 5, 5] -> 1, \[ScriptCapitalR][5, 6, 3] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> 1, \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> 1, \[ScriptCapitalR][6, 6, 2] -> -1, 
+          \[ScriptCapitalR][6, 6, 6] -> 1}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> 1, \[ScriptCapitalR][3, 3, 2] -> -1, 
+          \[ScriptCapitalR][3, 3, 3] -> 1, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> 1, \[ScriptCapitalR][6, 4, 5] -> 1, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> 1, \[ScriptCapitalR][5, 5, 2] -> -1, 
+          \[ScriptCapitalR][5, 5, 5] -> 1, \[ScriptCapitalR][5, 6, 3] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> 1, \[ScriptCapitalR][6, 4, 5] -> 1, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> 1, \[ScriptCapitalR][6, 4, 5] -> 1, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> 1, \[ScriptCapitalR][5, 5, 2] -> -1, 
+          \[ScriptCapitalR][5, 5, 5] -> 1, \[ScriptCapitalR][5, 6, 3] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> 1, \[ScriptCapitalR][6, 3, 5] -> 1, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 + I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> 1, \[ScriptCapitalR][3, 3, 2] -> -1, 
+          \[ScriptCapitalR][3, 3, 3] -> 1, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 1, 
+          \[ScriptCapitalR][6, 3, 5] -> 1, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> 1, \[ScriptCapitalR][5, 5, 2] -> -1, 
+          \[ScriptCapitalR][5, 5, 5] -> 1, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> 1, \[ScriptCapitalR][6, 3, 5] -> 1, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> 1, \[ScriptCapitalR][6, 6, 2] -> -1, 
+          \[ScriptCapitalR][6, 6, 6] -> 1}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> 1, \[ScriptCapitalR][3, 3, 2] -> -1, 
+          \[ScriptCapitalR][3, 3, 3] -> 1, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> 1, \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> 1, \[ScriptCapitalR][5, 5, 2] -> -1, 
+          \[ScriptCapitalR][5, 5, 5] -> 1, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> 1, \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> 1, \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 4] -> 1, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 1, 
+          \[ScriptCapitalR][3, 4, 6] -> 1, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> 1, \[ScriptCapitalR][4, 3, 6] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 1, 
+          \[ScriptCapitalR][6, 6, 2] -> -1, \[ScriptCapitalR][6, 6, 6] -> 
+           1}], "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 1, 
+          \[ScriptCapitalR][3, 3, 2] -> -1, \[ScriptCapitalR][3, 3, 3] -> 1, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 3] -> 1, \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 + I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> -1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 1, 
+          \[ScriptCapitalR][3, 5, 6] -> 1, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 1, 
+          \[ScriptCapitalR][5, 3, 6] -> 1, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 3] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> 1, \[ScriptCapitalR][3, 3, 2] -> -1, 
+          \[ScriptCapitalR][3, 3, 3] -> 1, \[ScriptCapitalR][3, 4, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> -1, 
+          \[ScriptCapitalR][4, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 4, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 4] -> 1, \[ScriptCapitalR][3, 5, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 4, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][4, 6, 3] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 4] -> 1, \[ScriptCapitalR][5, 3, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> -1, \[ScriptCapitalR][6, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 3] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 6] -> 
+           (-1 - I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> -1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 5] -> 1, \[ScriptCapitalR][3, 4, 6] -> 1, 
+          \[ScriptCapitalR][3, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> -1, \[ScriptCapitalR][4, 3, 5] -> 1, 
+          \[ScriptCapitalR][4, 3, 6] -> 1, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 4] -> 1, 
+          \[ScriptCapitalR][4, 5, 3] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 6, 3] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 3] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> -1, 
+          \[ScriptCapitalR][6, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 3] -> 1, \[ScriptCapitalR][6, 4, 5] -> 1, 
+          \[ScriptCapitalR][6, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 6] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>}, SelectWithContents -> True, 
+     Selectable -> False]], "Input"]}]
