@@ -1,0 +1,1859 @@
+Notebook[
+ {Cell[BoxData[RowBox[{"{", InterpretationBox[
+       RowBox[{TagBox["Dispatch", "SummaryHead"], "[", DynamicModuleBox[
+          {Typeset`open$$ = False, Typeset`embedState$$ = "Ready"}, 
+          TemplateBox[{PaneSelectorBox[{False -> GridBox[
+                {{PaneBox[ButtonBox[DynamicBox[FEPrivate`FrontEndResource[
+                      "FEBitmaps", "SummaryBoxOpener"]], ButtonFunction :> 
+                     (Typeset`open$$ = True), Appearance -> None, 
+                    BaseStyle -> {}, Evaluator -> Automatic, Method -> 
+                     "Preemptive"], Alignment -> {Center, Center}, 
+                   ImageSize -> Dynamic[{Automatic, 3.5*(CurrentValue[
+                         "FontCapHeight"]/AbsoluteCurrentValue[
+                         Magnification])}]], GraphicsBox[{GrayLevel[0.5], 
+                    PolygonBox[{{0.25, 0.5}, {0.05, 0.35}, {0.15, 0.35}, 
+                      {0.35, 0.5}, {0.15, 0.65}, {0.05, 0.65}}], PolygonBox[
+                     {{0.4, 0.5}, {0.2, 0.35}, {0.35, 0.35}, {0.55, 0.5}, 
+                      {0.35, 0.65}, {0.2, 0.65}}], PolygonBox[{{0.95, 0.5}, 
+                      {0.55, 0.1}, {0.6, 0.35}, {0.4, 0.35}, {0.6, 0.5}, 
+                      {0.4, 0.65}, {0.6, 0.65}, {0.55, 0.9}}]}, PlotRange -> 
+                    {{-0.05, 1.05}, {-0.05, 1.05}}, Background -> GrayLevel[
+                     0.93], FrameStyle -> Directive[Thickness[Tiny], 
+                     GrayLevel[0.7]], Axes -> False, AspectRatio -> 1, 
+                   ImageSize -> Dynamic[{Automatic, 3.5*(CurrentValue[
+                         "FontCapHeight"]/AbsoluteCurrentValue[
+                         Magnification])}], Frame -> True, FrameTicks -> 
+                    None, FrameStyle -> Directive[Opacity[0.5], Thickness[
+                      Tiny], RGBColor[0.368417, 0.506779, 0.709798]]], 
+                  GridBox[{{RowBox[{TagBox["\"Length: \"", 
+                        "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                       TagBox["875", "SummaryItem"]}]}}, GridBoxAlignment -> 
+                    {"Columns" -> {{Left}}, "Rows" -> {{Automatic}}}, 
+                   AutoDelete -> False, GridBoxItemSize -> {"Columns" -> 
+                      {{Automatic}}, "Rows" -> {{Automatic}}}, 
+                   GridBoxSpacings -> {"Columns" -> {{2}}, "Rows" -> 
+                      {{Automatic}}}, BaseStyle -> {ShowStringCharacters -> 
+                      False, NumberMarks -> False, PrintPrecision -> 3, 
+                     ShowSyntaxStyles -> False}]}}, GridBoxAlignment -> 
+                 {"Columns" -> {{Left}}, "Rows" -> {{Top}}}, AutoDelete -> 
+                 False, GridBoxItemSize -> {"Columns" -> {{Automatic}}, 
+                  "Rows" -> {{Automatic}}}, BaselinePosition -> {1, 1}], 
+              True -> GridBox[{{PaneBox[ButtonBox[DynamicBox[
+                     FEPrivate`FrontEndResource["FEBitmaps", 
+                      "SummaryBoxCloser"]], ButtonFunction :> 
+                     (Typeset`open$$ = False), Appearance -> None, 
+                    BaseStyle -> {}, Evaluator -> Automatic, Method -> 
+                     "Preemptive"], Alignment -> {Center, Center}, 
+                   ImageSize -> Dynamic[{Automatic, 3.5*(CurrentValue[
+                         "FontCapHeight"]/AbsoluteCurrentValue[
+                         Magnification])}]], GraphicsBox[{GrayLevel[0.5], 
+                    PolygonBox[{{0.25, 0.5}, {0.05, 0.35}, {0.15, 0.35}, 
+                      {0.35, 0.5}, {0.15, 0.65}, {0.05, 0.65}}], PolygonBox[
+                     {{0.4, 0.5}, {0.2, 0.35}, {0.35, 0.35}, {0.55, 0.5}, 
+                      {0.35, 0.65}, {0.2, 0.65}}], PolygonBox[{{0.95, 0.5}, 
+                      {0.55, 0.1}, {0.6, 0.35}, {0.4, 0.35}, {0.6, 0.5}, 
+                      {0.4, 0.65}, {0.6, 0.65}, {0.55, 0.9}}]}, PlotRange -> 
+                    {{-0.05, 1.05}, {-0.05, 1.05}}, Background -> GrayLevel[
+                     0.93], FrameStyle -> Directive[Thickness[Tiny], 
+                     GrayLevel[0.7]], Axes -> False, AspectRatio -> 1, 
+                   ImageSize -> Dynamic[{Automatic, 3.5*(CurrentValue[
+                         "FontCapHeight"]/AbsoluteCurrentValue[
+                         Magnification])}], Frame -> True, FrameTicks -> 
+                    None, FrameStyle -> Directive[Opacity[0.5], Thickness[
+                      Tiny], RGBColor[0.368417, 0.506779, 0.709798]]], 
+                  GridBox[{{RowBox[{TagBox["\"Length: \"", 
+                        "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                       TagBox["875", "SummaryItem"]}]}, {RowBox[
+                      {TagBox["\"Rules:\"", "SummaryItemAnnotation"], 
+                       "\[InvisibleSpace]", TagBox["\"\"", "SummaryItem"]}]}, 
+                    {TagBox[TagBox[GridBox[{{RowBox[{RowBox[
+                          {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", 
+                          ",", "2", ",", "2", ",", "1", ",", "1"}], "]"}], 
+                          "\[Rule]", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}]}, {RowBox[{RowBox[
+                          {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", 
+                          ",", "5", ",", "5", ",", "1", ",", "4"}], "]"}], 
+                          "\[Rule]", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "2", "]"}]}]}, {RowBox[{RowBox[
+                          {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", 
+                          ",", "2", ",", "3", ",", "3", ",", "3"}], "]"}], 
+                          "\[Rule]", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "3", "]"}]}]}, {RowBox[{RowBox[
+                          {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", 
+                          ",", "3", ",", "2", ",", "3", ",", "1"}], "]"}], 
+                          "\[Rule]", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "4", "]"}]}]}, {RowBox[{RowBox[
+                          {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", 
+                          ",", "3", ",", "5", ",", "3", ",", "4"}], "]"}], 
+                          "\[Rule]", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "5", "]"}]}]}, {ItemBox[
+                          "\"\[VerticalEllipsis]\"", Alignment -> Center, 
+                          StripOnInput -> False]}}, GridBoxAlignment -> 
+                         {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+                         "Column", GridBoxItemSize -> {"Columns" -> 
+                          {{Automatic}}, "Rows" -> {{Automatic}}}], 
+                       "Column"], "SummaryItem"]}}, GridBoxAlignment -> 
+                    {"Columns" -> {{Left}}, "Rows" -> {{Automatic}}}, 
+                   AutoDelete -> False, GridBoxItemSize -> {"Columns" -> 
+                      {{Automatic}}, "Rows" -> {{Automatic}}}, 
+                   GridBoxSpacings -> {"Columns" -> {{2}}, "Rows" -> 
+                      {{Automatic}}}, BaseStyle -> {ShowStringCharacters -> 
+                      False, NumberMarks -> False, PrintPrecision -> 3, 
+                     ShowSyntaxStyles -> False}]}}, GridBoxAlignment -> 
+                 {"Columns" -> {{Left}}, "Rows" -> {{Top}}}, AutoDelete -> 
+                 False, GridBoxItemSize -> {"Columns" -> {{Automatic}}, 
+                  "Rows" -> {{Automatic}}}, BaselinePosition -> {1, 1}]}, 
+             Dynamic[Typeset`open$$], ImageSize -> Automatic]}, 
+           "SummaryPanel"], DynamicModuleValues :> {}], "]"}], 
+       Dispatch[{\[ScriptCapitalF][2, 2, 2, 2, 1, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][1], 
+         \[ScriptCapitalF][2, 2, 5, 5, 1, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][2], 
+         \[ScriptCapitalF][2, 3, 2, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][3], 
+         \[ScriptCapitalF][2, 3, 3, 2, 3, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][4], 
+         \[ScriptCapitalF][2, 3, 3, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][5], 
+         \[ScriptCapitalF][2, 3, 4, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][6], 
+         \[ScriptCapitalF][2, 3, 4, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][7], 
+         \[ScriptCapitalF][2, 3, 5, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][8], 
+         \[ScriptCapitalF][2, 3, 5, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][9], 
+         \[ScriptCapitalF][2, 5, 2, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][10], 
+         \[ScriptCapitalF][2, 5, 3, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][11], 
+         \[ScriptCapitalF][2, 5, 3, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][12], 
+         \[ScriptCapitalF][2, 5, 3, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][13], 
+         \[ScriptCapitalF][2, 5, 4, 2, 4, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][14], 
+         \[ScriptCapitalF][2, 5, 4, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][15], 
+         \[ScriptCapitalF][2, 5, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][16], 
+         \[ScriptCapitalF][2, 5, 4, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][17], 
+         \[ScriptCapitalF][2, 5, 5, 1, 4, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][18], 
+         \[ScriptCapitalF][2, 5, 5, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][19], 
+         \[ScriptCapitalF][2, 5, 5, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][20], 
+         \[ScriptCapitalF][2, 5, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][21], 
+         \[ScriptCapitalF][3, 2, 3, 1, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][22], 
+         \[ScriptCapitalF][3, 2, 3, 2, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][23], 
+         \[ScriptCapitalF][3, 2, 3, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][24], 
+         \[ScriptCapitalF][3, 2, 3, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][25], 
+         \[ScriptCapitalF][3, 2, 4, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][26], 
+         \[ScriptCapitalF][3, 2, 5, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][27], 
+         \[ScriptCapitalF][3, 2, 5, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][28], 
+         \[ScriptCapitalF][3, 2, 5, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][29], 
+         \[ScriptCapitalF][3, 3, 2, 1, 2, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][30], 
+         \[ScriptCapitalF][3, 3, 2, 2, 1, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][31], 
+         \[ScriptCapitalF][3, 3, 2, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][32], 
+         \[ScriptCapitalF][3, 3, 3, 3, 1, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][33], 
+         \[ScriptCapitalF][3, 3, 3, 3, 1, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][34], 
+         \[ScriptCapitalF][3, 3, 3, 3, 1, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][35], 
+         \[ScriptCapitalF][3, 3, 3, 3, 2, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][36], 
+         \[ScriptCapitalF][3, 3, 3, 3, 2, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][37], 
+         \[ScriptCapitalF][3, 3, 3, 3, 2, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][38], 
+         \[ScriptCapitalF][3, 3, 3, 3, 2, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][39], 
+         \[ScriptCapitalF][3, 3, 3, 3, 4, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][40], 
+         \[ScriptCapitalF][3, 3, 3, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][41], 
+         \[ScriptCapitalF][3, 3, 3, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][42], 
+         \[ScriptCapitalF][3, 3, 3, 3, 5, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][43], 
+         \[ScriptCapitalF][3, 3, 3, 3, 5, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][44], 
+         \[ScriptCapitalF][3, 3, 3, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][45], 
+         \[ScriptCapitalF][3, 3, 3, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][46], 
+         \[ScriptCapitalF][3, 3, 3, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][47], 
+         \[ScriptCapitalF][3, 3, 3, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][48], 
+         \[ScriptCapitalF][3, 3, 3, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][49], 
+         \[ScriptCapitalF][3, 3, 3, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][50], 
+         \[ScriptCapitalF][3, 3, 3, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][51], 
+         \[ScriptCapitalF][3, 3, 3, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][52], 
+         \[ScriptCapitalF][3, 3, 4, 2, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][53], 
+         \[ScriptCapitalF][3, 3, 4, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][54], 
+         \[ScriptCapitalF][3, 3, 4, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][55], 
+         \[ScriptCapitalF][3, 3, 4, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][56], 
+         \[ScriptCapitalF][3, 3, 4, 4, 1, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][57], 
+         \[ScriptCapitalF][3, 3, 4, 4, 1, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][58], 
+         \[ScriptCapitalF][3, 3, 4, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][59], 
+         \[ScriptCapitalF][3, 3, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][60], 
+         \[ScriptCapitalF][3, 3, 4, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][61], 
+         \[ScriptCapitalF][3, 3, 4, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][62], 
+         \[ScriptCapitalF][3, 3, 4, 5, 2, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][63], 
+         \[ScriptCapitalF][3, 3, 4, 5, 2, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][64], 
+         \[ScriptCapitalF][3, 3, 4, 5, 2, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][65], 
+         \[ScriptCapitalF][3, 3, 4, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][66], 
+         \[ScriptCapitalF][3, 3, 4, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][67], 
+         \[ScriptCapitalF][3, 3, 4, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][68], 
+         \[ScriptCapitalF][3, 3, 4, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][69], 
+         \[ScriptCapitalF][3, 3, 4, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][70], 
+         \[ScriptCapitalF][3, 3, 4, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][71], 
+         \[ScriptCapitalF][3, 3, 5, 2, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][72], 
+         \[ScriptCapitalF][3, 3, 5, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][73], 
+         \[ScriptCapitalF][3, 3, 5, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][74], 
+         \[ScriptCapitalF][3, 3, 5, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][75], 
+         \[ScriptCapitalF][3, 3, 5, 4, 2, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][76], 
+         \[ScriptCapitalF][3, 3, 5, 4, 2, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][77], 
+         \[ScriptCapitalF][3, 3, 5, 4, 2, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][78], 
+         \[ScriptCapitalF][3, 3, 5, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][79], 
+         \[ScriptCapitalF][3, 3, 5, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][80], 
+         \[ScriptCapitalF][3, 3, 5, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][81], 
+         \[ScriptCapitalF][3, 3, 5, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][82], 
+         \[ScriptCapitalF][3, 3, 5, 5, 1, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][83], 
+         \[ScriptCapitalF][3, 3, 5, 5, 1, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][84], 
+         \[ScriptCapitalF][3, 3, 5, 5, 1, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][85], 
+         \[ScriptCapitalF][3, 3, 5, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][86], 
+         \[ScriptCapitalF][3, 3, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][87], 
+         \[ScriptCapitalF][3, 3, 5, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][88], 
+         \[ScriptCapitalF][3, 3, 5, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][89], 
+         \[ScriptCapitalF][3, 3, 5, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][90], 
+         \[ScriptCapitalF][3, 3, 5, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][91], 
+         \[ScriptCapitalF][3, 4, 2, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][92], 
+         \[ScriptCapitalF][3, 4, 2, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][93], 
+         \[ScriptCapitalF][3, 4, 2, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][94], 
+         \[ScriptCapitalF][3, 4, 3, 1, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][95], 
+         \[ScriptCapitalF][3, 4, 3, 2, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][96], 
+         \[ScriptCapitalF][3, 4, 3, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][97], 
+         \[ScriptCapitalF][3, 4, 3, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][98], 
+         \[ScriptCapitalF][3, 4, 3, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][99], 
+         \[ScriptCapitalF][3, 4, 3, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][100], 
+         \[ScriptCapitalF][3, 4, 3, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][101], 
+         \[ScriptCapitalF][3, 4, 3, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][102], 
+         \[ScriptCapitalF][3, 4, 3, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][103], 
+         \[ScriptCapitalF][3, 4, 3, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][104], 
+         \[ScriptCapitalF][3, 4, 3, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][105], 
+         \[ScriptCapitalF][3, 4, 3, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][106], 
+         \[ScriptCapitalF][3, 4, 3, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][107], 
+         \[ScriptCapitalF][3, 4, 3, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][108], 
+         \[ScriptCapitalF][3, 4, 3, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][109], 
+         \[ScriptCapitalF][3, 4, 3, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][110], 
+         \[ScriptCapitalF][3, 4, 3, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][111], 
+         \[ScriptCapitalF][3, 4, 3, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][112], 
+         \[ScriptCapitalF][3, 4, 3, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][113], 
+         \[ScriptCapitalF][3, 4, 3, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][114], 
+         \[ScriptCapitalF][3, 4, 3, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][115], 
+         \[ScriptCapitalF][3, 4, 3, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][116], 
+         \[ScriptCapitalF][3, 4, 3, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][117], 
+         \[ScriptCapitalF][3, 4, 3, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][118], 
+         \[ScriptCapitalF][3, 4, 4, 1, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][119], 
+         \[ScriptCapitalF][3, 4, 4, 2, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][120], 
+         \[ScriptCapitalF][3, 4, 4, 3, 3, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][121], 
+         \[ScriptCapitalF][3, 4, 4, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][122], 
+         \[ScriptCapitalF][3, 4, 4, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][123], 
+         \[ScriptCapitalF][3, 4, 4, 3, 4, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][124], 
+         \[ScriptCapitalF][3, 4, 4, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][125], 
+         \[ScriptCapitalF][3, 4, 4, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][126], 
+         \[ScriptCapitalF][3, 4, 4, 3, 5, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][127], 
+         \[ScriptCapitalF][3, 4, 4, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][128], 
+         \[ScriptCapitalF][3, 4, 4, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][129], 
+         \[ScriptCapitalF][3, 4, 4, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][130], 
+         \[ScriptCapitalF][3, 4, 4, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][131], 
+         \[ScriptCapitalF][3, 4, 4, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][132], 
+         \[ScriptCapitalF][3, 4, 4, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][133], 
+         \[ScriptCapitalF][3, 4, 4, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][134], 
+         \[ScriptCapitalF][3, 4, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][135], 
+         \[ScriptCapitalF][3, 4, 4, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][136], 
+         \[ScriptCapitalF][3, 4, 4, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][137], 
+         \[ScriptCapitalF][3, 4, 4, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][138], 
+         \[ScriptCapitalF][3, 4, 4, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][139], 
+         \[ScriptCapitalF][3, 4, 4, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][140], 
+         \[ScriptCapitalF][3, 4, 4, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][141], 
+         \[ScriptCapitalF][3, 4, 4, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][142], 
+         \[ScriptCapitalF][3, 4, 4, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][143], 
+         \[ScriptCapitalF][3, 4, 4, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][144], 
+         \[ScriptCapitalF][3, 4, 4, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][145], 
+         \[ScriptCapitalF][3, 4, 4, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][146], 
+         \[ScriptCapitalF][3, 4, 4, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][147], 
+         \[ScriptCapitalF][3, 4, 5, 1, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][148], 
+         \[ScriptCapitalF][3, 4, 5, 2, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][149], 
+         \[ScriptCapitalF][3, 4, 5, 3, 3, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][150], 
+         \[ScriptCapitalF][3, 4, 5, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][151], 
+         \[ScriptCapitalF][3, 4, 5, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][152], 
+         \[ScriptCapitalF][3, 4, 5, 3, 4, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][153], 
+         \[ScriptCapitalF][3, 4, 5, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][154], 
+         \[ScriptCapitalF][3, 4, 5, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][155], 
+         \[ScriptCapitalF][3, 4, 5, 3, 5, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][156], 
+         \[ScriptCapitalF][3, 4, 5, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][157], 
+         \[ScriptCapitalF][3, 4, 5, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][158], 
+         \[ScriptCapitalF][3, 4, 5, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][159], 
+         \[ScriptCapitalF][3, 4, 5, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][160], 
+         \[ScriptCapitalF][3, 4, 5, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][161], 
+         \[ScriptCapitalF][3, 4, 5, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][162], 
+         \[ScriptCapitalF][3, 4, 5, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][163], 
+         \[ScriptCapitalF][3, 4, 5, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][164], 
+         \[ScriptCapitalF][3, 4, 5, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][165], 
+         \[ScriptCapitalF][3, 4, 5, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][166], 
+         \[ScriptCapitalF][3, 4, 5, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][167], 
+         \[ScriptCapitalF][3, 4, 5, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][168], 
+         \[ScriptCapitalF][3, 4, 5, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][169], 
+         \[ScriptCapitalF][3, 4, 5, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][170], 
+         \[ScriptCapitalF][3, 4, 5, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][171], 
+         \[ScriptCapitalF][3, 4, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][172], 
+         \[ScriptCapitalF][3, 4, 5, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][173], 
+         \[ScriptCapitalF][3, 4, 5, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][174], 
+         \[ScriptCapitalF][3, 4, 5, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][175], 
+         \[ScriptCapitalF][3, 4, 5, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][176], 
+         \[ScriptCapitalF][3, 5, 2, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][177], 
+         \[ScriptCapitalF][3, 5, 2, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][178], 
+         \[ScriptCapitalF][3, 5, 2, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][179], 
+         \[ScriptCapitalF][3, 5, 3, 1, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][180], 
+         \[ScriptCapitalF][3, 5, 3, 2, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][181], 
+         \[ScriptCapitalF][3, 5, 3, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][182], 
+         \[ScriptCapitalF][3, 5, 3, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][183], 
+         \[ScriptCapitalF][3, 5, 3, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][184], 
+         \[ScriptCapitalF][3, 5, 3, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][185], 
+         \[ScriptCapitalF][3, 5, 3, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][186], 
+         \[ScriptCapitalF][3, 5, 3, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][187], 
+         \[ScriptCapitalF][3, 5, 3, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][188], 
+         \[ScriptCapitalF][3, 5, 3, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][189], 
+         \[ScriptCapitalF][3, 5, 3, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][190], 
+         \[ScriptCapitalF][3, 5, 3, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][191], 
+         \[ScriptCapitalF][3, 5, 3, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][192], 
+         \[ScriptCapitalF][3, 5, 3, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][193], 
+         \[ScriptCapitalF][3, 5, 3, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][194], 
+         \[ScriptCapitalF][3, 5, 3, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][195], 
+         \[ScriptCapitalF][3, 5, 3, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][196], 
+         \[ScriptCapitalF][3, 5, 3, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][197], 
+         \[ScriptCapitalF][3, 5, 3, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][198], 
+         \[ScriptCapitalF][3, 5, 3, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][199], 
+         \[ScriptCapitalF][3, 5, 3, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][200], 
+         \[ScriptCapitalF][3, 5, 3, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][201], 
+         \[ScriptCapitalF][3, 5, 3, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][202], 
+         \[ScriptCapitalF][3, 5, 3, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][203], 
+         \[ScriptCapitalF][3, 5, 4, 1, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][204], 
+         \[ScriptCapitalF][3, 5, 4, 2, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][205], 
+         \[ScriptCapitalF][3, 5, 4, 3, 3, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][206], 
+         \[ScriptCapitalF][3, 5, 4, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][207], 
+         \[ScriptCapitalF][3, 5, 4, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][208], 
+         \[ScriptCapitalF][3, 5, 4, 3, 4, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][209], 
+         \[ScriptCapitalF][3, 5, 4, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][210], 
+         \[ScriptCapitalF][3, 5, 4, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][211], 
+         \[ScriptCapitalF][3, 5, 4, 3, 5, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][212], 
+         \[ScriptCapitalF][3, 5, 4, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][213], 
+         \[ScriptCapitalF][3, 5, 4, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][214], 
+         \[ScriptCapitalF][3, 5, 4, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][215], 
+         \[ScriptCapitalF][3, 5, 4, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][216], 
+         \[ScriptCapitalF][3, 5, 4, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][217], 
+         \[ScriptCapitalF][3, 5, 4, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][218], 
+         \[ScriptCapitalF][3, 5, 4, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][219], 
+         \[ScriptCapitalF][3, 5, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][220], 
+         \[ScriptCapitalF][3, 5, 4, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][221], 
+         \[ScriptCapitalF][3, 5, 4, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][222], 
+         \[ScriptCapitalF][3, 5, 4, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][223], 
+         \[ScriptCapitalF][3, 5, 4, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][224], 
+         \[ScriptCapitalF][3, 5, 4, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][225], 
+         \[ScriptCapitalF][3, 5, 4, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][226], 
+         \[ScriptCapitalF][3, 5, 4, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][227], 
+         \[ScriptCapitalF][3, 5, 4, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][228], 
+         \[ScriptCapitalF][3, 5, 4, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][229], 
+         \[ScriptCapitalF][3, 5, 4, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][230], 
+         \[ScriptCapitalF][3, 5, 4, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][231], 
+         \[ScriptCapitalF][3, 5, 4, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][232], 
+         \[ScriptCapitalF][3, 5, 5, 1, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][233], 
+         \[ScriptCapitalF][3, 5, 5, 2, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][234], 
+         \[ScriptCapitalF][3, 5, 5, 3, 3, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][235], 
+         \[ScriptCapitalF][3, 5, 5, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][236], 
+         \[ScriptCapitalF][3, 5, 5, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][237], 
+         \[ScriptCapitalF][3, 5, 5, 3, 4, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][238], 
+         \[ScriptCapitalF][3, 5, 5, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][239], 
+         \[ScriptCapitalF][3, 5, 5, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][240], 
+         \[ScriptCapitalF][3, 5, 5, 3, 5, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][241], 
+         \[ScriptCapitalF][3, 5, 5, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][242], 
+         \[ScriptCapitalF][3, 5, 5, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][243], 
+         \[ScriptCapitalF][3, 5, 5, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][244], 
+         \[ScriptCapitalF][3, 5, 5, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][245], 
+         \[ScriptCapitalF][3, 5, 5, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][246], 
+         \[ScriptCapitalF][3, 5, 5, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][247], 
+         \[ScriptCapitalF][3, 5, 5, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][248], 
+         \[ScriptCapitalF][3, 5, 5, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][249], 
+         \[ScriptCapitalF][3, 5, 5, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][250], 
+         \[ScriptCapitalF][3, 5, 5, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][251], 
+         \[ScriptCapitalF][3, 5, 5, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][252], 
+         \[ScriptCapitalF][3, 5, 5, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][253], 
+         \[ScriptCapitalF][3, 5, 5, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][254], 
+         \[ScriptCapitalF][3, 5, 5, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][255], 
+         \[ScriptCapitalF][3, 5, 5, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][256], 
+         \[ScriptCapitalF][3, 5, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][257], 
+         \[ScriptCapitalF][3, 5, 5, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][258], 
+         \[ScriptCapitalF][3, 5, 5, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][259], 
+         \[ScriptCapitalF][3, 5, 5, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][260], 
+         \[ScriptCapitalF][3, 5, 5, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][261], 
+         \[ScriptCapitalF][4, 2, 2, 4, 5, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][262], 
+         \[ScriptCapitalF][4, 2, 3, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][263], 
+         \[ScriptCapitalF][4, 2, 3, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][264], 
+         \[ScriptCapitalF][4, 2, 3, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][265], 
+         \[ScriptCapitalF][4, 2, 4, 1, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][266], 
+         \[ScriptCapitalF][4, 2, 4, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][267], 
+         \[ScriptCapitalF][4, 2, 4, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][268], 
+         \[ScriptCapitalF][4, 2, 4, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][269], 
+         \[ScriptCapitalF][4, 2, 5, 2, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][270], 
+         \[ScriptCapitalF][4, 2, 5, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][271], 
+         \[ScriptCapitalF][4, 2, 5, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][272], 
+         \[ScriptCapitalF][4, 2, 5, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][273], 
+         \[ScriptCapitalF][4, 3, 2, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][274], 
+         \[ScriptCapitalF][4, 3, 2, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][275], 
+         \[ScriptCapitalF][4, 3, 2, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][276], 
+         \[ScriptCapitalF][4, 3, 3, 1, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][277], 
+         \[ScriptCapitalF][4, 3, 3, 2, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][278], 
+         \[ScriptCapitalF][4, 3, 3, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][279], 
+         \[ScriptCapitalF][4, 3, 3, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][280], 
+         \[ScriptCapitalF][4, 3, 3, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][281], 
+         \[ScriptCapitalF][4, 3, 3, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][282], 
+         \[ScriptCapitalF][4, 3, 3, 4, 3, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][283], 
+         \[ScriptCapitalF][4, 3, 3, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][284], 
+         \[ScriptCapitalF][4, 3, 3, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][285], 
+         \[ScriptCapitalF][4, 3, 3, 4, 4, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][286], 
+         \[ScriptCapitalF][4, 3, 3, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][287], 
+         \[ScriptCapitalF][4, 3, 3, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][288], 
+         \[ScriptCapitalF][4, 3, 3, 4, 5, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][289], 
+         \[ScriptCapitalF][4, 3, 3, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][290], 
+         \[ScriptCapitalF][4, 3, 3, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][291], 
+         \[ScriptCapitalF][4, 3, 3, 5, 3, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][292], 
+         \[ScriptCapitalF][4, 3, 3, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][293], 
+         \[ScriptCapitalF][4, 3, 3, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][294], 
+         \[ScriptCapitalF][4, 3, 3, 5, 4, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][295], 
+         \[ScriptCapitalF][4, 3, 3, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][296], 
+         \[ScriptCapitalF][4, 3, 3, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][297], 
+         \[ScriptCapitalF][4, 3, 3, 5, 5, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][298], 
+         \[ScriptCapitalF][4, 3, 3, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][299], 
+         \[ScriptCapitalF][4, 3, 3, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][300], 
+         \[ScriptCapitalF][4, 3, 4, 1, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][301], 
+         \[ScriptCapitalF][4, 3, 4, 2, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][302], 
+         \[ScriptCapitalF][4, 3, 4, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][303], 
+         \[ScriptCapitalF][4, 3, 4, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][304], 
+         \[ScriptCapitalF][4, 3, 4, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][305], 
+         \[ScriptCapitalF][4, 3, 4, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][306], 
+         \[ScriptCapitalF][4, 3, 4, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][307], 
+         \[ScriptCapitalF][4, 3, 4, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][308], 
+         \[ScriptCapitalF][4, 3, 4, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][309], 
+         \[ScriptCapitalF][4, 3, 4, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][310], 
+         \[ScriptCapitalF][4, 3, 4, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][311], 
+         \[ScriptCapitalF][4, 3, 4, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][312], 
+         \[ScriptCapitalF][4, 3, 4, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][313], 
+         \[ScriptCapitalF][4, 3, 4, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][314], 
+         \[ScriptCapitalF][4, 3, 4, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][315], 
+         \[ScriptCapitalF][4, 3, 4, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][316], 
+         \[ScriptCapitalF][4, 3, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][317], 
+         \[ScriptCapitalF][4, 3, 4, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][318], 
+         \[ScriptCapitalF][4, 3, 4, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][319], 
+         \[ScriptCapitalF][4, 3, 4, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][320], 
+         \[ScriptCapitalF][4, 3, 4, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][321], 
+         \[ScriptCapitalF][4, 3, 4, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][322], 
+         \[ScriptCapitalF][4, 3, 4, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][323], 
+         \[ScriptCapitalF][4, 3, 4, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][324], 
+         \[ScriptCapitalF][4, 3, 4, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][325], 
+         \[ScriptCapitalF][4, 3, 4, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][326], 
+         \[ScriptCapitalF][4, 3, 4, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][327], 
+         \[ScriptCapitalF][4, 3, 4, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][328], 
+         \[ScriptCapitalF][4, 3, 4, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][329], 
+         \[ScriptCapitalF][4, 3, 5, 1, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][330], 
+         \[ScriptCapitalF][4, 3, 5, 2, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][331], 
+         \[ScriptCapitalF][4, 3, 5, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][332], 
+         \[ScriptCapitalF][4, 3, 5, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][333], 
+         \[ScriptCapitalF][4, 3, 5, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][334], 
+         \[ScriptCapitalF][4, 3, 5, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][335], 
+         \[ScriptCapitalF][4, 3, 5, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][336], 
+         \[ScriptCapitalF][4, 3, 5, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][337], 
+         \[ScriptCapitalF][4, 3, 5, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][338], 
+         \[ScriptCapitalF][4, 3, 5, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][339], 
+         \[ScriptCapitalF][4, 3, 5, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][340], 
+         \[ScriptCapitalF][4, 3, 5, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][341], 
+         \[ScriptCapitalF][4, 3, 5, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][342], 
+         \[ScriptCapitalF][4, 3, 5, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][343], 
+         \[ScriptCapitalF][4, 3, 5, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][344], 
+         \[ScriptCapitalF][4, 3, 5, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][345], 
+         \[ScriptCapitalF][4, 3, 5, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][346], 
+         \[ScriptCapitalF][4, 3, 5, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][347], 
+         \[ScriptCapitalF][4, 3, 5, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][348], 
+         \[ScriptCapitalF][4, 3, 5, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][349], 
+         \[ScriptCapitalF][4, 3, 5, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][350], 
+         \[ScriptCapitalF][4, 3, 5, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][351], 
+         \[ScriptCapitalF][4, 3, 5, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][352], 
+         \[ScriptCapitalF][4, 3, 5, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][353], 
+         \[ScriptCapitalF][4, 3, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][354], 
+         \[ScriptCapitalF][4, 3, 5, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][355], 
+         \[ScriptCapitalF][4, 3, 5, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][356], 
+         \[ScriptCapitalF][4, 3, 5, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][357], 
+         \[ScriptCapitalF][4, 3, 5, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][358], 
+         \[ScriptCapitalF][4, 4, 2, 1, 2, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][359], 
+         \[ScriptCapitalF][4, 4, 2, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][360], 
+         \[ScriptCapitalF][4, 4, 2, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][361], 
+         \[ScriptCapitalF][4, 4, 2, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][362], 
+         \[ScriptCapitalF][4, 4, 3, 1, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][363], 
+         \[ScriptCapitalF][4, 4, 3, 2, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][364], 
+         \[ScriptCapitalF][4, 4, 3, 3, 2, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][365], 
+         \[ScriptCapitalF][4, 4, 3, 3, 2, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][366], 
+         \[ScriptCapitalF][4, 4, 3, 3, 2, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][367], 
+         \[ScriptCapitalF][4, 4, 3, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][368], 
+         \[ScriptCapitalF][4, 4, 3, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][369], 
+         \[ScriptCapitalF][4, 4, 3, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][370], 
+         \[ScriptCapitalF][4, 4, 3, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][371], 
+         \[ScriptCapitalF][4, 4, 3, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][372], 
+         \[ScriptCapitalF][4, 4, 3, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][373], 
+         \[ScriptCapitalF][4, 4, 3, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][374], 
+         \[ScriptCapitalF][4, 4, 3, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][375], 
+         \[ScriptCapitalF][4, 4, 3, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][376], 
+         \[ScriptCapitalF][4, 4, 3, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][377], 
+         \[ScriptCapitalF][4, 4, 3, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][378], 
+         \[ScriptCapitalF][4, 4, 3, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][379], 
+         \[ScriptCapitalF][4, 4, 3, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][380], 
+         \[ScriptCapitalF][4, 4, 3, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][381], 
+         \[ScriptCapitalF][4, 4, 3, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][382], 
+         \[ScriptCapitalF][4, 4, 3, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][383], 
+         \[ScriptCapitalF][4, 4, 3, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][384], 
+         \[ScriptCapitalF][4, 4, 3, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][385], 
+         \[ScriptCapitalF][4, 4, 3, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][386], 
+         \[ScriptCapitalF][4, 4, 3, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][387], 
+         \[ScriptCapitalF][4, 4, 3, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][388], 
+         \[ScriptCapitalF][4, 4, 3, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][389], 
+         \[ScriptCapitalF][4, 4, 3, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][390], 
+         \[ScriptCapitalF][4, 4, 3, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][391], 
+         \[ScriptCapitalF][4, 4, 4, 1, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][392], 
+         \[ScriptCapitalF][4, 4, 4, 2, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][393], 
+         \[ScriptCapitalF][4, 4, 4, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][394], 
+         \[ScriptCapitalF][4, 4, 4, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][395], 
+         \[ScriptCapitalF][4, 4, 4, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][396], 
+         \[ScriptCapitalF][4, 4, 4, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][397], 
+         \[ScriptCapitalF][4, 4, 4, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][398], 
+         \[ScriptCapitalF][4, 4, 4, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][399], 
+         \[ScriptCapitalF][4, 4, 4, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][400], 
+         \[ScriptCapitalF][4, 4, 4, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][401], 
+         \[ScriptCapitalF][4, 4, 4, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][402], 
+         \[ScriptCapitalF][4, 4, 4, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][403], 
+         \[ScriptCapitalF][4, 4, 4, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][404], 
+         \[ScriptCapitalF][4, 4, 4, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][405], 
+         \[ScriptCapitalF][4, 4, 4, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][406], 
+         \[ScriptCapitalF][4, 4, 4, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][407], 
+         \[ScriptCapitalF][4, 4, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][408], 
+         \[ScriptCapitalF][4, 4, 4, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][409], 
+         \[ScriptCapitalF][4, 4, 4, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][410], 
+         \[ScriptCapitalF][4, 4, 4, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][411], 
+         \[ScriptCapitalF][4, 4, 4, 5, 2, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][412], 
+         \[ScriptCapitalF][4, 4, 4, 5, 2, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][413], 
+         \[ScriptCapitalF][4, 4, 4, 5, 2, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][414], 
+         \[ScriptCapitalF][4, 4, 4, 5, 2, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][415], 
+         \[ScriptCapitalF][4, 4, 4, 5, 3, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][416], 
+         \[ScriptCapitalF][4, 4, 4, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][417], 
+         \[ScriptCapitalF][4, 4, 4, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][418], 
+         \[ScriptCapitalF][4, 4, 4, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][419], 
+         \[ScriptCapitalF][4, 4, 4, 5, 4, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][420], 
+         \[ScriptCapitalF][4, 4, 4, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][421], 
+         \[ScriptCapitalF][4, 4, 4, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][422], 
+         \[ScriptCapitalF][4, 4, 4, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][423], 
+         \[ScriptCapitalF][4, 4, 4, 5, 5, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][424], 
+         \[ScriptCapitalF][4, 4, 4, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][425], 
+         \[ScriptCapitalF][4, 4, 4, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][426], 
+         \[ScriptCapitalF][4, 4, 4, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][427], 
+         \[ScriptCapitalF][4, 4, 5, 1, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][428], 
+         \[ScriptCapitalF][4, 4, 5, 2, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][429], 
+         \[ScriptCapitalF][4, 4, 5, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][430], 
+         \[ScriptCapitalF][4, 4, 5, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][431], 
+         \[ScriptCapitalF][4, 4, 5, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][432], 
+         \[ScriptCapitalF][4, 4, 5, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][433], 
+         \[ScriptCapitalF][4, 4, 5, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][434], 
+         \[ScriptCapitalF][4, 4, 5, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][435], 
+         \[ScriptCapitalF][4, 4, 5, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][436], 
+         \[ScriptCapitalF][4, 4, 5, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][437], 
+         \[ScriptCapitalF][4, 4, 5, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][438], 
+         \[ScriptCapitalF][4, 4, 5, 4, 2, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][439], 
+         \[ScriptCapitalF][4, 4, 5, 4, 2, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][440], 
+         \[ScriptCapitalF][4, 4, 5, 4, 2, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][441], 
+         \[ScriptCapitalF][4, 4, 5, 4, 2, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][442], 
+         \[ScriptCapitalF][4, 4, 5, 4, 3, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][443], 
+         \[ScriptCapitalF][4, 4, 5, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][444], 
+         \[ScriptCapitalF][4, 4, 5, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][445], 
+         \[ScriptCapitalF][4, 4, 5, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][446], 
+         \[ScriptCapitalF][4, 4, 5, 4, 4, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][447], 
+         \[ScriptCapitalF][4, 4, 5, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][448], 
+         \[ScriptCapitalF][4, 4, 5, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][449], 
+         \[ScriptCapitalF][4, 4, 5, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][450], 
+         \[ScriptCapitalF][4, 4, 5, 4, 5, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][451], 
+         \[ScriptCapitalF][4, 4, 5, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][452], 
+         \[ScriptCapitalF][4, 4, 5, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][453], 
+         \[ScriptCapitalF][4, 4, 5, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][454], 
+         \[ScriptCapitalF][4, 4, 5, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][455], 
+         \[ScriptCapitalF][4, 4, 5, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][456], 
+         \[ScriptCapitalF][4, 4, 5, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][457], 
+         \[ScriptCapitalF][4, 4, 5, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][458], 
+         \[ScriptCapitalF][4, 4, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][459], 
+         \[ScriptCapitalF][4, 4, 5, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][460], 
+         \[ScriptCapitalF][4, 4, 5, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][461], 
+         \[ScriptCapitalF][4, 4, 5, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][462], 
+         \[ScriptCapitalF][4, 4, 5, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][463], 
+         \[ScriptCapitalF][4, 5, 2, 2, 1, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][464], 
+         \[ScriptCapitalF][4, 5, 2, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][465], 
+         \[ScriptCapitalF][4, 5, 2, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][466], 
+         \[ScriptCapitalF][4, 5, 2, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][467], 
+         \[ScriptCapitalF][4, 5, 3, 1, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][468], 
+         \[ScriptCapitalF][4, 5, 3, 2, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][469], 
+         \[ScriptCapitalF][4, 5, 3, 3, 1, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][470], 
+         \[ScriptCapitalF][4, 5, 3, 3, 1, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][471], 
+         \[ScriptCapitalF][4, 5, 3, 3, 1, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][472], 
+         \[ScriptCapitalF][4, 5, 3, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][473], 
+         \[ScriptCapitalF][4, 5, 3, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][474], 
+         \[ScriptCapitalF][4, 5, 3, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][475], 
+         \[ScriptCapitalF][4, 5, 3, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][476], 
+         \[ScriptCapitalF][4, 5, 3, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][477], 
+         \[ScriptCapitalF][4, 5, 3, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][478], 
+         \[ScriptCapitalF][4, 5, 3, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][479], 
+         \[ScriptCapitalF][4, 5, 3, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][480], 
+         \[ScriptCapitalF][4, 5, 3, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][481], 
+         \[ScriptCapitalF][4, 5, 3, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][482], 
+         \[ScriptCapitalF][4, 5, 3, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][483], 
+         \[ScriptCapitalF][4, 5, 3, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][484], 
+         \[ScriptCapitalF][4, 5, 3, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][485], 
+         \[ScriptCapitalF][4, 5, 3, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][486], 
+         \[ScriptCapitalF][4, 5, 3, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][487], 
+         \[ScriptCapitalF][4, 5, 3, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][488], 
+         \[ScriptCapitalF][4, 5, 3, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][489], 
+         \[ScriptCapitalF][4, 5, 3, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][490], 
+         \[ScriptCapitalF][4, 5, 3, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][491], 
+         \[ScriptCapitalF][4, 5, 3, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][492], 
+         \[ScriptCapitalF][4, 5, 3, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][493], 
+         \[ScriptCapitalF][4, 5, 3, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][494], 
+         \[ScriptCapitalF][4, 5, 3, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][495], 
+         \[ScriptCapitalF][4, 5, 3, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][496], 
+         \[ScriptCapitalF][4, 5, 4, 1, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][497], 
+         \[ScriptCapitalF][4, 5, 4, 2, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][498], 
+         \[ScriptCapitalF][4, 5, 4, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][499], 
+         \[ScriptCapitalF][4, 5, 4, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][500], 
+         \[ScriptCapitalF][4, 5, 4, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][501], 
+         \[ScriptCapitalF][4, 5, 4, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][502], 
+         \[ScriptCapitalF][4, 5, 4, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][503], 
+         \[ScriptCapitalF][4, 5, 4, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][504], 
+         \[ScriptCapitalF][4, 5, 4, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][505], 
+         \[ScriptCapitalF][4, 5, 4, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][506], 
+         \[ScriptCapitalF][4, 5, 4, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][507], 
+         \[ScriptCapitalF][4, 5, 4, 4, 1, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][508], 
+         \[ScriptCapitalF][4, 5, 4, 4, 1, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][509], 
+         \[ScriptCapitalF][4, 5, 4, 4, 1, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][510], 
+         \[ScriptCapitalF][4, 5, 4, 4, 1, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][511], 
+         \[ScriptCapitalF][4, 5, 4, 4, 3, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][512], 
+         \[ScriptCapitalF][4, 5, 4, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][513], 
+         \[ScriptCapitalF][4, 5, 4, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][514], 
+         \[ScriptCapitalF][4, 5, 4, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][515], 
+         \[ScriptCapitalF][4, 5, 4, 4, 4, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][516], 
+         \[ScriptCapitalF][4, 5, 4, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][517], 
+         \[ScriptCapitalF][4, 5, 4, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][518], 
+         \[ScriptCapitalF][4, 5, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][519], 
+         \[ScriptCapitalF][4, 5, 4, 4, 5, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][520], 
+         \[ScriptCapitalF][4, 5, 4, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][521], 
+         \[ScriptCapitalF][4, 5, 4, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][522], 
+         \[ScriptCapitalF][4, 5, 4, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][523], 
+         \[ScriptCapitalF][4, 5, 4, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][524], 
+         \[ScriptCapitalF][4, 5, 4, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][525], 
+         \[ScriptCapitalF][4, 5, 4, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][526], 
+         \[ScriptCapitalF][4, 5, 4, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][527], 
+         \[ScriptCapitalF][4, 5, 4, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][528], 
+         \[ScriptCapitalF][4, 5, 4, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][529], 
+         \[ScriptCapitalF][4, 5, 4, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][530], 
+         \[ScriptCapitalF][4, 5, 4, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][531], 
+         \[ScriptCapitalF][4, 5, 4, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][532], 
+         \[ScriptCapitalF][4, 5, 5, 1, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][533], 
+         \[ScriptCapitalF][4, 5, 5, 2, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][534], 
+         \[ScriptCapitalF][4, 5, 5, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][535], 
+         \[ScriptCapitalF][4, 5, 5, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][536], 
+         \[ScriptCapitalF][4, 5, 5, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][537], 
+         \[ScriptCapitalF][4, 5, 5, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][538], 
+         \[ScriptCapitalF][4, 5, 5, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][539], 
+         \[ScriptCapitalF][4, 5, 5, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][540], 
+         \[ScriptCapitalF][4, 5, 5, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][541], 
+         \[ScriptCapitalF][4, 5, 5, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][542], 
+         \[ScriptCapitalF][4, 5, 5, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][543], 
+         \[ScriptCapitalF][4, 5, 5, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][544], 
+         \[ScriptCapitalF][4, 5, 5, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][545], 
+         \[ScriptCapitalF][4, 5, 5, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][546], 
+         \[ScriptCapitalF][4, 5, 5, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][547], 
+         \[ScriptCapitalF][4, 5, 5, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][548], 
+         \[ScriptCapitalF][4, 5, 5, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][549], 
+         \[ScriptCapitalF][4, 5, 5, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][550], 
+         \[ScriptCapitalF][4, 5, 5, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][551], 
+         \[ScriptCapitalF][4, 5, 5, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][552], 
+         \[ScriptCapitalF][4, 5, 5, 5, 1, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][553], 
+         \[ScriptCapitalF][4, 5, 5, 5, 1, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][554], 
+         \[ScriptCapitalF][4, 5, 5, 5, 1, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][555], 
+         \[ScriptCapitalF][4, 5, 5, 5, 1, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][556], 
+         \[ScriptCapitalF][4, 5, 5, 5, 3, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][557], 
+         \[ScriptCapitalF][4, 5, 5, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][558], 
+         \[ScriptCapitalF][4, 5, 5, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][559], 
+         \[ScriptCapitalF][4, 5, 5, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][560], 
+         \[ScriptCapitalF][4, 5, 5, 5, 4, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][561], 
+         \[ScriptCapitalF][4, 5, 5, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][562], 
+         \[ScriptCapitalF][4, 5, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][563], 
+         \[ScriptCapitalF][4, 5, 5, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][564], 
+         \[ScriptCapitalF][4, 5, 5, 5, 5, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][565], 
+         \[ScriptCapitalF][4, 5, 5, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][566], 
+         \[ScriptCapitalF][4, 5, 5, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][567], 
+         \[ScriptCapitalF][4, 5, 5, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][568], 
+         \[ScriptCapitalF][5, 2, 2, 5, 4, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][569], 
+         \[ScriptCapitalF][5, 2, 3, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][570], 
+         \[ScriptCapitalF][5, 2, 3, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][571], 
+         \[ScriptCapitalF][5, 2, 3, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][572], 
+         \[ScriptCapitalF][5, 2, 4, 2, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][573], 
+         \[ScriptCapitalF][5, 2, 4, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][574], 
+         \[ScriptCapitalF][5, 2, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][575], 
+         \[ScriptCapitalF][5, 2, 4, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][576], 
+         \[ScriptCapitalF][5, 2, 5, 1, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][577], 
+         \[ScriptCapitalF][5, 2, 5, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][578], 
+         \[ScriptCapitalF][5, 2, 5, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][579], 
+         \[ScriptCapitalF][5, 2, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][580], 
+         \[ScriptCapitalF][5, 3, 2, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][581], 
+         \[ScriptCapitalF][5, 3, 2, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][582], 
+         \[ScriptCapitalF][5, 3, 2, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][583], 
+         \[ScriptCapitalF][5, 3, 3, 1, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][584], 
+         \[ScriptCapitalF][5, 3, 3, 2, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][585], 
+         \[ScriptCapitalF][5, 3, 3, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][586], 
+         \[ScriptCapitalF][5, 3, 3, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][587], 
+         \[ScriptCapitalF][5, 3, 3, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][588], 
+         \[ScriptCapitalF][5, 3, 3, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][589], 
+         \[ScriptCapitalF][5, 3, 3, 4, 3, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][590], 
+         \[ScriptCapitalF][5, 3, 3, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][591], 
+         \[ScriptCapitalF][5, 3, 3, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][592], 
+         \[ScriptCapitalF][5, 3, 3, 4, 4, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][593], 
+         \[ScriptCapitalF][5, 3, 3, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][594], 
+         \[ScriptCapitalF][5, 3, 3, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][595], 
+         \[ScriptCapitalF][5, 3, 3, 4, 5, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][596], 
+         \[ScriptCapitalF][5, 3, 3, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][597], 
+         \[ScriptCapitalF][5, 3, 3, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][598], 
+         \[ScriptCapitalF][5, 3, 3, 5, 3, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][599], 
+         \[ScriptCapitalF][5, 3, 3, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][600], 
+         \[ScriptCapitalF][5, 3, 3, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][601], 
+         \[ScriptCapitalF][5, 3, 3, 5, 4, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][602], 
+         \[ScriptCapitalF][5, 3, 3, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][603], 
+         \[ScriptCapitalF][5, 3, 3, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][604], 
+         \[ScriptCapitalF][5, 3, 3, 5, 5, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][605], 
+         \[ScriptCapitalF][5, 3, 3, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][606], 
+         \[ScriptCapitalF][5, 3, 3, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][607], 
+         \[ScriptCapitalF][5, 3, 4, 1, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][608], 
+         \[ScriptCapitalF][5, 3, 4, 2, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][609], 
+         \[ScriptCapitalF][5, 3, 4, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][610], 
+         \[ScriptCapitalF][5, 3, 4, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][611], 
+         \[ScriptCapitalF][5, 3, 4, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][612], 
+         \[ScriptCapitalF][5, 3, 4, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][613], 
+         \[ScriptCapitalF][5, 3, 4, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][614], 
+         \[ScriptCapitalF][5, 3, 4, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][615], 
+         \[ScriptCapitalF][5, 3, 4, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][616], 
+         \[ScriptCapitalF][5, 3, 4, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][617], 
+         \[ScriptCapitalF][5, 3, 4, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][618], 
+         \[ScriptCapitalF][5, 3, 4, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][619], 
+         \[ScriptCapitalF][5, 3, 4, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][620], 
+         \[ScriptCapitalF][5, 3, 4, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][621], 
+         \[ScriptCapitalF][5, 3, 4, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][622], 
+         \[ScriptCapitalF][5, 3, 4, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][623], 
+         \[ScriptCapitalF][5, 3, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][624], 
+         \[ScriptCapitalF][5, 3, 4, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][625], 
+         \[ScriptCapitalF][5, 3, 4, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][626], 
+         \[ScriptCapitalF][5, 3, 4, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][627], 
+         \[ScriptCapitalF][5, 3, 4, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][628], 
+         \[ScriptCapitalF][5, 3, 4, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][629], 
+         \[ScriptCapitalF][5, 3, 4, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][630], 
+         \[ScriptCapitalF][5, 3, 4, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][631], 
+         \[ScriptCapitalF][5, 3, 4, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][632], 
+         \[ScriptCapitalF][5, 3, 4, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][633], 
+         \[ScriptCapitalF][5, 3, 4, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][634], 
+         \[ScriptCapitalF][5, 3, 4, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][635], 
+         \[ScriptCapitalF][5, 3, 4, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][636], 
+         \[ScriptCapitalF][5, 3, 5, 1, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][637], 
+         \[ScriptCapitalF][5, 3, 5, 2, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][638], 
+         \[ScriptCapitalF][5, 3, 5, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][639], 
+         \[ScriptCapitalF][5, 3, 5, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][640], 
+         \[ScriptCapitalF][5, 3, 5, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][641], 
+         \[ScriptCapitalF][5, 3, 5, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][642], 
+         \[ScriptCapitalF][5, 3, 5, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][643], 
+         \[ScriptCapitalF][5, 3, 5, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][644], 
+         \[ScriptCapitalF][5, 3, 5, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][645], 
+         \[ScriptCapitalF][5, 3, 5, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][646], 
+         \[ScriptCapitalF][5, 3, 5, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][647], 
+         \[ScriptCapitalF][5, 3, 5, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][648], 
+         \[ScriptCapitalF][5, 3, 5, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][649], 
+         \[ScriptCapitalF][5, 3, 5, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][650], 
+         \[ScriptCapitalF][5, 3, 5, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][651], 
+         \[ScriptCapitalF][5, 3, 5, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][652], 
+         \[ScriptCapitalF][5, 3, 5, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][653], 
+         \[ScriptCapitalF][5, 3, 5, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][654], 
+         \[ScriptCapitalF][5, 3, 5, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][655], 
+         \[ScriptCapitalF][5, 3, 5, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][656], 
+         \[ScriptCapitalF][5, 3, 5, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][657], 
+         \[ScriptCapitalF][5, 3, 5, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][658], 
+         \[ScriptCapitalF][5, 3, 5, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][659], 
+         \[ScriptCapitalF][5, 3, 5, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][660], 
+         \[ScriptCapitalF][5, 3, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][661], 
+         \[ScriptCapitalF][5, 3, 5, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][662], 
+         \[ScriptCapitalF][5, 3, 5, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][663], 
+         \[ScriptCapitalF][5, 3, 5, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][664], 
+         \[ScriptCapitalF][5, 3, 5, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][665], 
+         \[ScriptCapitalF][5, 4, 2, 2, 1, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][666], 
+         \[ScriptCapitalF][5, 4, 2, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][667], 
+         \[ScriptCapitalF][5, 4, 2, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][668], 
+         \[ScriptCapitalF][5, 4, 2, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][669], 
+         \[ScriptCapitalF][5, 4, 3, 1, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][670], 
+         \[ScriptCapitalF][5, 4, 3, 2, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][671], 
+         \[ScriptCapitalF][5, 4, 3, 3, 1, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][672], 
+         \[ScriptCapitalF][5, 4, 3, 3, 1, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][673], 
+         \[ScriptCapitalF][5, 4, 3, 3, 1, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][674], 
+         \[ScriptCapitalF][5, 4, 3, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][675], 
+         \[ScriptCapitalF][5, 4, 3, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][676], 
+         \[ScriptCapitalF][5, 4, 3, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][677], 
+         \[ScriptCapitalF][5, 4, 3, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][678], 
+         \[ScriptCapitalF][5, 4, 3, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][679], 
+         \[ScriptCapitalF][5, 4, 3, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][680], 
+         \[ScriptCapitalF][5, 4, 3, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][681], 
+         \[ScriptCapitalF][5, 4, 3, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][682], 
+         \[ScriptCapitalF][5, 4, 3, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][683], 
+         \[ScriptCapitalF][5, 4, 3, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][684], 
+         \[ScriptCapitalF][5, 4, 3, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][685], 
+         \[ScriptCapitalF][5, 4, 3, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][686], 
+         \[ScriptCapitalF][5, 4, 3, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][687], 
+         \[ScriptCapitalF][5, 4, 3, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][688], 
+         \[ScriptCapitalF][5, 4, 3, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][689], 
+         \[ScriptCapitalF][5, 4, 3, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][690], 
+         \[ScriptCapitalF][5, 4, 3, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][691], 
+         \[ScriptCapitalF][5, 4, 3, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][692], 
+         \[ScriptCapitalF][5, 4, 3, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][693], 
+         \[ScriptCapitalF][5, 4, 3, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][694], 
+         \[ScriptCapitalF][5, 4, 3, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][695], 
+         \[ScriptCapitalF][5, 4, 3, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][696], 
+         \[ScriptCapitalF][5, 4, 3, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][697], 
+         \[ScriptCapitalF][5, 4, 3, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][698], 
+         \[ScriptCapitalF][5, 4, 4, 1, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][699], 
+         \[ScriptCapitalF][5, 4, 4, 2, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][700], 
+         \[ScriptCapitalF][5, 4, 4, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][701], 
+         \[ScriptCapitalF][5, 4, 4, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][702], 
+         \[ScriptCapitalF][5, 4, 4, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][703], 
+         \[ScriptCapitalF][5, 4, 4, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][704], 
+         \[ScriptCapitalF][5, 4, 4, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][705], 
+         \[ScriptCapitalF][5, 4, 4, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][706], 
+         \[ScriptCapitalF][5, 4, 4, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][707], 
+         \[ScriptCapitalF][5, 4, 4, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][708], 
+         \[ScriptCapitalF][5, 4, 4, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][709], 
+         \[ScriptCapitalF][5, 4, 4, 4, 1, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][710], 
+         \[ScriptCapitalF][5, 4, 4, 4, 1, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][711], 
+         \[ScriptCapitalF][5, 4, 4, 4, 1, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][712], 
+         \[ScriptCapitalF][5, 4, 4, 4, 1, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][713], 
+         \[ScriptCapitalF][5, 4, 4, 4, 3, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][714], 
+         \[ScriptCapitalF][5, 4, 4, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][715], 
+         \[ScriptCapitalF][5, 4, 4, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][716], 
+         \[ScriptCapitalF][5, 4, 4, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][717], 
+         \[ScriptCapitalF][5, 4, 4, 4, 4, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][718], 
+         \[ScriptCapitalF][5, 4, 4, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][719], 
+         \[ScriptCapitalF][5, 4, 4, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][720], 
+         \[ScriptCapitalF][5, 4, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][721], 
+         \[ScriptCapitalF][5, 4, 4, 4, 5, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][722], 
+         \[ScriptCapitalF][5, 4, 4, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][723], 
+         \[ScriptCapitalF][5, 4, 4, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][724], 
+         \[ScriptCapitalF][5, 4, 4, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][725], 
+         \[ScriptCapitalF][5, 4, 4, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][726], 
+         \[ScriptCapitalF][5, 4, 4, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][727], 
+         \[ScriptCapitalF][5, 4, 4, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][728], 
+         \[ScriptCapitalF][5, 4, 4, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][729], 
+         \[ScriptCapitalF][5, 4, 4, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][730], 
+         \[ScriptCapitalF][5, 4, 4, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][731], 
+         \[ScriptCapitalF][5, 4, 4, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][732], 
+         \[ScriptCapitalF][5, 4, 4, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][733], 
+         \[ScriptCapitalF][5, 4, 4, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][734], 
+         \[ScriptCapitalF][5, 4, 5, 1, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][735], 
+         \[ScriptCapitalF][5, 4, 5, 2, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][736], 
+         \[ScriptCapitalF][5, 4, 5, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][737], 
+         \[ScriptCapitalF][5, 4, 5, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][738], 
+         \[ScriptCapitalF][5, 4, 5, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][739], 
+         \[ScriptCapitalF][5, 4, 5, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][740], 
+         \[ScriptCapitalF][5, 4, 5, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][741], 
+         \[ScriptCapitalF][5, 4, 5, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][742], 
+         \[ScriptCapitalF][5, 4, 5, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][743], 
+         \[ScriptCapitalF][5, 4, 5, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][744], 
+         \[ScriptCapitalF][5, 4, 5, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][745], 
+         \[ScriptCapitalF][5, 4, 5, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][746], 
+         \[ScriptCapitalF][5, 4, 5, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][747], 
+         \[ScriptCapitalF][5, 4, 5, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][748], 
+         \[ScriptCapitalF][5, 4, 5, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][749], 
+         \[ScriptCapitalF][5, 4, 5, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][750], 
+         \[ScriptCapitalF][5, 4, 5, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][751], 
+         \[ScriptCapitalF][5, 4, 5, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][752], 
+         \[ScriptCapitalF][5, 4, 5, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][753], 
+         \[ScriptCapitalF][5, 4, 5, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][754], 
+         \[ScriptCapitalF][5, 4, 5, 5, 1, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][755], 
+         \[ScriptCapitalF][5, 4, 5, 5, 1, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][756], 
+         \[ScriptCapitalF][5, 4, 5, 5, 1, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][757], 
+         \[ScriptCapitalF][5, 4, 5, 5, 1, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][758], 
+         \[ScriptCapitalF][5, 4, 5, 5, 3, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][759], 
+         \[ScriptCapitalF][5, 4, 5, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][760], 
+         \[ScriptCapitalF][5, 4, 5, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][761], 
+         \[ScriptCapitalF][5, 4, 5, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][762], 
+         \[ScriptCapitalF][5, 4, 5, 5, 4, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][763], 
+         \[ScriptCapitalF][5, 4, 5, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][764], 
+         \[ScriptCapitalF][5, 4, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][765], 
+         \[ScriptCapitalF][5, 4, 5, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][766], 
+         \[ScriptCapitalF][5, 4, 5, 5, 5, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][767], 
+         \[ScriptCapitalF][5, 4, 5, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][768], 
+         \[ScriptCapitalF][5, 4, 5, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][769], 
+         \[ScriptCapitalF][5, 4, 5, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][770], 
+         \[ScriptCapitalF][5, 5, 2, 1, 2, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][771], 
+         \[ScriptCapitalF][5, 5, 2, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][772], 
+         \[ScriptCapitalF][5, 5, 2, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][773], 
+         \[ScriptCapitalF][5, 5, 2, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][774], 
+         \[ScriptCapitalF][5, 5, 3, 1, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][775], 
+         \[ScriptCapitalF][5, 5, 3, 2, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][776], 
+         \[ScriptCapitalF][5, 5, 3, 3, 2, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][777], 
+         \[ScriptCapitalF][5, 5, 3, 3, 2, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][778], 
+         \[ScriptCapitalF][5, 5, 3, 3, 2, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][779], 
+         \[ScriptCapitalF][5, 5, 3, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][780], 
+         \[ScriptCapitalF][5, 5, 3, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][781], 
+         \[ScriptCapitalF][5, 5, 3, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][782], 
+         \[ScriptCapitalF][5, 5, 3, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][783], 
+         \[ScriptCapitalF][5, 5, 3, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][784], 
+         \[ScriptCapitalF][5, 5, 3, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][785], 
+         \[ScriptCapitalF][5, 5, 3, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][786], 
+         \[ScriptCapitalF][5, 5, 3, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][787], 
+         \[ScriptCapitalF][5, 5, 3, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][788], 
+         \[ScriptCapitalF][5, 5, 3, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][789], 
+         \[ScriptCapitalF][5, 5, 3, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][790], 
+         \[ScriptCapitalF][5, 5, 3, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][791], 
+         \[ScriptCapitalF][5, 5, 3, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][792], 
+         \[ScriptCapitalF][5, 5, 3, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][793], 
+         \[ScriptCapitalF][5, 5, 3, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][794], 
+         \[ScriptCapitalF][5, 5, 3, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][795], 
+         \[ScriptCapitalF][5, 5, 3, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][796], 
+         \[ScriptCapitalF][5, 5, 3, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][797], 
+         \[ScriptCapitalF][5, 5, 3, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][798], 
+         \[ScriptCapitalF][5, 5, 3, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][799], 
+         \[ScriptCapitalF][5, 5, 3, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][800], 
+         \[ScriptCapitalF][5, 5, 3, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][801], 
+         \[ScriptCapitalF][5, 5, 3, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][802], 
+         \[ScriptCapitalF][5, 5, 3, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][803], 
+         \[ScriptCapitalF][5, 5, 4, 1, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][804], 
+         \[ScriptCapitalF][5, 5, 4, 2, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][805], 
+         \[ScriptCapitalF][5, 5, 4, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][806], 
+         \[ScriptCapitalF][5, 5, 4, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][807], 
+         \[ScriptCapitalF][5, 5, 4, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][808], 
+         \[ScriptCapitalF][5, 5, 4, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][809], 
+         \[ScriptCapitalF][5, 5, 4, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][810], 
+         \[ScriptCapitalF][5, 5, 4, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][811], 
+         \[ScriptCapitalF][5, 5, 4, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][812], 
+         \[ScriptCapitalF][5, 5, 4, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][813], 
+         \[ScriptCapitalF][5, 5, 4, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][814], 
+         \[ScriptCapitalF][5, 5, 4, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][815], 
+         \[ScriptCapitalF][5, 5, 4, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][816], 
+         \[ScriptCapitalF][5, 5, 4, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][817], 
+         \[ScriptCapitalF][5, 5, 4, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][818], 
+         \[ScriptCapitalF][5, 5, 4, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][819], 
+         \[ScriptCapitalF][5, 5, 4, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][820], 
+         \[ScriptCapitalF][5, 5, 4, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][821], 
+         \[ScriptCapitalF][5, 5, 4, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][822], 
+         \[ScriptCapitalF][5, 5, 4, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][823], 
+         \[ScriptCapitalF][5, 5, 4, 5, 2, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][824], 
+         \[ScriptCapitalF][5, 5, 4, 5, 2, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][825], 
+         \[ScriptCapitalF][5, 5, 4, 5, 2, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][826], 
+         \[ScriptCapitalF][5, 5, 4, 5, 2, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][827], 
+         \[ScriptCapitalF][5, 5, 4, 5, 3, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][828], 
+         \[ScriptCapitalF][5, 5, 4, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][829], 
+         \[ScriptCapitalF][5, 5, 4, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][830], 
+         \[ScriptCapitalF][5, 5, 4, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][831], 
+         \[ScriptCapitalF][5, 5, 4, 5, 4, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][832], 
+         \[ScriptCapitalF][5, 5, 4, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][833], 
+         \[ScriptCapitalF][5, 5, 4, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][834], 
+         \[ScriptCapitalF][5, 5, 4, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][835], 
+         \[ScriptCapitalF][5, 5, 4, 5, 5, 1] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][836], 
+         \[ScriptCapitalF][5, 5, 4, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][837], 
+         \[ScriptCapitalF][5, 5, 4, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][838], 
+         \[ScriptCapitalF][5, 5, 4, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][839], 
+         \[ScriptCapitalF][5, 5, 5, 1, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][840], 
+         \[ScriptCapitalF][5, 5, 5, 2, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][841], 
+         \[ScriptCapitalF][5, 5, 5, 3, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][842], 
+         \[ScriptCapitalF][5, 5, 5, 3, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][843], 
+         \[ScriptCapitalF][5, 5, 5, 3, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][844], 
+         \[ScriptCapitalF][5, 5, 5, 3, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][845], 
+         \[ScriptCapitalF][5, 5, 5, 3, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][846], 
+         \[ScriptCapitalF][5, 5, 5, 3, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][847], 
+         \[ScriptCapitalF][5, 5, 5, 3, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][848], 
+         \[ScriptCapitalF][5, 5, 5, 3, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][849], 
+         \[ScriptCapitalF][5, 5, 5, 3, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][850], 
+         \[ScriptCapitalF][5, 5, 5, 4, 2, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][851], 
+         \[ScriptCapitalF][5, 5, 5, 4, 2, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][852], 
+         \[ScriptCapitalF][5, 5, 5, 4, 2, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][853], 
+         \[ScriptCapitalF][5, 5, 5, 4, 2, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][854], 
+         \[ScriptCapitalF][5, 5, 5, 4, 3, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][855], 
+         \[ScriptCapitalF][5, 5, 5, 4, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][856], 
+         \[ScriptCapitalF][5, 5, 5, 4, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][857], 
+         \[ScriptCapitalF][5, 5, 5, 4, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][858], 
+         \[ScriptCapitalF][5, 5, 5, 4, 4, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][859], 
+         \[ScriptCapitalF][5, 5, 5, 4, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][860], 
+         \[ScriptCapitalF][5, 5, 5, 4, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][861], 
+         \[ScriptCapitalF][5, 5, 5, 4, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][862], 
+         \[ScriptCapitalF][5, 5, 5, 4, 5, 2] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][863], 
+         \[ScriptCapitalF][5, 5, 5, 4, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][864], 
+         \[ScriptCapitalF][5, 5, 5, 4, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][865], 
+         \[ScriptCapitalF][5, 5, 5, 4, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][866], 
+         \[ScriptCapitalF][5, 5, 5, 5, 3, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][867], 
+         \[ScriptCapitalF][5, 5, 5, 5, 3, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][868], 
+         \[ScriptCapitalF][5, 5, 5, 5, 3, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][869], 
+         \[ScriptCapitalF][5, 5, 5, 5, 4, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][870], 
+         \[ScriptCapitalF][5, 5, 5, 5, 4, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][871], 
+         \[ScriptCapitalF][5, 5, 5, 5, 4, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][872], 
+         \[ScriptCapitalF][5, 5, 5, 5, 5, 3] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][873], 
+         \[ScriptCapitalF][5, 5, 5, 5, 5, 4] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][874], 
+         \[ScriptCapitalF][5, 5, 5, 5, 5, 5] -> 
+          Anyonica`PolyhedralSystems`PackagePrivate`z$5028[1][875]}], 
+       Selectable -> False, Editable -> False, SelectWithContents -> True], 
+      "}"}]], "Input"]}]
