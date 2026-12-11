@@ -1,0 +1,2909 @@
+Notebook[{Cell[BoxData[InterpretationBox[DynamicModuleBox[
+      {Typeset`open = False}, TemplateBox[{"Association", 
+        StyleBox["\"Large amount of data\"", "IconizedCustomName", 
+         StripOnInput -> False], GridBox[
+         {{RowBox[{TagBox["\"Head: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["Association", "IconizedItem"]}]}, 
+          {RowBox[{TagBox["\"Length: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["2", "IconizedItem"]}]}, 
+          {RowBox[{TagBox["\"Byte count: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["1251616", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+          "Column", GridBoxItemSize -> {"Columns" -> {{Automatic}}, 
+           "Rows" -> {{Automatic}}}], Dynamic[Typeset`open]}, 
+       "IconizedObject"]], <|"Transforms" -> 
+       {\[ScriptCapitalF][2, 2, 2, 2, 1, 1] -> \[ScriptCapitalF][2, 2, 2, 2, 
+          1, 1], \[ScriptCapitalF][2, 2, 3, 3, 1, 4] -> 
+         (g[1]*g[2]*\[ScriptCapitalF][2, 2, 3, 3, 1, 4])/(g[3]*g[4]), 
+        \[ScriptCapitalF][2, 2, 4, 4, 1, 3] -> 
+         (g[1]*g[2]*\[ScriptCapitalF][2, 2, 4, 4, 1, 3])/(g[3]*g[4]), 
+        \[ScriptCapitalF][2, 2, 5, 5, 1, 6] -> 
+         (g[1]*g[2]*\[ScriptCapitalF][2, 2, 5, 5, 1, 6])/(g[5]*g[6]), 
+        \[ScriptCapitalF][2, 2, 6, 6, 1, 5] -> 
+         (g[1]*g[2]*\[ScriptCapitalF][2, 2, 6, 6, 1, 5])/(g[5]*g[6]), 
+        \[ScriptCapitalF][2, 3, 2, 3, 4, 4] -> 
+         (g[3]*g[20]*\[ScriptCapitalF][2, 3, 2, 3, 4, 4])/(g[4]*g[7]), 
+        \[ScriptCapitalF][2, 3, 3, 2, 4, 1] -> 
+         (g[3]*g[21]*\[ScriptCapitalF][2, 3, 3, 2, 4, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][2, 3, 3, 5, 4, 6] -> 
+         (g[3]*g[22]*\[ScriptCapitalF][2, 3, 3, 5, 4, 6])/(g[6]*g[10]), 
+        \[ScriptCapitalF][2, 3, 3, 6, 4, 5] -> 
+         (g[3]*g[23]*\[ScriptCapitalF][2, 3, 3, 6, 4, 5])/(g[5]*g[9]), 
+        \[ScriptCapitalF][2, 3, 4, 1, 4, 2] -> 
+         (g[3]*g[24]*\[ScriptCapitalF][2, 3, 4, 1, 4, 2])/(g[2]*g[11]), 
+        \[ScriptCapitalF][2, 3, 4, 5, 4, 6] -> 
+         (g[3]*g[25]*\[ScriptCapitalF][2, 3, 4, 5, 4, 6])/(g[6]*g[13]), 
+        \[ScriptCapitalF][2, 3, 4, 6, 4, 5] -> 
+         (g[3]*g[26]*\[ScriptCapitalF][2, 3, 4, 6, 4, 5])/(g[5]*g[12]), 
+        \[ScriptCapitalF][2, 3, 5, 3, 4, 4] -> 
+         (g[3]*g[27]*\[ScriptCapitalF][2, 3, 5, 3, 4, 4])/(g[4]*g[15]), 
+        \[ScriptCapitalF][2, 3, 5, 4, 4, 3] -> 
+         (g[28]*\[ScriptCapitalF][2, 3, 5, 4, 4, 3])/g[14], 
+        \[ScriptCapitalF][2, 3, 5, 5, 4, 6] -> 
+         (g[3]*g[29]*\[ScriptCapitalF][2, 3, 5, 5, 4, 6])/(g[6]*g[16]), 
+        \[ScriptCapitalF][2, 3, 6, 3, 4, 4] -> 
+         (g[3]*g[30]*\[ScriptCapitalF][2, 3, 6, 3, 4, 4])/(g[4]*g[18]), 
+        \[ScriptCapitalF][2, 3, 6, 4, 4, 3] -> 
+         (g[31]*\[ScriptCapitalF][2, 3, 6, 4, 4, 3])/g[17], 
+        \[ScriptCapitalF][2, 3, 6, 6, 4, 5] -> 
+         (g[3]*g[32]*\[ScriptCapitalF][2, 3, 6, 6, 4, 5])/(g[5]*g[19]), 
+        \[ScriptCapitalF][2, 4, 2, 4, 3, 3] -> 
+         (g[4]*g[7]*\[ScriptCapitalF][2, 4, 2, 4, 3, 3])/(g[3]*g[20]), 
+        \[ScriptCapitalF][2, 4, 3, 1, 3, 2] -> 
+         (g[4]*g[8]*\[ScriptCapitalF][2, 4, 3, 1, 3, 2])/(g[2]*g[21]), 
+        \[ScriptCapitalF][2, 4, 3, 5, 3, 6] -> 
+         (g[4]*g[9]*\[ScriptCapitalF][2, 4, 3, 5, 3, 6])/(g[6]*g[23]), 
+        \[ScriptCapitalF][2, 4, 3, 6, 3, 5] -> 
+         (g[4]*g[10]*\[ScriptCapitalF][2, 4, 3, 6, 3, 5])/(g[5]*g[22]), 
+        \[ScriptCapitalF][2, 4, 4, 2, 3, 1] -> 
+         (g[4]*g[11]*\[ScriptCapitalF][2, 4, 4, 2, 3, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][2, 4, 4, 5, 3, 6] -> 
+         (g[4]*g[12]*\[ScriptCapitalF][2, 4, 4, 5, 3, 6])/(g[6]*g[26]), 
+        \[ScriptCapitalF][2, 4, 4, 6, 3, 5] -> 
+         (g[4]*g[13]*\[ScriptCapitalF][2, 4, 4, 6, 3, 5])/(g[5]*g[25]), 
+        \[ScriptCapitalF][2, 4, 5, 3, 3, 4] -> 
+         (g[14]*\[ScriptCapitalF][2, 4, 5, 3, 3, 4])/g[28], 
+        \[ScriptCapitalF][2, 4, 5, 4, 3, 3] -> 
+         (g[4]*g[15]*\[ScriptCapitalF][2, 4, 5, 4, 3, 3])/(g[3]*g[27]), 
+        \[ScriptCapitalF][2, 4, 5, 6, 3, 5] -> 
+         (g[4]*g[16]*\[ScriptCapitalF][2, 4, 5, 6, 3, 5])/(g[5]*g[29]), 
+        \[ScriptCapitalF][2, 4, 6, 3, 3, 4] -> 
+         (g[17]*\[ScriptCapitalF][2, 4, 6, 3, 3, 4])/g[31], 
+        \[ScriptCapitalF][2, 4, 6, 4, 3, 3] -> 
+         (g[4]*g[18]*\[ScriptCapitalF][2, 4, 6, 4, 3, 3])/(g[3]*g[30]), 
+        \[ScriptCapitalF][2, 4, 6, 5, 3, 6] -> 
+         (g[4]*g[19]*\[ScriptCapitalF][2, 4, 6, 5, 3, 6])/(g[6]*g[32]), 
+        \[ScriptCapitalF][2, 5, 2, 5, 6, 6] -> 
+         (g[5]*g[48]*\[ScriptCapitalF][2, 5, 2, 5, 6, 6])/(g[6]*g[33]), 
+        \[ScriptCapitalF][2, 5, 3, 3, 6, 4] -> 
+         (g[5]*g[49]*\[ScriptCapitalF][2, 5, 3, 3, 6, 4])/(g[4]*g[35]), 
+        \[ScriptCapitalF][2, 5, 3, 4, 6, 3] -> 
+         (g[5]*g[50]*\[ScriptCapitalF][2, 5, 3, 4, 6, 3])/(g[3]*g[34]), 
+        \[ScriptCapitalF][2, 5, 3, 5, 6, 6] -> 
+         (g[5]*g[51]*\[ScriptCapitalF][2, 5, 3, 5, 6, 6])/(g[6]*g[36]), 
+        \[ScriptCapitalF][2, 5, 4, 3, 6, 4] -> 
+         (g[5]*g[52]*\[ScriptCapitalF][2, 5, 4, 3, 6, 4])/(g[4]*g[38]), 
+        \[ScriptCapitalF][2, 5, 4, 4, 6, 3] -> 
+         (g[5]*g[53]*\[ScriptCapitalF][2, 5, 4, 4, 6, 3])/(g[3]*g[37]), 
+        \[ScriptCapitalF][2, 5, 4, 6, 6, 5] -> 
+         (g[54]*\[ScriptCapitalF][2, 5, 4, 6, 6, 5])/g[39], 
+        \[ScriptCapitalF][2, 5, 5, 2, 6, 1] -> 
+         (g[5]*g[55]*\[ScriptCapitalF][2, 5, 5, 2, 6, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][2, 5, 5, 3, 6, 4] -> 
+         (g[5]*g[56]*\[ScriptCapitalF][2, 5, 5, 3, 6, 4])/(g[4]*g[41]), 
+        \[ScriptCapitalF][2, 5, 5, 5, 6, 6] -> 
+         (g[5]*g[57]*\[ScriptCapitalF][2, 5, 5, 5, 6, 6])/(g[6]*g[43]), 
+        \[ScriptCapitalF][2, 5, 5, 6, 6, 5] -> 
+         (g[58]*\[ScriptCapitalF][2, 5, 5, 6, 6, 5])/g[42], 
+        \[ScriptCapitalF][2, 5, 6, 1, 6, 2] -> 
+         (g[5]*g[59]*\[ScriptCapitalF][2, 5, 6, 1, 6, 2])/(g[2]*g[44]), 
+        \[ScriptCapitalF][2, 5, 6, 4, 6, 3] -> 
+         (g[5]*g[60]*\[ScriptCapitalF][2, 5, 6, 4, 6, 3])/(g[3]*g[45]), 
+        \[ScriptCapitalF][2, 5, 6, 5, 6, 6] -> 
+         (g[5]*g[61]*\[ScriptCapitalF][2, 5, 6, 5, 6, 6])/(g[6]*g[47]), 
+        \[ScriptCapitalF][2, 5, 6, 6, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][2, 5, 6, 6, 6, 5])/g[46], 
+        \[ScriptCapitalF][2, 6, 2, 6, 5, 5] -> 
+         (g[6]*g[33]*\[ScriptCapitalF][2, 6, 2, 6, 5, 5])/(g[5]*g[48]), 
+        \[ScriptCapitalF][2, 6, 3, 3, 5, 4] -> 
+         (g[6]*g[34]*\[ScriptCapitalF][2, 6, 3, 3, 5, 4])/(g[4]*g[50]), 
+        \[ScriptCapitalF][2, 6, 3, 4, 5, 3] -> 
+         (g[6]*g[35]*\[ScriptCapitalF][2, 6, 3, 4, 5, 3])/(g[3]*g[49]), 
+        \[ScriptCapitalF][2, 6, 3, 6, 5, 5] -> 
+         (g[6]*g[36]*\[ScriptCapitalF][2, 6, 3, 6, 5, 5])/(g[5]*g[51]), 
+        \[ScriptCapitalF][2, 6, 4, 3, 5, 4] -> 
+         (g[6]*g[37]*\[ScriptCapitalF][2, 6, 4, 3, 5, 4])/(g[4]*g[53]), 
+        \[ScriptCapitalF][2, 6, 4, 4, 5, 3] -> 
+         (g[6]*g[38]*\[ScriptCapitalF][2, 6, 4, 4, 5, 3])/(g[3]*g[52]), 
+        \[ScriptCapitalF][2, 6, 4, 5, 5, 6] -> 
+         (g[39]*\[ScriptCapitalF][2, 6, 4, 5, 5, 6])/g[54], 
+        \[ScriptCapitalF][2, 6, 5, 1, 5, 2] -> 
+         (g[6]*g[40]*\[ScriptCapitalF][2, 6, 5, 1, 5, 2])/(g[2]*g[55]), 
+        \[ScriptCapitalF][2, 6, 5, 4, 5, 3] -> 
+         (g[6]*g[41]*\[ScriptCapitalF][2, 6, 5, 4, 5, 3])/(g[3]*g[56]), 
+        \[ScriptCapitalF][2, 6, 5, 5, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][2, 6, 5, 5, 5, 6])/g[58], 
+        \[ScriptCapitalF][2, 6, 5, 6, 5, 5] -> 
+         (g[6]*g[43]*\[ScriptCapitalF][2, 6, 5, 6, 5, 5])/(g[5]*g[57]), 
+        \[ScriptCapitalF][2, 6, 6, 2, 5, 1] -> 
+         (g[6]*g[44]*\[ScriptCapitalF][2, 6, 6, 2, 5, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][2, 6, 6, 3, 5, 4] -> 
+         (g[6]*g[45]*\[ScriptCapitalF][2, 6, 6, 3, 5, 4])/(g[4]*g[60]), 
+        \[ScriptCapitalF][2, 6, 6, 5, 5, 6] -> 
+         (g[46]*\[ScriptCapitalF][2, 6, 6, 5, 5, 6])/g[62], 
+        \[ScriptCapitalF][2, 6, 6, 6, 5, 5] -> 
+         (g[6]*g[47]*\[ScriptCapitalF][2, 6, 6, 6, 5, 5])/(g[5]*g[61]), 
+        \[ScriptCapitalF][3, 2, 2, 3, 4, 1] -> 
+         (g[7]*g[20]*\[ScriptCapitalF][3, 2, 2, 3, 4, 1])/(g[1]*g[2]), 
+        \[ScriptCapitalF][3, 2, 3, 2, 4, 4] -> 
+         (g[7]*g[21]*\[ScriptCapitalF][3, 2, 3, 2, 4, 4])/(g[3]*g[11]), 
+        \[ScriptCapitalF][3, 2, 3, 5, 4, 4] -> 
+         (g[7]*g[22]*\[ScriptCapitalF][3, 2, 3, 5, 4, 4])/(g[3]*g[12]), 
+        \[ScriptCapitalF][3, 2, 3, 6, 4, 4] -> 
+         (g[7]*g[23]*\[ScriptCapitalF][3, 2, 3, 6, 4, 4])/(g[3]*g[13]), 
+        \[ScriptCapitalF][3, 2, 4, 1, 4, 3] -> 
+         (g[7]*g[24]*\[ScriptCapitalF][3, 2, 4, 1, 4, 3])/(g[4]*g[8]), 
+        \[ScriptCapitalF][3, 2, 4, 5, 4, 3] -> 
+         (g[7]*g[25]*\[ScriptCapitalF][3, 2, 4, 5, 4, 3])/(g[4]*g[9]), 
+        \[ScriptCapitalF][3, 2, 4, 6, 4, 3] -> 
+         (g[7]*g[26]*\[ScriptCapitalF][3, 2, 4, 6, 4, 3])/(g[4]*g[10]), 
+        \[ScriptCapitalF][3, 2, 5, 3, 4, 6] -> 
+         (g[7]*g[27]*\[ScriptCapitalF][3, 2, 5, 3, 4, 6])/(g[5]*g[17]), 
+        \[ScriptCapitalF][3, 2, 5, 4, 4, 6] -> 
+         (g[7]*g[28]*\[ScriptCapitalF][3, 2, 5, 4, 4, 6])/(g[5]*g[18]), 
+        \[ScriptCapitalF][3, 2, 5, 5, 4, 6] -> 
+         (g[7]*g[29]*\[ScriptCapitalF][3, 2, 5, 5, 4, 6])/(g[5]*g[19]), 
+        \[ScriptCapitalF][3, 2, 6, 3, 4, 5] -> 
+         (g[7]*g[30]*\[ScriptCapitalF][3, 2, 6, 3, 4, 5])/(g[6]*g[14]), 
+        \[ScriptCapitalF][3, 2, 6, 4, 4, 5] -> 
+         (g[7]*g[31]*\[ScriptCapitalF][3, 2, 6, 4, 4, 5])/(g[6]*g[15]), 
+        \[ScriptCapitalF][3, 2, 6, 6, 4, 5] -> 
+         (g[7]*g[32]*\[ScriptCapitalF][3, 2, 6, 6, 4, 5])/(g[6]*g[16]), 
+        \[ScriptCapitalF][3, 3, 2, 2, 1, 4] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 2, 2, 1, 4])/(g[7]*g[11]), 
+        \[ScriptCapitalF][3, 3, 2, 5, 6, 4] -> 
+         (g[10]*g[48]*\[ScriptCapitalF][3, 3, 2, 5, 6, 4])/(g[7]*g[12]), 
+        \[ScriptCapitalF][3, 3, 2, 6, 5, 4] -> 
+         (g[9]*g[33]*\[ScriptCapitalF][3, 3, 2, 6, 5, 4])/(g[7]*g[13]), 
+        \[ScriptCapitalF][3, 3, 3, 3, 1, 1] -> \[ScriptCapitalF][3, 3, 3, 3, 
+          1, 1], \[ScriptCapitalF][3, 3, 3, 3, 1, 5] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 3, 3, 1, 5])/(g[9]*g[14]), 
+        \[ScriptCapitalF][3, 3, 3, 3, 1, 6] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 3, 3, 1, 6])/(g[10]*g[17]), 
+        \[ScriptCapitalF][3, 3, 3, 3, 5, 1] -> 
+         (g[9]*g[34]*\[ScriptCapitalF][3, 3, 3, 3, 5, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][3, 3, 3, 3, 5, 5] -> 
+         (g[34]*\[ScriptCapitalF][3, 3, 3, 3, 5, 5])/g[14], 
+        \[ScriptCapitalF][3, 3, 3, 3, 5, 6] -> 
+         (g[9]*g[34]*\[ScriptCapitalF][3, 3, 3, 3, 5, 6])/(g[10]*g[17]), 
+        \[ScriptCapitalF][3, 3, 3, 3, 6, 1] -> 
+         (g[10]*g[49]*\[ScriptCapitalF][3, 3, 3, 3, 6, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][3, 3, 3, 3, 6, 5] -> 
+         (g[10]*g[49]*\[ScriptCapitalF][3, 3, 3, 3, 6, 5])/(g[9]*g[14]), 
+        \[ScriptCapitalF][3, 3, 3, 3, 6, 6] -> 
+         (g[49]*\[ScriptCapitalF][3, 3, 3, 3, 6, 6])/g[17], 
+        \[ScriptCapitalF][3, 3, 3, 4, 5, 5] -> 
+         (g[35]*\[ScriptCapitalF][3, 3, 3, 4, 5, 5])/g[15], 
+        \[ScriptCapitalF][3, 3, 3, 4, 5, 6] -> 
+         (g[9]*g[35]*\[ScriptCapitalF][3, 3, 3, 4, 5, 6])/(g[10]*g[18]), 
+        \[ScriptCapitalF][3, 3, 3, 4, 6, 5] -> 
+         (g[10]*g[50]*\[ScriptCapitalF][3, 3, 3, 4, 6, 5])/(g[9]*g[15]), 
+        \[ScriptCapitalF][3, 3, 3, 4, 6, 6] -> 
+         (g[50]*\[ScriptCapitalF][3, 3, 3, 4, 6, 6])/g[18], 
+        \[ScriptCapitalF][3, 3, 3, 5, 6, 6] -> 
+         (g[51]*\[ScriptCapitalF][3, 3, 3, 5, 6, 6])/g[19], 
+        \[ScriptCapitalF][3, 3, 3, 6, 5, 5] -> 
+         (g[36]*\[ScriptCapitalF][3, 3, 3, 6, 5, 5])/g[16], 
+        \[ScriptCapitalF][3, 3, 4, 3, 5, 5] -> 
+         (g[9]*g[37]*\[ScriptCapitalF][3, 3, 4, 3, 5, 5])/(g[12]*g[14]), 
+        \[ScriptCapitalF][3, 3, 4, 3, 5, 6] -> 
+         (g[9]*g[37]*\[ScriptCapitalF][3, 3, 4, 3, 5, 6])/(g[13]*g[17]), 
+        \[ScriptCapitalF][3, 3, 4, 3, 6, 5] -> 
+         (g[10]*g[52]*\[ScriptCapitalF][3, 3, 4, 3, 6, 5])/(g[12]*g[14]), 
+        \[ScriptCapitalF][3, 3, 4, 3, 6, 6] -> 
+         (g[10]*g[52]*\[ScriptCapitalF][3, 3, 4, 3, 6, 6])/(g[13]*g[17]), 
+        \[ScriptCapitalF][3, 3, 4, 4, 1, 2] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 4, 4, 1, 2])/(g[7]*g[11]), 
+        \[ScriptCapitalF][3, 3, 4, 4, 1, 5] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 4, 4, 1, 5])/(g[12]*g[15]), 
+        \[ScriptCapitalF][3, 3, 4, 4, 1, 6] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 4, 4, 1, 6])/(g[13]*g[18]), 
+        \[ScriptCapitalF][3, 3, 4, 4, 5, 2] -> 
+         (g[9]*g[38]*\[ScriptCapitalF][3, 3, 4, 4, 5, 2])/(g[7]*g[11]), 
+        \[ScriptCapitalF][3, 3, 4, 4, 5, 5] -> 
+         (g[9]*g[38]*\[ScriptCapitalF][3, 3, 4, 4, 5, 5])/(g[12]*g[15]), 
+        \[ScriptCapitalF][3, 3, 4, 4, 5, 6] -> 
+         (g[9]*g[38]*\[ScriptCapitalF][3, 3, 4, 4, 5, 6])/(g[13]*g[18]), 
+        \[ScriptCapitalF][3, 3, 4, 4, 6, 2] -> 
+         (g[10]*g[53]*\[ScriptCapitalF][3, 3, 4, 4, 6, 2])/(g[7]*g[11]), 
+        \[ScriptCapitalF][3, 3, 4, 4, 6, 5] -> 
+         (g[10]*g[53]*\[ScriptCapitalF][3, 3, 4, 4, 6, 5])/(g[12]*g[15]), 
+        \[ScriptCapitalF][3, 3, 4, 4, 6, 6] -> 
+         (g[10]*g[53]*\[ScriptCapitalF][3, 3, 4, 4, 6, 6])/(g[13]*g[18]), 
+        \[ScriptCapitalF][3, 3, 4, 5, 5, 6] -> 
+         (g[9]*g[39]*\[ScriptCapitalF][3, 3, 4, 5, 5, 6])/(g[13]*g[19]), 
+        \[ScriptCapitalF][3, 3, 4, 6, 6, 5] -> 
+         (g[10]*g[54]*\[ScriptCapitalF][3, 3, 4, 6, 6, 5])/(g[12]*g[16]), 
+        \[ScriptCapitalF][3, 3, 5, 1, 5, 3] -> 
+         (g[9]*g[40]*\[ScriptCapitalF][3, 3, 5, 1, 5, 3])/(g[8]*g[14]), 
+        \[ScriptCapitalF][3, 3, 5, 2, 6, 4] -> 
+         (g[10]*g[55]*\[ScriptCapitalF][3, 3, 5, 2, 6, 4])/(g[11]*g[15]), 
+        \[ScriptCapitalF][3, 3, 5, 3, 6, 6] -> 
+         (g[10]*g[56]*\[ScriptCapitalF][3, 3, 5, 3, 6, 6])/(g[16]*g[17]), 
+        \[ScriptCapitalF][3, 3, 5, 4, 5, 6] -> 
+         (g[9]*g[41]*\[ScriptCapitalF][3, 3, 5, 4, 5, 6])/(g[16]*g[18]), 
+        \[ScriptCapitalF][3, 3, 5, 5, 1, 3] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 5, 5, 1, 3])/(g[9]*g[14]), 
+        \[ScriptCapitalF][3, 3, 5, 5, 1, 4] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 5, 5, 1, 4])/(g[12]*g[15]), 
+        \[ScriptCapitalF][3, 3, 5, 5, 1, 6] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 5, 5, 1, 6])/(g[16]*g[19]), 
+        \[ScriptCapitalF][3, 3, 5, 5, 5, 3] -> 
+         (g[42]*\[ScriptCapitalF][3, 3, 5, 5, 5, 3])/g[14], 
+        \[ScriptCapitalF][3, 3, 5, 5, 5, 4] -> 
+         (g[9]*g[42]*\[ScriptCapitalF][3, 3, 5, 5, 5, 4])/(g[12]*g[15]), 
+        \[ScriptCapitalF][3, 3, 5, 5, 5, 6] -> 
+         (g[9]*g[42]*\[ScriptCapitalF][3, 3, 5, 5, 5, 6])/(g[16]*g[19]), 
+        \[ScriptCapitalF][3, 3, 5, 5, 6, 3] -> 
+         (g[10]*g[57]*\[ScriptCapitalF][3, 3, 5, 5, 6, 3])/(g[9]*g[14]), 
+        \[ScriptCapitalF][3, 3, 5, 5, 6, 4] -> 
+         (g[10]*g[57]*\[ScriptCapitalF][3, 3, 5, 5, 6, 4])/(g[12]*g[15]), 
+        \[ScriptCapitalF][3, 3, 5, 5, 6, 6] -> 
+         (g[10]*g[57]*\[ScriptCapitalF][3, 3, 5, 5, 6, 6])/(g[16]*g[19]), 
+        \[ScriptCapitalF][3, 3, 5, 6, 5, 3] -> 
+         (g[9]*g[43]*\[ScriptCapitalF][3, 3, 5, 6, 5, 3])/(g[10]*g[14]), 
+        \[ScriptCapitalF][3, 3, 5, 6, 5, 4] -> 
+         (g[9]*g[43]*\[ScriptCapitalF][3, 3, 5, 6, 5, 4])/(g[13]*g[15]), 
+        \[ScriptCapitalF][3, 3, 5, 6, 6, 3] -> 
+         (g[58]*\[ScriptCapitalF][3, 3, 5, 6, 6, 3])/g[14], 
+        \[ScriptCapitalF][3, 3, 5, 6, 6, 4] -> 
+         (g[10]*g[58]*\[ScriptCapitalF][3, 3, 5, 6, 6, 4])/(g[13]*g[15]), 
+        \[ScriptCapitalF][3, 3, 6, 1, 6, 3] -> 
+         (g[10]*g[59]*\[ScriptCapitalF][3, 3, 6, 1, 6, 3])/(g[8]*g[17]), 
+        \[ScriptCapitalF][3, 3, 6, 2, 5, 4] -> 
+         (g[9]*g[44]*\[ScriptCapitalF][3, 3, 6, 2, 5, 4])/(g[11]*g[18]), 
+        \[ScriptCapitalF][3, 3, 6, 3, 5, 5] -> 
+         (g[9]*g[45]*\[ScriptCapitalF][3, 3, 6, 3, 5, 5])/(g[14]*g[19]), 
+        \[ScriptCapitalF][3, 3, 6, 4, 6, 5] -> 
+         (g[10]*g[60]*\[ScriptCapitalF][3, 3, 6, 4, 6, 5])/(g[15]*g[19]), 
+        \[ScriptCapitalF][3, 3, 6, 5, 5, 3] -> 
+         (g[46]*\[ScriptCapitalF][3, 3, 6, 5, 5, 3])/g[17], 
+        \[ScriptCapitalF][3, 3, 6, 5, 5, 4] -> 
+         (g[9]*g[46]*\[ScriptCapitalF][3, 3, 6, 5, 5, 4])/(g[12]*g[18]), 
+        \[ScriptCapitalF][3, 3, 6, 5, 6, 3] -> 
+         (g[10]*g[61]*\[ScriptCapitalF][3, 3, 6, 5, 6, 3])/(g[9]*g[17]), 
+        \[ScriptCapitalF][3, 3, 6, 5, 6, 4] -> 
+         (g[10]*g[61]*\[ScriptCapitalF][3, 3, 6, 5, 6, 4])/(g[12]*g[18]), 
+        \[ScriptCapitalF][3, 3, 6, 6, 1, 3] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 6, 6, 1, 3])/(g[10]*g[17]), 
+        \[ScriptCapitalF][3, 3, 6, 6, 1, 4] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 6, 6, 1, 4])/(g[13]*g[18]), 
+        \[ScriptCapitalF][3, 3, 6, 6, 1, 5] -> 
+         (g[1]*g[8]*\[ScriptCapitalF][3, 3, 6, 6, 1, 5])/(g[16]*g[19]), 
+        \[ScriptCapitalF][3, 3, 6, 6, 5, 3] -> 
+         (g[9]*g[47]*\[ScriptCapitalF][3, 3, 6, 6, 5, 3])/(g[10]*g[17]), 
+        \[ScriptCapitalF][3, 3, 6, 6, 5, 4] -> 
+         (g[9]*g[47]*\[ScriptCapitalF][3, 3, 6, 6, 5, 4])/(g[13]*g[18]), 
+        \[ScriptCapitalF][3, 3, 6, 6, 5, 5] -> 
+         (g[9]*g[47]*\[ScriptCapitalF][3, 3, 6, 6, 5, 5])/(g[16]*g[19]), 
+        \[ScriptCapitalF][3, 3, 6, 6, 6, 3] -> 
+         (g[62]*\[ScriptCapitalF][3, 3, 6, 6, 6, 3])/g[17], 
+        \[ScriptCapitalF][3, 3, 6, 6, 6, 4] -> 
+         (g[10]*g[62]*\[ScriptCapitalF][3, 3, 6, 6, 6, 4])/(g[13]*g[18]), 
+        \[ScriptCapitalF][3, 3, 6, 6, 6, 5] -> 
+         (g[10]*g[62]*\[ScriptCapitalF][3, 3, 6, 6, 6, 5])/(g[16]*g[19]), 
+        \[ScriptCapitalF][3, 4, 2, 1, 2, 3] -> 
+         (g[2]*g[11]*\[ScriptCapitalF][3, 4, 2, 1, 2, 3])/(g[8]*g[20]), 
+        \[ScriptCapitalF][3, 4, 2, 5, 6, 3] -> 
+         (g[13]*g[48]*\[ScriptCapitalF][3, 4, 2, 5, 6, 3])/(g[9]*g[20]), 
+        \[ScriptCapitalF][3, 4, 2, 6, 5, 3] -> 
+         (g[12]*g[33]*\[ScriptCapitalF][3, 4, 2, 6, 5, 3])/(g[10]*g[20]), 
+        \[ScriptCapitalF][3, 4, 3, 3, 5, 5] -> 
+         (g[12]*g[34]*\[ScriptCapitalF][3, 4, 3, 3, 5, 5])/(g[14]*g[22]), 
+        \[ScriptCapitalF][3, 4, 3, 3, 5, 6] -> 
+         (g[12]*g[34]*\[ScriptCapitalF][3, 4, 3, 3, 5, 6])/(g[17]*g[23]), 
+        \[ScriptCapitalF][3, 4, 3, 3, 6, 5] -> 
+         (g[13]*g[49]*\[ScriptCapitalF][3, 4, 3, 3, 6, 5])/(g[14]*g[22]), 
+        \[ScriptCapitalF][3, 4, 3, 3, 6, 6] -> 
+         (g[13]*g[49]*\[ScriptCapitalF][3, 4, 3, 3, 6, 6])/(g[17]*g[23]), 
+        \[ScriptCapitalF][3, 4, 3, 4, 2, 2] -> 
+         (g[3]*g[11]*\[ScriptCapitalF][3, 4, 3, 4, 2, 2])/(g[7]*g[21]), 
+        \[ScriptCapitalF][3, 4, 3, 4, 2, 5] -> 
+         (g[3]*g[11]*\[ScriptCapitalF][3, 4, 3, 4, 2, 5])/(g[15]*g[22]), 
+        \[ScriptCapitalF][3, 4, 3, 4, 2, 6] -> 
+         (g[3]*g[11]*\[ScriptCapitalF][3, 4, 3, 4, 2, 6])/(g[18]*g[23]), 
+        \[ScriptCapitalF][3, 4, 3, 4, 5, 2] -> 
+         (g[12]*g[35]*\[ScriptCapitalF][3, 4, 3, 4, 5, 2])/(g[7]*g[21]), 
+        \[ScriptCapitalF][3, 4, 3, 4, 5, 5] -> 
+         (g[12]*g[35]*\[ScriptCapitalF][3, 4, 3, 4, 5, 5])/(g[15]*g[22]), 
+        \[ScriptCapitalF][3, 4, 3, 4, 5, 6] -> 
+         (g[12]*g[35]*\[ScriptCapitalF][3, 4, 3, 4, 5, 6])/(g[18]*g[23]), 
+        \[ScriptCapitalF][3, 4, 3, 4, 6, 2] -> 
+         (g[13]*g[50]*\[ScriptCapitalF][3, 4, 3, 4, 6, 2])/(g[7]*g[21]), 
+        \[ScriptCapitalF][3, 4, 3, 4, 6, 5] -> 
+         (g[13]*g[50]*\[ScriptCapitalF][3, 4, 3, 4, 6, 5])/(g[15]*g[22]), 
+        \[ScriptCapitalF][3, 4, 3, 4, 6, 6] -> 
+         (g[13]*g[50]*\[ScriptCapitalF][3, 4, 3, 4, 6, 6])/(g[18]*g[23]), 
+        \[ScriptCapitalF][3, 4, 3, 5, 6, 6] -> 
+         (g[13]*g[51]*\[ScriptCapitalF][3, 4, 3, 5, 6, 6])/(g[19]*g[23]), 
+        \[ScriptCapitalF][3, 4, 3, 6, 5, 5] -> 
+         (g[12]*g[36]*\[ScriptCapitalF][3, 4, 3, 6, 5, 5])/(g[16]*g[22]), 
+        \[ScriptCapitalF][3, 4, 4, 3, 2, 1] -> 
+         (g[4]*g[11]*\[ScriptCapitalF][3, 4, 4, 3, 2, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][3, 4, 4, 3, 2, 5] -> 
+         (g[4]*g[11]*\[ScriptCapitalF][3, 4, 4, 3, 2, 5])/(g[14]*g[25]), 
+        \[ScriptCapitalF][3, 4, 4, 3, 2, 6] -> 
+         (g[4]*g[11]*\[ScriptCapitalF][3, 4, 4, 3, 2, 6])/(g[17]*g[26]), 
+        \[ScriptCapitalF][3, 4, 4, 3, 5, 1] -> 
+         (g[12]*g[37]*\[ScriptCapitalF][3, 4, 4, 3, 5, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][3, 4, 4, 3, 5, 5] -> 
+         (g[12]*g[37]*\[ScriptCapitalF][3, 4, 4, 3, 5, 5])/(g[14]*g[25]), 
+        \[ScriptCapitalF][3, 4, 4, 3, 5, 6] -> 
+         (g[12]*g[37]*\[ScriptCapitalF][3, 4, 4, 3, 5, 6])/(g[17]*g[26]), 
+        \[ScriptCapitalF][3, 4, 4, 3, 6, 1] -> 
+         (g[13]*g[52]*\[ScriptCapitalF][3, 4, 4, 3, 6, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][3, 4, 4, 3, 6, 5] -> 
+         (g[13]*g[52]*\[ScriptCapitalF][3, 4, 4, 3, 6, 5])/(g[14]*g[25]), 
+        \[ScriptCapitalF][3, 4, 4, 3, 6, 6] -> 
+         (g[13]*g[52]*\[ScriptCapitalF][3, 4, 4, 3, 6, 6])/(g[17]*g[26]), 
+        \[ScriptCapitalF][3, 4, 4, 4, 5, 5] -> 
+         (g[12]*g[38]*\[ScriptCapitalF][3, 4, 4, 4, 5, 5])/(g[15]*g[25]), 
+        \[ScriptCapitalF][3, 4, 4, 4, 5, 6] -> 
+         (g[12]*g[38]*\[ScriptCapitalF][3, 4, 4, 4, 5, 6])/(g[18]*g[26]), 
+        \[ScriptCapitalF][3, 4, 4, 4, 6, 5] -> 
+         (g[13]*g[53]*\[ScriptCapitalF][3, 4, 4, 4, 6, 5])/(g[15]*g[25]), 
+        \[ScriptCapitalF][3, 4, 4, 4, 6, 6] -> 
+         (g[13]*g[53]*\[ScriptCapitalF][3, 4, 4, 4, 6, 6])/(g[18]*g[26]), 
+        \[ScriptCapitalF][3, 4, 4, 5, 5, 6] -> 
+         (g[12]*g[39]*\[ScriptCapitalF][3, 4, 4, 5, 5, 6])/(g[19]*g[26]), 
+        \[ScriptCapitalF][3, 4, 4, 6, 6, 5] -> 
+         (g[13]*g[54]*\[ScriptCapitalF][3, 4, 4, 6, 6, 5])/(g[16]*g[25]), 
+        \[ScriptCapitalF][3, 4, 5, 1, 5, 3] -> 
+         (g[12]*g[40]*\[ScriptCapitalF][3, 4, 5, 1, 5, 3])/(g[8]*g[27]), 
+        \[ScriptCapitalF][3, 4, 5, 2, 6, 4] -> 
+         (g[13]*g[55]*\[ScriptCapitalF][3, 4, 5, 2, 6, 4])/(g[11]*g[28]), 
+        \[ScriptCapitalF][3, 4, 5, 3, 6, 5] -> 
+         (g[13]*g[56]*\[ScriptCapitalF][3, 4, 5, 3, 6, 5])/(g[14]*g[29]), 
+        \[ScriptCapitalF][3, 4, 5, 4, 5, 5] -> 
+         (g[12]*g[41]*\[ScriptCapitalF][3, 4, 5, 4, 5, 5])/(g[15]*g[29]), 
+        \[ScriptCapitalF][3, 4, 5, 5, 5, 3] -> 
+         (g[12]*g[42]*\[ScriptCapitalF][3, 4, 5, 5, 5, 3])/(g[9]*g[27]), 
+        \[ScriptCapitalF][3, 4, 5, 5, 5, 4] -> 
+         (g[42]*\[ScriptCapitalF][3, 4, 5, 5, 5, 4])/g[28], 
+        \[ScriptCapitalF][3, 4, 5, 5, 6, 3] -> 
+         (g[13]*g[57]*\[ScriptCapitalF][3, 4, 5, 5, 6, 3])/(g[9]*g[27]), 
+        \[ScriptCapitalF][3, 4, 5, 5, 6, 4] -> 
+         (g[13]*g[57]*\[ScriptCapitalF][3, 4, 5, 5, 6, 4])/(g[12]*g[28]), 
+        \[ScriptCapitalF][3, 4, 5, 6, 2, 3] -> 
+         (g[5]*g[11]*\[ScriptCapitalF][3, 4, 5, 6, 2, 3])/(g[10]*g[27]), 
+        \[ScriptCapitalF][3, 4, 5, 6, 2, 4] -> 
+         (g[5]*g[11]*\[ScriptCapitalF][3, 4, 5, 6, 2, 4])/(g[13]*g[28]), 
+        \[ScriptCapitalF][3, 4, 5, 6, 2, 5] -> 
+         (g[5]*g[11]*\[ScriptCapitalF][3, 4, 5, 6, 2, 5])/(g[16]*g[29]), 
+        \[ScriptCapitalF][3, 4, 5, 6, 5, 3] -> 
+         (g[12]*g[43]*\[ScriptCapitalF][3, 4, 5, 6, 5, 3])/(g[10]*g[27]), 
+        \[ScriptCapitalF][3, 4, 5, 6, 5, 4] -> 
+         (g[12]*g[43]*\[ScriptCapitalF][3, 4, 5, 6, 5, 4])/(g[13]*g[28]), 
+        \[ScriptCapitalF][3, 4, 5, 6, 5, 5] -> 
+         (g[12]*g[43]*\[ScriptCapitalF][3, 4, 5, 6, 5, 5])/(g[16]*g[29]), 
+        \[ScriptCapitalF][3, 4, 5, 6, 6, 3] -> 
+         (g[13]*g[58]*\[ScriptCapitalF][3, 4, 5, 6, 6, 3])/(g[10]*g[27]), 
+        \[ScriptCapitalF][3, 4, 5, 6, 6, 4] -> 
+         (g[58]*\[ScriptCapitalF][3, 4, 5, 6, 6, 4])/g[28], 
+        \[ScriptCapitalF][3, 4, 5, 6, 6, 5] -> 
+         (g[13]*g[58]*\[ScriptCapitalF][3, 4, 5, 6, 6, 5])/(g[16]*g[29]), 
+        \[ScriptCapitalF][3, 4, 6, 1, 6, 3] -> 
+         (g[13]*g[59]*\[ScriptCapitalF][3, 4, 6, 1, 6, 3])/(g[8]*g[30]), 
+        \[ScriptCapitalF][3, 4, 6, 2, 5, 4] -> 
+         (g[12]*g[44]*\[ScriptCapitalF][3, 4, 6, 2, 5, 4])/(g[11]*g[31]), 
+        \[ScriptCapitalF][3, 4, 6, 3, 5, 6] -> 
+         (g[12]*g[45]*\[ScriptCapitalF][3, 4, 6, 3, 5, 6])/(g[17]*g[32]), 
+        \[ScriptCapitalF][3, 4, 6, 4, 6, 6] -> 
+         (g[13]*g[60]*\[ScriptCapitalF][3, 4, 6, 4, 6, 6])/(g[18]*g[32]), 
+        \[ScriptCapitalF][3, 4, 6, 5, 2, 3] -> 
+         (g[6]*g[11]*\[ScriptCapitalF][3, 4, 6, 5, 2, 3])/(g[9]*g[30]), 
+        \[ScriptCapitalF][3, 4, 6, 5, 2, 4] -> 
+         (g[6]*g[11]*\[ScriptCapitalF][3, 4, 6, 5, 2, 4])/(g[12]*g[31]), 
+        \[ScriptCapitalF][3, 4, 6, 5, 2, 6] -> 
+         (g[6]*g[11]*\[ScriptCapitalF][3, 4, 6, 5, 2, 6])/(g[19]*g[32]), 
+        \[ScriptCapitalF][3, 4, 6, 5, 5, 3] -> 
+         (g[12]*g[46]*\[ScriptCapitalF][3, 4, 6, 5, 5, 3])/(g[9]*g[30]), 
+        \[ScriptCapitalF][3, 4, 6, 5, 5, 4] -> 
+         (g[46]*\[ScriptCapitalF][3, 4, 6, 5, 5, 4])/g[31], 
+        \[ScriptCapitalF][3, 4, 6, 5, 5, 6] -> 
+         (g[12]*g[46]*\[ScriptCapitalF][3, 4, 6, 5, 5, 6])/(g[19]*g[32]), 
+        \[ScriptCapitalF][3, 4, 6, 5, 6, 3] -> 
+         (g[13]*g[61]*\[ScriptCapitalF][3, 4, 6, 5, 6, 3])/(g[9]*g[30]), 
+        \[ScriptCapitalF][3, 4, 6, 5, 6, 4] -> 
+         (g[13]*g[61]*\[ScriptCapitalF][3, 4, 6, 5, 6, 4])/(g[12]*g[31]), 
+        \[ScriptCapitalF][3, 4, 6, 5, 6, 6] -> 
+         (g[13]*g[61]*\[ScriptCapitalF][3, 4, 6, 5, 6, 6])/(g[19]*g[32]), 
+        \[ScriptCapitalF][3, 4, 6, 6, 5, 3] -> 
+         (g[12]*g[47]*\[ScriptCapitalF][3, 4, 6, 6, 5, 3])/(g[10]*g[30]), 
+        \[ScriptCapitalF][3, 4, 6, 6, 5, 4] -> 
+         (g[12]*g[47]*\[ScriptCapitalF][3, 4, 6, 6, 5, 4])/(g[13]*g[31]), 
+        \[ScriptCapitalF][3, 4, 6, 6, 6, 3] -> 
+         (g[13]*g[62]*\[ScriptCapitalF][3, 4, 6, 6, 6, 3])/(g[10]*g[30]), 
+        \[ScriptCapitalF][3, 4, 6, 6, 6, 4] -> 
+         (g[62]*\[ScriptCapitalF][3, 4, 6, 6, 6, 4])/g[31], 
+        \[ScriptCapitalF][3, 5, 2, 3, 4, 6] -> 
+         (g[15]*g[20]*\[ScriptCapitalF][3, 5, 2, 3, 4, 6])/(g[17]*g[33]), 
+        \[ScriptCapitalF][3, 5, 2, 4, 3, 6] -> 
+         (g[7]*g[14]*\[ScriptCapitalF][3, 5, 2, 4, 3, 6])/(g[18]*g[33]), 
+        \[ScriptCapitalF][3, 5, 2, 5, 6, 6] -> 
+         (g[16]*g[48]*\[ScriptCapitalF][3, 5, 2, 5, 6, 6])/(g[19]*g[33]), 
+        \[ScriptCapitalF][3, 5, 3, 1, 3, 3] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 3, 1, 3, 3])/g[34], 
+        \[ScriptCapitalF][3, 5, 3, 2, 4, 4] -> 
+         (g[15]*g[21]*\[ScriptCapitalF][3, 5, 3, 2, 4, 4])/(g[11]*g[35]), 
+        \[ScriptCapitalF][3, 5, 3, 3, 6, 6] -> 
+         (g[16]*g[49]*\[ScriptCapitalF][3, 5, 3, 3, 6, 6])/(g[17]*g[36]), 
+        \[ScriptCapitalF][3, 5, 3, 4, 6, 6] -> 
+         (g[16]*g[50]*\[ScriptCapitalF][3, 5, 3, 4, 6, 6])/(g[18]*g[36]), 
+        \[ScriptCapitalF][3, 5, 3, 5, 3, 3] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 3, 5, 3, 3])/g[34], 
+        \[ScriptCapitalF][3, 5, 3, 5, 3, 4] -> 
+         (g[9]*g[14]*\[ScriptCapitalF][3, 5, 3, 5, 3, 4])/(g[12]*g[35]), 
+        \[ScriptCapitalF][3, 5, 3, 5, 3, 6] -> 
+         (g[9]*g[14]*\[ScriptCapitalF][3, 5, 3, 5, 3, 6])/(g[19]*g[36]), 
+        \[ScriptCapitalF][3, 5, 3, 5, 4, 3] -> 
+         (g[15]*g[22]*\[ScriptCapitalF][3, 5, 3, 5, 4, 3])/(g[9]*g[34]), 
+        \[ScriptCapitalF][3, 5, 3, 5, 4, 4] -> 
+         (g[15]*g[22]*\[ScriptCapitalF][3, 5, 3, 5, 4, 4])/(g[12]*g[35]), 
+        \[ScriptCapitalF][3, 5, 3, 5, 4, 6] -> 
+         (g[15]*g[22]*\[ScriptCapitalF][3, 5, 3, 5, 4, 6])/(g[19]*g[36]), 
+        \[ScriptCapitalF][3, 5, 3, 5, 6, 3] -> 
+         (g[16]*g[51]*\[ScriptCapitalF][3, 5, 3, 5, 6, 3])/(g[9]*g[34]), 
+        \[ScriptCapitalF][3, 5, 3, 5, 6, 4] -> 
+         (g[16]*g[51]*\[ScriptCapitalF][3, 5, 3, 5, 6, 4])/(g[12]*g[35]), 
+        \[ScriptCapitalF][3, 5, 3, 5, 6, 6] -> 
+         (g[16]*g[51]*\[ScriptCapitalF][3, 5, 3, 5, 6, 6])/(g[19]*g[36]), 
+        \[ScriptCapitalF][3, 5, 3, 6, 3, 3] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 3, 6, 3, 3])/g[34], 
+        \[ScriptCapitalF][3, 5, 3, 6, 3, 4] -> 
+         (g[10]*g[14]*\[ScriptCapitalF][3, 5, 3, 6, 3, 4])/(g[13]*g[35]), 
+        \[ScriptCapitalF][3, 5, 3, 6, 4, 3] -> 
+         (g[15]*g[23]*\[ScriptCapitalF][3, 5, 3, 6, 4, 3])/(g[10]*g[34]), 
+        \[ScriptCapitalF][3, 5, 3, 6, 4, 4] -> 
+         (g[15]*g[23]*\[ScriptCapitalF][3, 5, 3, 6, 4, 4])/(g[13]*g[35]), 
+        \[ScriptCapitalF][3, 5, 4, 1, 4, 3] -> 
+         (g[15]*g[24]*\[ScriptCapitalF][3, 5, 4, 1, 4, 3])/(g[8]*g[37]), 
+        \[ScriptCapitalF][3, 5, 4, 2, 3, 4] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 4, 2, 3, 4])/g[38], 
+        \[ScriptCapitalF][3, 5, 4, 3, 6, 5] -> 
+         (g[16]*g[52]*\[ScriptCapitalF][3, 5, 4, 3, 6, 5])/(g[14]*g[39]), 
+        \[ScriptCapitalF][3, 5, 4, 4, 6, 5] -> 
+         (g[16]*g[53]*\[ScriptCapitalF][3, 5, 4, 4, 6, 5])/(g[15]*g[39]), 
+        \[ScriptCapitalF][3, 5, 4, 5, 3, 3] -> 
+         (g[12]*g[14]*\[ScriptCapitalF][3, 5, 4, 5, 3, 3])/(g[9]*g[37]), 
+        \[ScriptCapitalF][3, 5, 4, 5, 3, 4] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 4, 5, 3, 4])/g[38], 
+        \[ScriptCapitalF][3, 5, 4, 5, 4, 3] -> 
+         (g[15]*g[25]*\[ScriptCapitalF][3, 5, 4, 5, 4, 3])/(g[9]*g[37]), 
+        \[ScriptCapitalF][3, 5, 4, 5, 4, 4] -> 
+         (g[15]*g[25]*\[ScriptCapitalF][3, 5, 4, 5, 4, 4])/(g[12]*g[38]), 
+        \[ScriptCapitalF][3, 5, 4, 6, 3, 3] -> 
+         (g[13]*g[14]*\[ScriptCapitalF][3, 5, 4, 6, 3, 3])/(g[10]*g[37]), 
+        \[ScriptCapitalF][3, 5, 4, 6, 3, 4] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 4, 6, 3, 4])/g[38], 
+        \[ScriptCapitalF][3, 5, 4, 6, 3, 5] -> 
+         (g[13]*g[14]*\[ScriptCapitalF][3, 5, 4, 6, 3, 5])/(g[16]*g[39]), 
+        \[ScriptCapitalF][3, 5, 4, 6, 4, 3] -> 
+         (g[15]*g[26]*\[ScriptCapitalF][3, 5, 4, 6, 4, 3])/(g[10]*g[37]), 
+        \[ScriptCapitalF][3, 5, 4, 6, 4, 4] -> 
+         (g[15]*g[26]*\[ScriptCapitalF][3, 5, 4, 6, 4, 4])/(g[13]*g[38]), 
+        \[ScriptCapitalF][3, 5, 4, 6, 4, 5] -> 
+         (g[15]*g[26]*\[ScriptCapitalF][3, 5, 4, 6, 4, 5])/(g[16]*g[39]), 
+        \[ScriptCapitalF][3, 5, 4, 6, 6, 3] -> 
+         (g[16]*g[54]*\[ScriptCapitalF][3, 5, 4, 6, 6, 3])/(g[10]*g[37]), 
+        \[ScriptCapitalF][3, 5, 4, 6, 6, 4] -> 
+         (g[16]*g[54]*\[ScriptCapitalF][3, 5, 4, 6, 6, 4])/(g[13]*g[38]), 
+        \[ScriptCapitalF][3, 5, 4, 6, 6, 5] -> 
+         (g[54]*\[ScriptCapitalF][3, 5, 4, 6, 6, 5])/g[39], 
+        \[ScriptCapitalF][3, 5, 5, 2, 6, 4] -> 
+         (g[16]*g[55]*\[ScriptCapitalF][3, 5, 5, 2, 6, 4])/(g[11]*g[41]), 
+        \[ScriptCapitalF][3, 5, 5, 3, 3, 1] -> 
+         (g[14]^2*\[ScriptCapitalF][3, 5, 5, 3, 3, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][3, 5, 5, 3, 3, 5] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 5, 3, 3, 5])/g[42], 
+        \[ScriptCapitalF][3, 5, 5, 3, 3, 6] -> 
+         (g[14]^2*\[ScriptCapitalF][3, 5, 5, 3, 3, 6])/(g[17]*g[43]), 
+        \[ScriptCapitalF][3, 5, 5, 3, 4, 1] -> 
+         (g[15]*g[27]*\[ScriptCapitalF][3, 5, 5, 3, 4, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][3, 5, 5, 3, 4, 5] -> 
+         (g[15]*g[27]*\[ScriptCapitalF][3, 5, 5, 3, 4, 5])/(g[14]*g[42]), 
+        \[ScriptCapitalF][3, 5, 5, 3, 4, 6] -> 
+         (g[15]*g[27]*\[ScriptCapitalF][3, 5, 5, 3, 4, 6])/(g[17]*g[43]), 
+        \[ScriptCapitalF][3, 5, 5, 3, 6, 1] -> 
+         (g[16]*g[56]*\[ScriptCapitalF][3, 5, 5, 3, 6, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][3, 5, 5, 3, 6, 5] -> 
+         (g[16]*g[56]*\[ScriptCapitalF][3, 5, 5, 3, 6, 5])/(g[14]*g[42]), 
+        \[ScriptCapitalF][3, 5, 5, 3, 6, 6] -> 
+         (g[16]*g[56]*\[ScriptCapitalF][3, 5, 5, 3, 6, 6])/(g[17]*g[43]), 
+        \[ScriptCapitalF][3, 5, 5, 4, 3, 5] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 5, 4, 3, 5])/g[42], 
+        \[ScriptCapitalF][3, 5, 5, 4, 3, 6] -> 
+         (g[14]*g[15]*\[ScriptCapitalF][3, 5, 5, 4, 3, 6])/(g[18]*g[43]), 
+        \[ScriptCapitalF][3, 5, 5, 4, 4, 5] -> 
+         (g[28]*\[ScriptCapitalF][3, 5, 5, 4, 4, 5])/g[42], 
+        \[ScriptCapitalF][3, 5, 5, 4, 4, 6] -> 
+         (g[15]*g[28]*\[ScriptCapitalF][3, 5, 5, 4, 4, 6])/(g[18]*g[43]), 
+        \[ScriptCapitalF][3, 5, 5, 5, 4, 4] -> 
+         (g[15]*g[29]*\[ScriptCapitalF][3, 5, 5, 5, 4, 4])/(g[12]*g[41]), 
+        \[ScriptCapitalF][3, 5, 5, 5, 4, 6] -> 
+         (g[15]*g[29]*\[ScriptCapitalF][3, 5, 5, 5, 4, 6])/(g[19]*g[43]), 
+        \[ScriptCapitalF][3, 5, 5, 5, 6, 4] -> 
+         (g[16]*g[57]*\[ScriptCapitalF][3, 5, 5, 5, 6, 4])/(g[12]*g[41]), 
+        \[ScriptCapitalF][3, 5, 5, 5, 6, 6] -> 
+         (g[16]*g[57]*\[ScriptCapitalF][3, 5, 5, 5, 6, 6])/(g[19]*g[43]), 
+        \[ScriptCapitalF][3, 5, 5, 6, 3, 4] -> 
+         (g[14]*g[16]*\[ScriptCapitalF][3, 5, 5, 6, 3, 4])/(g[13]*g[41]), 
+        \[ScriptCapitalF][3, 5, 5, 6, 3, 5] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 5, 6, 3, 5])/g[42], 
+        \[ScriptCapitalF][3, 5, 5, 6, 6, 4] -> 
+         (g[16]*g[58]*\[ScriptCapitalF][3, 5, 5, 6, 6, 4])/(g[13]*g[41]), 
+        \[ScriptCapitalF][3, 5, 5, 6, 6, 5] -> 
+         (g[58]*\[ScriptCapitalF][3, 5, 5, 6, 6, 5])/g[42], 
+        \[ScriptCapitalF][3, 5, 6, 1, 6, 3] -> 
+         (g[16]*g[59]*\[ScriptCapitalF][3, 5, 6, 1, 6, 3])/(g[8]*g[45]), 
+        \[ScriptCapitalF][3, 5, 6, 3, 3, 5] -> 
+         (g[17]*\[ScriptCapitalF][3, 5, 6, 3, 3, 5])/g[46], 
+        \[ScriptCapitalF][3, 5, 6, 3, 3, 6] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 6, 3, 3, 6])/g[47], 
+        \[ScriptCapitalF][3, 5, 6, 3, 4, 5] -> 
+         (g[15]*g[30]*\[ScriptCapitalF][3, 5, 6, 3, 4, 5])/(g[14]*g[46]), 
+        \[ScriptCapitalF][3, 5, 6, 3, 4, 6] -> 
+         (g[15]*g[30]*\[ScriptCapitalF][3, 5, 6, 3, 4, 6])/(g[17]*g[47]), 
+        \[ScriptCapitalF][3, 5, 6, 4, 3, 2] -> 
+         (g[14]*g[18]*\[ScriptCapitalF][3, 5, 6, 4, 3, 2])/(g[7]*g[44]), 
+        \[ScriptCapitalF][3, 5, 6, 4, 3, 5] -> 
+         (g[14]*g[18]*\[ScriptCapitalF][3, 5, 6, 4, 3, 5])/(g[15]*g[46]), 
+        \[ScriptCapitalF][3, 5, 6, 4, 3, 6] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 6, 4, 3, 6])/g[47], 
+        \[ScriptCapitalF][3, 5, 6, 4, 4, 2] -> 
+         (g[15]*g[31]*\[ScriptCapitalF][3, 5, 6, 4, 4, 2])/(g[7]*g[44]), 
+        \[ScriptCapitalF][3, 5, 6, 4, 4, 5] -> 
+         (g[31]*\[ScriptCapitalF][3, 5, 6, 4, 4, 5])/g[46], 
+        \[ScriptCapitalF][3, 5, 6, 4, 4, 6] -> 
+         (g[15]*g[31]*\[ScriptCapitalF][3, 5, 6, 4, 4, 6])/(g[18]*g[47]), 
+        \[ScriptCapitalF][3, 5, 6, 4, 6, 2] -> 
+         (g[16]*g[60]*\[ScriptCapitalF][3, 5, 6, 4, 6, 2])/(g[7]*g[44]), 
+        \[ScriptCapitalF][3, 5, 6, 4, 6, 5] -> 
+         (g[16]*g[60]*\[ScriptCapitalF][3, 5, 6, 4, 6, 5])/(g[15]*g[46]), 
+        \[ScriptCapitalF][3, 5, 6, 4, 6, 6] -> 
+         (g[16]*g[60]*\[ScriptCapitalF][3, 5, 6, 4, 6, 6])/(g[18]*g[47]), 
+        \[ScriptCapitalF][3, 5, 6, 5, 3, 3] -> 
+         (g[14]*g[19]*\[ScriptCapitalF][3, 5, 6, 5, 3, 3])/(g[9]*g[45]), 
+        \[ScriptCapitalF][3, 5, 6, 5, 3, 6] -> 
+         (g[14]*\[ScriptCapitalF][3, 5, 6, 5, 3, 6])/g[47], 
+        \[ScriptCapitalF][3, 5, 6, 5, 6, 3] -> 
+         (g[16]*g[61]*\[ScriptCapitalF][3, 5, 6, 5, 6, 3])/(g[9]*g[45]), 
+        \[ScriptCapitalF][3, 5, 6, 5, 6, 6] -> 
+         (g[16]*g[61]*\[ScriptCapitalF][3, 5, 6, 5, 6, 6])/(g[19]*g[47]), 
+        \[ScriptCapitalF][3, 5, 6, 6, 4, 3] -> 
+         (g[15]*g[32]*\[ScriptCapitalF][3, 5, 6, 6, 4, 3])/(g[10]*g[45]), 
+        \[ScriptCapitalF][3, 5, 6, 6, 4, 5] -> 
+         (g[15]*g[32]*\[ScriptCapitalF][3, 5, 6, 6, 4, 5])/(g[16]*g[46]), 
+        \[ScriptCapitalF][3, 5, 6, 6, 6, 3] -> 
+         (g[16]*g[62]*\[ScriptCapitalF][3, 5, 6, 6, 6, 3])/(g[10]*g[45]), 
+        \[ScriptCapitalF][3, 5, 6, 6, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][3, 5, 6, 6, 6, 5])/g[46], 
+        \[ScriptCapitalF][3, 6, 2, 3, 4, 5] -> 
+         (g[18]*g[20]*\[ScriptCapitalF][3, 6, 2, 3, 4, 5])/(g[14]*g[48]), 
+        \[ScriptCapitalF][3, 6, 2, 4, 3, 5] -> 
+         (g[7]*g[17]*\[ScriptCapitalF][3, 6, 2, 4, 3, 5])/(g[15]*g[48]), 
+        \[ScriptCapitalF][3, 6, 2, 6, 5, 5] -> 
+         (g[19]*g[33]*\[ScriptCapitalF][3, 6, 2, 6, 5, 5])/(g[16]*g[48]), 
+        \[ScriptCapitalF][3, 6, 3, 1, 3, 3] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 3, 1, 3, 3])/g[49], 
+        \[ScriptCapitalF][3, 6, 3, 2, 4, 4] -> 
+         (g[18]*g[21]*\[ScriptCapitalF][3, 6, 3, 2, 4, 4])/(g[11]*g[50]), 
+        \[ScriptCapitalF][3, 6, 3, 3, 5, 5] -> 
+         (g[19]*g[34]*\[ScriptCapitalF][3, 6, 3, 3, 5, 5])/(g[14]*g[51]), 
+        \[ScriptCapitalF][3, 6, 3, 4, 5, 5] -> 
+         (g[19]*g[35]*\[ScriptCapitalF][3, 6, 3, 4, 5, 5])/(g[15]*g[51]), 
+        \[ScriptCapitalF][3, 6, 3, 5, 3, 3] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 3, 5, 3, 3])/g[49], 
+        \[ScriptCapitalF][3, 6, 3, 5, 3, 4] -> 
+         (g[9]*g[17]*\[ScriptCapitalF][3, 6, 3, 5, 3, 4])/(g[12]*g[50]), 
+        \[ScriptCapitalF][3, 6, 3, 5, 4, 3] -> 
+         (g[18]*g[22]*\[ScriptCapitalF][3, 6, 3, 5, 4, 3])/(g[9]*g[49]), 
+        \[ScriptCapitalF][3, 6, 3, 5, 4, 4] -> 
+         (g[18]*g[22]*\[ScriptCapitalF][3, 6, 3, 5, 4, 4])/(g[12]*g[50]), 
+        \[ScriptCapitalF][3, 6, 3, 6, 3, 3] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 3, 6, 3, 3])/g[49], 
+        \[ScriptCapitalF][3, 6, 3, 6, 3, 4] -> 
+         (g[10]*g[17]*\[ScriptCapitalF][3, 6, 3, 6, 3, 4])/(g[13]*g[50]), 
+        \[ScriptCapitalF][3, 6, 3, 6, 3, 5] -> 
+         (g[10]*g[17]*\[ScriptCapitalF][3, 6, 3, 6, 3, 5])/(g[16]*g[51]), 
+        \[ScriptCapitalF][3, 6, 3, 6, 4, 3] -> 
+         (g[18]*g[23]*\[ScriptCapitalF][3, 6, 3, 6, 4, 3])/(g[10]*g[49]), 
+        \[ScriptCapitalF][3, 6, 3, 6, 4, 4] -> 
+         (g[18]*g[23]*\[ScriptCapitalF][3, 6, 3, 6, 4, 4])/(g[13]*g[50]), 
+        \[ScriptCapitalF][3, 6, 3, 6, 4, 5] -> 
+         (g[18]*g[23]*\[ScriptCapitalF][3, 6, 3, 6, 4, 5])/(g[16]*g[51]), 
+        \[ScriptCapitalF][3, 6, 3, 6, 5, 3] -> 
+         (g[19]*g[36]*\[ScriptCapitalF][3, 6, 3, 6, 5, 3])/(g[10]*g[49]), 
+        \[ScriptCapitalF][3, 6, 3, 6, 5, 4] -> 
+         (g[19]*g[36]*\[ScriptCapitalF][3, 6, 3, 6, 5, 4])/(g[13]*g[50]), 
+        \[ScriptCapitalF][3, 6, 3, 6, 5, 5] -> 
+         (g[19]*g[36]*\[ScriptCapitalF][3, 6, 3, 6, 5, 5])/(g[16]*g[51]), 
+        \[ScriptCapitalF][3, 6, 4, 1, 4, 3] -> 
+         (g[18]*g[24]*\[ScriptCapitalF][3, 6, 4, 1, 4, 3])/(g[8]*g[52]), 
+        \[ScriptCapitalF][3, 6, 4, 2, 3, 4] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 4, 2, 3, 4])/g[53], 
+        \[ScriptCapitalF][3, 6, 4, 3, 5, 6] -> 
+         (g[19]*g[37]*\[ScriptCapitalF][3, 6, 4, 3, 5, 6])/(g[17]*g[54]), 
+        \[ScriptCapitalF][3, 6, 4, 4, 5, 6] -> 
+         (g[19]*g[38]*\[ScriptCapitalF][3, 6, 4, 4, 5, 6])/(g[18]*g[54]), 
+        \[ScriptCapitalF][3, 6, 4, 5, 3, 3] -> 
+         (g[12]*g[17]*\[ScriptCapitalF][3, 6, 4, 5, 3, 3])/(g[9]*g[52]), 
+        \[ScriptCapitalF][3, 6, 4, 5, 3, 4] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 4, 5, 3, 4])/g[53], 
+        \[ScriptCapitalF][3, 6, 4, 5, 3, 6] -> 
+         (g[12]*g[17]*\[ScriptCapitalF][3, 6, 4, 5, 3, 6])/(g[19]*g[54]), 
+        \[ScriptCapitalF][3, 6, 4, 5, 4, 3] -> 
+         (g[18]*g[25]*\[ScriptCapitalF][3, 6, 4, 5, 4, 3])/(g[9]*g[52]), 
+        \[ScriptCapitalF][3, 6, 4, 5, 4, 4] -> 
+         (g[18]*g[25]*\[ScriptCapitalF][3, 6, 4, 5, 4, 4])/(g[12]*g[53]), 
+        \[ScriptCapitalF][3, 6, 4, 5, 4, 6] -> 
+         (g[18]*g[25]*\[ScriptCapitalF][3, 6, 4, 5, 4, 6])/(g[19]*g[54]), 
+        \[ScriptCapitalF][3, 6, 4, 5, 5, 3] -> 
+         (g[19]*g[39]*\[ScriptCapitalF][3, 6, 4, 5, 5, 3])/(g[9]*g[52]), 
+        \[ScriptCapitalF][3, 6, 4, 5, 5, 4] -> 
+         (g[19]*g[39]*\[ScriptCapitalF][3, 6, 4, 5, 5, 4])/(g[12]*g[53]), 
+        \[ScriptCapitalF][3, 6, 4, 5, 5, 6] -> 
+         (g[39]*\[ScriptCapitalF][3, 6, 4, 5, 5, 6])/g[54], 
+        \[ScriptCapitalF][3, 6, 4, 6, 3, 3] -> 
+         (g[13]*g[17]*\[ScriptCapitalF][3, 6, 4, 6, 3, 3])/(g[10]*g[52]), 
+        \[ScriptCapitalF][3, 6, 4, 6, 3, 4] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 4, 6, 3, 4])/g[53], 
+        \[ScriptCapitalF][3, 6, 4, 6, 4, 3] -> 
+         (g[18]*g[26]*\[ScriptCapitalF][3, 6, 4, 6, 4, 3])/(g[10]*g[52]), 
+        \[ScriptCapitalF][3, 6, 4, 6, 4, 4] -> 
+         (g[18]*g[26]*\[ScriptCapitalF][3, 6, 4, 6, 4, 4])/(g[13]*g[53]), 
+        \[ScriptCapitalF][3, 6, 5, 1, 5, 3] -> 
+         (g[19]*g[40]*\[ScriptCapitalF][3, 6, 5, 1, 5, 3])/(g[8]*g[56]), 
+        \[ScriptCapitalF][3, 6, 5, 3, 3, 5] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 5, 3, 3, 5])/g[57], 
+        \[ScriptCapitalF][3, 6, 5, 3, 3, 6] -> 
+         (g[14]*\[ScriptCapitalF][3, 6, 5, 3, 3, 6])/g[58], 
+        \[ScriptCapitalF][3, 6, 5, 3, 4, 5] -> 
+         (g[18]*g[27]*\[ScriptCapitalF][3, 6, 5, 3, 4, 5])/(g[14]*g[57]), 
+        \[ScriptCapitalF][3, 6, 5, 3, 4, 6] -> 
+         (g[18]*g[27]*\[ScriptCapitalF][3, 6, 5, 3, 4, 6])/(g[17]*g[58]), 
+        \[ScriptCapitalF][3, 6, 5, 4, 3, 2] -> 
+         (g[15]*g[17]*\[ScriptCapitalF][3, 6, 5, 4, 3, 2])/(g[7]*g[55]), 
+        \[ScriptCapitalF][3, 6, 5, 4, 3, 5] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 5, 4, 3, 5])/g[57], 
+        \[ScriptCapitalF][3, 6, 5, 4, 3, 6] -> 
+         (g[15]*g[17]*\[ScriptCapitalF][3, 6, 5, 4, 3, 6])/(g[18]*g[58]), 
+        \[ScriptCapitalF][3, 6, 5, 4, 4, 2] -> 
+         (g[18]*g[28]*\[ScriptCapitalF][3, 6, 5, 4, 4, 2])/(g[7]*g[55]), 
+        \[ScriptCapitalF][3, 6, 5, 4, 4, 5] -> 
+         (g[18]*g[28]*\[ScriptCapitalF][3, 6, 5, 4, 4, 5])/(g[15]*g[57]), 
+        \[ScriptCapitalF][3, 6, 5, 4, 4, 6] -> 
+         (g[28]*\[ScriptCapitalF][3, 6, 5, 4, 4, 6])/g[58], 
+        \[ScriptCapitalF][3, 6, 5, 4, 5, 2] -> 
+         (g[19]*g[41]*\[ScriptCapitalF][3, 6, 5, 4, 5, 2])/(g[7]*g[55]), 
+        \[ScriptCapitalF][3, 6, 5, 4, 5, 5] -> 
+         (g[19]*g[41]*\[ScriptCapitalF][3, 6, 5, 4, 5, 5])/(g[15]*g[57]), 
+        \[ScriptCapitalF][3, 6, 5, 4, 5, 6] -> 
+         (g[19]*g[41]*\[ScriptCapitalF][3, 6, 5, 4, 5, 6])/(g[18]*g[58]), 
+        \[ScriptCapitalF][3, 6, 5, 5, 4, 3] -> 
+         (g[18]*g[29]*\[ScriptCapitalF][3, 6, 5, 5, 4, 3])/(g[9]*g[56]), 
+        \[ScriptCapitalF][3, 6, 5, 5, 4, 6] -> 
+         (g[18]*g[29]*\[ScriptCapitalF][3, 6, 5, 5, 4, 6])/(g[19]*g[58]), 
+        \[ScriptCapitalF][3, 6, 5, 5, 5, 3] -> 
+         (g[19]*g[42]*\[ScriptCapitalF][3, 6, 5, 5, 5, 3])/(g[9]*g[56]), 
+        \[ScriptCapitalF][3, 6, 5, 5, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][3, 6, 5, 5, 5, 6])/g[58], 
+        \[ScriptCapitalF][3, 6, 5, 6, 3, 3] -> 
+         (g[16]*g[17]*\[ScriptCapitalF][3, 6, 5, 6, 3, 3])/(g[10]*g[56]), 
+        \[ScriptCapitalF][3, 6, 5, 6, 3, 5] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 5, 6, 3, 5])/g[57], 
+        \[ScriptCapitalF][3, 6, 5, 6, 5, 3] -> 
+         (g[19]*g[43]*\[ScriptCapitalF][3, 6, 5, 6, 5, 3])/(g[10]*g[56]), 
+        \[ScriptCapitalF][3, 6, 5, 6, 5, 5] -> 
+         (g[19]*g[43]*\[ScriptCapitalF][3, 6, 5, 6, 5, 5])/(g[16]*g[57]), 
+        \[ScriptCapitalF][3, 6, 6, 2, 5, 4] -> 
+         (g[19]*g[44]*\[ScriptCapitalF][3, 6, 6, 2, 5, 4])/(g[11]*g[60]), 
+        \[ScriptCapitalF][3, 6, 6, 3, 3, 1] -> 
+         (g[17]^2*\[ScriptCapitalF][3, 6, 6, 3, 3, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][3, 6, 6, 3, 3, 5] -> 
+         (g[17]^2*\[ScriptCapitalF][3, 6, 6, 3, 3, 5])/(g[14]*g[61]), 
+        \[ScriptCapitalF][3, 6, 6, 3, 3, 6] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 6, 3, 3, 6])/g[62], 
+        \[ScriptCapitalF][3, 6, 6, 3, 4, 1] -> 
+         (g[18]*g[30]*\[ScriptCapitalF][3, 6, 6, 3, 4, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][3, 6, 6, 3, 4, 5] -> 
+         (g[18]*g[30]*\[ScriptCapitalF][3, 6, 6, 3, 4, 5])/(g[14]*g[61]), 
+        \[ScriptCapitalF][3, 6, 6, 3, 4, 6] -> 
+         (g[18]*g[30]*\[ScriptCapitalF][3, 6, 6, 3, 4, 6])/(g[17]*g[62]), 
+        \[ScriptCapitalF][3, 6, 6, 3, 5, 1] -> 
+         (g[19]*g[45]*\[ScriptCapitalF][3, 6, 6, 3, 5, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][3, 6, 6, 3, 5, 5] -> 
+         (g[19]*g[45]*\[ScriptCapitalF][3, 6, 6, 3, 5, 5])/(g[14]*g[61]), 
+        \[ScriptCapitalF][3, 6, 6, 3, 5, 6] -> 
+         (g[19]*g[45]*\[ScriptCapitalF][3, 6, 6, 3, 5, 6])/(g[17]*g[62]), 
+        \[ScriptCapitalF][3, 6, 6, 4, 3, 5] -> 
+         (g[17]*g[18]*\[ScriptCapitalF][3, 6, 6, 4, 3, 5])/(g[15]*g[61]), 
+        \[ScriptCapitalF][3, 6, 6, 4, 3, 6] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 6, 4, 3, 6])/g[62], 
+        \[ScriptCapitalF][3, 6, 6, 4, 4, 5] -> 
+         (g[18]*g[31]*\[ScriptCapitalF][3, 6, 6, 4, 4, 5])/(g[15]*g[61]), 
+        \[ScriptCapitalF][3, 6, 6, 4, 4, 6] -> 
+         (g[31]*\[ScriptCapitalF][3, 6, 6, 4, 4, 6])/g[62], 
+        \[ScriptCapitalF][3, 6, 6, 5, 3, 4] -> 
+         (g[17]*g[19]*\[ScriptCapitalF][3, 6, 6, 5, 3, 4])/(g[12]*g[60]), 
+        \[ScriptCapitalF][3, 6, 6, 5, 3, 6] -> 
+         (g[17]*\[ScriptCapitalF][3, 6, 6, 5, 3, 6])/g[62], 
+        \[ScriptCapitalF][3, 6, 6, 5, 5, 4] -> 
+         (g[19]*g[46]*\[ScriptCapitalF][3, 6, 6, 5, 5, 4])/(g[12]*g[60]), 
+        \[ScriptCapitalF][3, 6, 6, 5, 5, 6] -> 
+         (g[46]*\[ScriptCapitalF][3, 6, 6, 5, 5, 6])/g[62], 
+        \[ScriptCapitalF][3, 6, 6, 6, 4, 4] -> 
+         (g[18]*g[32]*\[ScriptCapitalF][3, 6, 6, 6, 4, 4])/(g[13]*g[60]), 
+        \[ScriptCapitalF][3, 6, 6, 6, 4, 5] -> 
+         (g[18]*g[32]*\[ScriptCapitalF][3, 6, 6, 6, 4, 5])/(g[16]*g[61]), 
+        \[ScriptCapitalF][3, 6, 6, 6, 5, 4] -> 
+         (g[19]*g[47]*\[ScriptCapitalF][3, 6, 6, 6, 5, 4])/(g[13]*g[60]), 
+        \[ScriptCapitalF][3, 6, 6, 6, 5, 5] -> 
+         (g[19]*g[47]*\[ScriptCapitalF][3, 6, 6, 6, 5, 5])/(g[16]*g[61]), 
+        \[ScriptCapitalF][4, 2, 2, 4, 3, 1] -> 
+         (g[7]*g[20]*\[ScriptCapitalF][4, 2, 2, 4, 3, 1])/(g[1]*g[2]), 
+        \[ScriptCapitalF][4, 2, 3, 1, 3, 4] -> 
+         (g[8]*g[20]*\[ScriptCapitalF][4, 2, 3, 1, 3, 4])/(g[3]*g[24]), 
+        \[ScriptCapitalF][4, 2, 3, 5, 3, 4] -> 
+         (g[9]*g[20]*\[ScriptCapitalF][4, 2, 3, 5, 3, 4])/(g[3]*g[25]), 
+        \[ScriptCapitalF][4, 2, 3, 6, 3, 4] -> 
+         (g[10]*g[20]*\[ScriptCapitalF][4, 2, 3, 6, 3, 4])/(g[3]*g[26]), 
+        \[ScriptCapitalF][4, 2, 4, 2, 3, 3] -> 
+         (g[11]*g[20]*\[ScriptCapitalF][4, 2, 4, 2, 3, 3])/(g[4]*g[21]), 
+        \[ScriptCapitalF][4, 2, 4, 5, 3, 3] -> 
+         (g[12]*g[20]*\[ScriptCapitalF][4, 2, 4, 5, 3, 3])/(g[4]*g[22]), 
+        \[ScriptCapitalF][4, 2, 4, 6, 3, 3] -> 
+         (g[13]*g[20]*\[ScriptCapitalF][4, 2, 4, 6, 3, 3])/(g[4]*g[23]), 
+        \[ScriptCapitalF][4, 2, 5, 3, 3, 6] -> 
+         (g[14]*g[20]*\[ScriptCapitalF][4, 2, 5, 3, 3, 6])/(g[5]*g[30]), 
+        \[ScriptCapitalF][4, 2, 5, 4, 3, 6] -> 
+         (g[15]*g[20]*\[ScriptCapitalF][4, 2, 5, 4, 3, 6])/(g[5]*g[31]), 
+        \[ScriptCapitalF][4, 2, 5, 6, 3, 6] -> 
+         (g[16]*g[20]*\[ScriptCapitalF][4, 2, 5, 6, 3, 6])/(g[5]*g[32]), 
+        \[ScriptCapitalF][4, 2, 6, 3, 3, 5] -> 
+         (g[17]*g[20]*\[ScriptCapitalF][4, 2, 6, 3, 3, 5])/(g[6]*g[27]), 
+        \[ScriptCapitalF][4, 2, 6, 4, 3, 5] -> 
+         (g[18]*g[20]*\[ScriptCapitalF][4, 2, 6, 4, 3, 5])/(g[6]*g[28]), 
+        \[ScriptCapitalF][4, 2, 6, 5, 3, 5] -> 
+         (g[19]*g[20]*\[ScriptCapitalF][4, 2, 6, 5, 3, 5])/(g[6]*g[29]), 
+        \[ScriptCapitalF][4, 3, 2, 1, 2, 4] -> 
+         (g[2]*g[21]*\[ScriptCapitalF][4, 3, 2, 1, 2, 4])/(g[7]*g[24]), 
+        \[ScriptCapitalF][4, 3, 2, 5, 6, 4] -> 
+         (g[23]*g[48]*\[ScriptCapitalF][4, 3, 2, 5, 6, 4])/(g[7]*g[25]), 
+        \[ScriptCapitalF][4, 3, 2, 6, 5, 4] -> 
+         (g[22]*g[33]*\[ScriptCapitalF][4, 3, 2, 6, 5, 4])/(g[7]*g[26]), 
+        \[ScriptCapitalF][4, 3, 3, 3, 5, 5] -> 
+         (g[22]*g[34]*\[ScriptCapitalF][4, 3, 3, 3, 5, 5])/(g[9]*g[27]), 
+        \[ScriptCapitalF][4, 3, 3, 3, 5, 6] -> 
+         (g[22]*g[34]*\[ScriptCapitalF][4, 3, 3, 3, 5, 6])/(g[10]*g[30]), 
+        \[ScriptCapitalF][4, 3, 3, 3, 6, 5] -> 
+         (g[23]*g[49]*\[ScriptCapitalF][4, 3, 3, 3, 6, 5])/(g[9]*g[27]), 
+        \[ScriptCapitalF][4, 3, 3, 3, 6, 6] -> 
+         (g[23]*g[49]*\[ScriptCapitalF][4, 3, 3, 3, 6, 6])/(g[10]*g[30]), 
+        \[ScriptCapitalF][4, 3, 3, 4, 2, 1] -> 
+         (g[3]*g[21]*\[ScriptCapitalF][4, 3, 3, 4, 2, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][4, 3, 3, 4, 2, 5] -> 
+         (g[3]*g[21]*\[ScriptCapitalF][4, 3, 3, 4, 2, 5])/(g[9]*g[28]), 
+        \[ScriptCapitalF][4, 3, 3, 4, 2, 6] -> 
+         (g[3]*g[21]*\[ScriptCapitalF][4, 3, 3, 4, 2, 6])/(g[10]*g[31]), 
+        \[ScriptCapitalF][4, 3, 3, 4, 5, 1] -> 
+         (g[22]*g[35]*\[ScriptCapitalF][4, 3, 3, 4, 5, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][4, 3, 3, 4, 5, 5] -> 
+         (g[22]*g[35]*\[ScriptCapitalF][4, 3, 3, 4, 5, 5])/(g[9]*g[28]), 
+        \[ScriptCapitalF][4, 3, 3, 4, 5, 6] -> 
+         (g[22]*g[35]*\[ScriptCapitalF][4, 3, 3, 4, 5, 6])/(g[10]*g[31]), 
+        \[ScriptCapitalF][4, 3, 3, 4, 6, 1] -> 
+         (g[23]*g[50]*\[ScriptCapitalF][4, 3, 3, 4, 6, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][4, 3, 3, 4, 6, 5] -> 
+         (g[23]*g[50]*\[ScriptCapitalF][4, 3, 3, 4, 6, 5])/(g[9]*g[28]), 
+        \[ScriptCapitalF][4, 3, 3, 4, 6, 6] -> 
+         (g[23]*g[50]*\[ScriptCapitalF][4, 3, 3, 4, 6, 6])/(g[10]*g[31]), 
+        \[ScriptCapitalF][4, 3, 3, 5, 6, 5] -> 
+         (g[23]*g[51]*\[ScriptCapitalF][4, 3, 3, 5, 6, 5])/(g[9]*g[29]), 
+        \[ScriptCapitalF][4, 3, 3, 6, 5, 6] -> 
+         (g[22]*g[36]*\[ScriptCapitalF][4, 3, 3, 6, 5, 6])/(g[10]*g[32]), 
+        \[ScriptCapitalF][4, 3, 4, 3, 2, 2] -> 
+         (g[4]*g[21]*\[ScriptCapitalF][4, 3, 4, 3, 2, 2])/(g[11]*g[20]), 
+        \[ScriptCapitalF][4, 3, 4, 3, 2, 5] -> 
+         (g[4]*g[21]*\[ScriptCapitalF][4, 3, 4, 3, 2, 5])/(g[12]*g[27]), 
+        \[ScriptCapitalF][4, 3, 4, 3, 2, 6] -> 
+         (g[4]*g[21]*\[ScriptCapitalF][4, 3, 4, 3, 2, 6])/(g[13]*g[30]), 
+        \[ScriptCapitalF][4, 3, 4, 3, 5, 2] -> 
+         (g[22]*g[37]*\[ScriptCapitalF][4, 3, 4, 3, 5, 2])/(g[11]*g[20]), 
+        \[ScriptCapitalF][4, 3, 4, 3, 5, 5] -> 
+         (g[22]*g[37]*\[ScriptCapitalF][4, 3, 4, 3, 5, 5])/(g[12]*g[27]), 
+        \[ScriptCapitalF][4, 3, 4, 3, 5, 6] -> 
+         (g[22]*g[37]*\[ScriptCapitalF][4, 3, 4, 3, 5, 6])/(g[13]*g[30]), 
+        \[ScriptCapitalF][4, 3, 4, 3, 6, 2] -> 
+         (g[23]*g[52]*\[ScriptCapitalF][4, 3, 4, 3, 6, 2])/(g[11]*g[20]), 
+        \[ScriptCapitalF][4, 3, 4, 3, 6, 5] -> 
+         (g[23]*g[52]*\[ScriptCapitalF][4, 3, 4, 3, 6, 5])/(g[12]*g[27]), 
+        \[ScriptCapitalF][4, 3, 4, 3, 6, 6] -> 
+         (g[23]*g[52]*\[ScriptCapitalF][4, 3, 4, 3, 6, 6])/(g[13]*g[30]), 
+        \[ScriptCapitalF][4, 3, 4, 4, 5, 5] -> 
+         (g[22]*g[38]*\[ScriptCapitalF][4, 3, 4, 4, 5, 5])/(g[12]*g[28]), 
+        \[ScriptCapitalF][4, 3, 4, 4, 5, 6] -> 
+         (g[22]*g[38]*\[ScriptCapitalF][4, 3, 4, 4, 5, 6])/(g[13]*g[31]), 
+        \[ScriptCapitalF][4, 3, 4, 4, 6, 5] -> 
+         (g[23]*g[53]*\[ScriptCapitalF][4, 3, 4, 4, 6, 5])/(g[12]*g[28]), 
+        \[ScriptCapitalF][4, 3, 4, 4, 6, 6] -> 
+         (g[23]*g[53]*\[ScriptCapitalF][4, 3, 4, 4, 6, 6])/(g[13]*g[31]), 
+        \[ScriptCapitalF][4, 3, 4, 5, 5, 5] -> 
+         (g[22]*g[39]*\[ScriptCapitalF][4, 3, 4, 5, 5, 5])/(g[12]*g[29]), 
+        \[ScriptCapitalF][4, 3, 4, 6, 6, 6] -> 
+         (g[23]*g[54]*\[ScriptCapitalF][4, 3, 4, 6, 6, 6])/(g[13]*g[32]), 
+        \[ScriptCapitalF][4, 3, 5, 1, 5, 4] -> 
+         (g[22]*g[40]*\[ScriptCapitalF][4, 3, 5, 1, 5, 4])/(g[15]*g[24]), 
+        \[ScriptCapitalF][4, 3, 5, 2, 6, 3] -> 
+         (g[23]*g[55]*\[ScriptCapitalF][4, 3, 5, 2, 6, 3])/(g[14]*g[21]), 
+        \[ScriptCapitalF][4, 3, 5, 3, 6, 6] -> 
+         (g[23]*g[56]*\[ScriptCapitalF][4, 3, 5, 3, 6, 6])/(g[16]*g[30]), 
+        \[ScriptCapitalF][4, 3, 5, 4, 5, 6] -> 
+         (g[22]*g[41]*\[ScriptCapitalF][4, 3, 5, 4, 5, 6])/(g[16]*g[31]), 
+        \[ScriptCapitalF][4, 3, 5, 5, 5, 3] -> 
+         (g[42]*\[ScriptCapitalF][4, 3, 5, 5, 5, 3])/g[14], 
+        \[ScriptCapitalF][4, 3, 5, 5, 5, 4] -> 
+         (g[22]*g[42]*\[ScriptCapitalF][4, 3, 5, 5, 5, 4])/(g[15]*g[25]), 
+        \[ScriptCapitalF][4, 3, 5, 5, 6, 3] -> 
+         (g[23]*g[57]*\[ScriptCapitalF][4, 3, 5, 5, 6, 3])/(g[14]*g[22]), 
+        \[ScriptCapitalF][4, 3, 5, 5, 6, 4] -> 
+         (g[23]*g[57]*\[ScriptCapitalF][4, 3, 5, 5, 6, 4])/(g[15]*g[25]), 
+        \[ScriptCapitalF][4, 3, 5, 6, 2, 3] -> 
+         (g[5]*g[21]*\[ScriptCapitalF][4, 3, 5, 6, 2, 3])/(g[14]*g[23]), 
+        \[ScriptCapitalF][4, 3, 5, 6, 2, 4] -> 
+         (g[5]*g[21]*\[ScriptCapitalF][4, 3, 5, 6, 2, 4])/(g[15]*g[26]), 
+        \[ScriptCapitalF][4, 3, 5, 6, 2, 6] -> 
+         (g[5]*g[21]*\[ScriptCapitalF][4, 3, 5, 6, 2, 6])/(g[16]*g[32]), 
+        \[ScriptCapitalF][4, 3, 5, 6, 5, 3] -> 
+         (g[22]*g[43]*\[ScriptCapitalF][4, 3, 5, 6, 5, 3])/(g[14]*g[23]), 
+        \[ScriptCapitalF][4, 3, 5, 6, 5, 4] -> 
+         (g[22]*g[43]*\[ScriptCapitalF][4, 3, 5, 6, 5, 4])/(g[15]*g[26]), 
+        \[ScriptCapitalF][4, 3, 5, 6, 5, 6] -> 
+         (g[22]*g[43]*\[ScriptCapitalF][4, 3, 5, 6, 5, 6])/(g[16]*g[32]), 
+        \[ScriptCapitalF][4, 3, 5, 6, 6, 3] -> 
+         (g[58]*\[ScriptCapitalF][4, 3, 5, 6, 6, 3])/g[14], 
+        \[ScriptCapitalF][4, 3, 5, 6, 6, 4] -> 
+         (g[23]*g[58]*\[ScriptCapitalF][4, 3, 5, 6, 6, 4])/(g[15]*g[26]), 
+        \[ScriptCapitalF][4, 3, 5, 6, 6, 6] -> 
+         (g[23]*g[58]*\[ScriptCapitalF][4, 3, 5, 6, 6, 6])/(g[16]*g[32]), 
+        \[ScriptCapitalF][4, 3, 6, 1, 6, 4] -> 
+         (g[23]*g[59]*\[ScriptCapitalF][4, 3, 6, 1, 6, 4])/(g[18]*g[24]), 
+        \[ScriptCapitalF][4, 3, 6, 2, 5, 3] -> 
+         (g[22]*g[44]*\[ScriptCapitalF][4, 3, 6, 2, 5, 3])/(g[17]*g[21]), 
+        \[ScriptCapitalF][4, 3, 6, 3, 5, 5] -> 
+         (g[22]*g[45]*\[ScriptCapitalF][4, 3, 6, 3, 5, 5])/(g[19]*g[27]), 
+        \[ScriptCapitalF][4, 3, 6, 4, 6, 5] -> 
+         (g[23]*g[60]*\[ScriptCapitalF][4, 3, 6, 4, 6, 5])/(g[19]*g[28]), 
+        \[ScriptCapitalF][4, 3, 6, 5, 2, 3] -> 
+         (g[6]*g[21]*\[ScriptCapitalF][4, 3, 6, 5, 2, 3])/(g[17]*g[22]), 
+        \[ScriptCapitalF][4, 3, 6, 5, 2, 4] -> 
+         (g[6]*g[21]*\[ScriptCapitalF][4, 3, 6, 5, 2, 4])/(g[18]*g[25]), 
+        \[ScriptCapitalF][4, 3, 6, 5, 2, 5] -> 
+         (g[6]*g[21]*\[ScriptCapitalF][4, 3, 6, 5, 2, 5])/(g[19]*g[29]), 
+        \[ScriptCapitalF][4, 3, 6, 5, 5, 3] -> 
+         (g[46]*\[ScriptCapitalF][4, 3, 6, 5, 5, 3])/g[17], 
+        \[ScriptCapitalF][4, 3, 6, 5, 5, 4] -> 
+         (g[22]*g[46]*\[ScriptCapitalF][4, 3, 6, 5, 5, 4])/(g[18]*g[25]), 
+        \[ScriptCapitalF][4, 3, 6, 5, 5, 5] -> 
+         (g[22]*g[46]*\[ScriptCapitalF][4, 3, 6, 5, 5, 5])/(g[19]*g[29]), 
+        \[ScriptCapitalF][4, 3, 6, 5, 6, 3] -> 
+         (g[23]*g[61]*\[ScriptCapitalF][4, 3, 6, 5, 6, 3])/(g[17]*g[22]), 
+        \[ScriptCapitalF][4, 3, 6, 5, 6, 4] -> 
+         (g[23]*g[61]*\[ScriptCapitalF][4, 3, 6, 5, 6, 4])/(g[18]*g[25]), 
+        \[ScriptCapitalF][4, 3, 6, 5, 6, 5] -> 
+         (g[23]*g[61]*\[ScriptCapitalF][4, 3, 6, 5, 6, 5])/(g[19]*g[29]), 
+        \[ScriptCapitalF][4, 3, 6, 6, 5, 3] -> 
+         (g[22]*g[47]*\[ScriptCapitalF][4, 3, 6, 6, 5, 3])/(g[17]*g[23]), 
+        \[ScriptCapitalF][4, 3, 6, 6, 5, 4] -> 
+         (g[22]*g[47]*\[ScriptCapitalF][4, 3, 6, 6, 5, 4])/(g[18]*g[26]), 
+        \[ScriptCapitalF][4, 3, 6, 6, 6, 3] -> 
+         (g[62]*\[ScriptCapitalF][4, 3, 6, 6, 6, 3])/g[17], 
+        \[ScriptCapitalF][4, 3, 6, 6, 6, 4] -> 
+         (g[23]*g[62]*\[ScriptCapitalF][4, 3, 6, 6, 6, 4])/(g[18]*g[26]), 
+        \[ScriptCapitalF][4, 4, 2, 2, 1, 3] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 2, 2, 1, 3])/(g[20]*g[21]), 
+        \[ScriptCapitalF][4, 4, 2, 5, 6, 3] -> 
+         (g[26]*g[48]*\[ScriptCapitalF][4, 4, 2, 5, 6, 3])/(g[20]*g[22]), 
+        \[ScriptCapitalF][4, 4, 2, 6, 5, 3] -> 
+         (g[25]*g[33]*\[ScriptCapitalF][4, 4, 2, 6, 5, 3])/(g[20]*g[23]), 
+        \[ScriptCapitalF][4, 4, 3, 3, 1, 2] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 3, 3, 1, 2])/(g[20]*g[21]), 
+        \[ScriptCapitalF][4, 4, 3, 3, 1, 5] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 3, 3, 1, 5])/(g[22]*g[27]), 
+        \[ScriptCapitalF][4, 4, 3, 3, 1, 6] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 3, 3, 1, 6])/(g[23]*g[30]), 
+        \[ScriptCapitalF][4, 4, 3, 3, 5, 2] -> 
+         (g[25]*g[34]*\[ScriptCapitalF][4, 4, 3, 3, 5, 2])/(g[20]*g[21]), 
+        \[ScriptCapitalF][4, 4, 3, 3, 5, 5] -> 
+         (g[25]*g[34]*\[ScriptCapitalF][4, 4, 3, 3, 5, 5])/(g[22]*g[27]), 
+        \[ScriptCapitalF][4, 4, 3, 3, 5, 6] -> 
+         (g[25]*g[34]*\[ScriptCapitalF][4, 4, 3, 3, 5, 6])/(g[23]*g[30]), 
+        \[ScriptCapitalF][4, 4, 3, 3, 6, 2] -> 
+         (g[26]*g[49]*\[ScriptCapitalF][4, 4, 3, 3, 6, 2])/(g[20]*g[21]), 
+        \[ScriptCapitalF][4, 4, 3, 3, 6, 5] -> 
+         (g[26]*g[49]*\[ScriptCapitalF][4, 4, 3, 3, 6, 5])/(g[22]*g[27]), 
+        \[ScriptCapitalF][4, 4, 3, 3, 6, 6] -> 
+         (g[26]*g[49]*\[ScriptCapitalF][4, 4, 3, 3, 6, 6])/(g[23]*g[30]), 
+        \[ScriptCapitalF][4, 4, 3, 4, 5, 5] -> 
+         (g[25]*g[35]*\[ScriptCapitalF][4, 4, 3, 4, 5, 5])/(g[22]*g[28]), 
+        \[ScriptCapitalF][4, 4, 3, 4, 5, 6] -> 
+         (g[25]*g[35]*\[ScriptCapitalF][4, 4, 3, 4, 5, 6])/(g[23]*g[31]), 
+        \[ScriptCapitalF][4, 4, 3, 4, 6, 5] -> 
+         (g[26]*g[50]*\[ScriptCapitalF][4, 4, 3, 4, 6, 5])/(g[22]*g[28]), 
+        \[ScriptCapitalF][4, 4, 3, 4, 6, 6] -> 
+         (g[26]*g[50]*\[ScriptCapitalF][4, 4, 3, 4, 6, 6])/(g[23]*g[31]), 
+        \[ScriptCapitalF][4, 4, 3, 5, 6, 5] -> 
+         (g[26]*g[51]*\[ScriptCapitalF][4, 4, 3, 5, 6, 5])/(g[22]*g[29]), 
+        \[ScriptCapitalF][4, 4, 3, 6, 5, 6] -> 
+         (g[25]*g[36]*\[ScriptCapitalF][4, 4, 3, 6, 5, 6])/(g[23]*g[32]), 
+        \[ScriptCapitalF][4, 4, 4, 3, 5, 5] -> 
+         (g[37]*\[ScriptCapitalF][4, 4, 4, 3, 5, 5])/g[27], 
+        \[ScriptCapitalF][4, 4, 4, 3, 5, 6] -> 
+         (g[25]*g[37]*\[ScriptCapitalF][4, 4, 4, 3, 5, 6])/(g[26]*g[30]), 
+        \[ScriptCapitalF][4, 4, 4, 3, 6, 5] -> 
+         (g[26]*g[52]*\[ScriptCapitalF][4, 4, 4, 3, 6, 5])/(g[25]*g[27]), 
+        \[ScriptCapitalF][4, 4, 4, 3, 6, 6] -> 
+         (g[52]*\[ScriptCapitalF][4, 4, 4, 3, 6, 6])/g[30], 
+        \[ScriptCapitalF][4, 4, 4, 4, 1, 1] -> \[ScriptCapitalF][4, 4, 4, 4, 
+          1, 1], \[ScriptCapitalF][4, 4, 4, 4, 1, 5] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 4, 4, 1, 5])/(g[25]*g[28]), 
+        \[ScriptCapitalF][4, 4, 4, 4, 1, 6] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 4, 4, 1, 6])/(g[26]*g[31]), 
+        \[ScriptCapitalF][4, 4, 4, 4, 5, 1] -> 
+         (g[25]*g[38]*\[ScriptCapitalF][4, 4, 4, 4, 5, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][4, 4, 4, 4, 5, 5] -> 
+         (g[38]*\[ScriptCapitalF][4, 4, 4, 4, 5, 5])/g[28], 
+        \[ScriptCapitalF][4, 4, 4, 4, 5, 6] -> 
+         (g[25]*g[38]*\[ScriptCapitalF][4, 4, 4, 4, 5, 6])/(g[26]*g[31]), 
+        \[ScriptCapitalF][4, 4, 4, 4, 6, 1] -> 
+         (g[26]*g[53]*\[ScriptCapitalF][4, 4, 4, 4, 6, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][4, 4, 4, 4, 6, 5] -> 
+         (g[26]*g[53]*\[ScriptCapitalF][4, 4, 4, 4, 6, 5])/(g[25]*g[28]), 
+        \[ScriptCapitalF][4, 4, 4, 4, 6, 6] -> 
+         (g[53]*\[ScriptCapitalF][4, 4, 4, 4, 6, 6])/g[31], 
+        \[ScriptCapitalF][4, 4, 4, 5, 5, 5] -> 
+         (g[39]*\[ScriptCapitalF][4, 4, 4, 5, 5, 5])/g[29], 
+        \[ScriptCapitalF][4, 4, 4, 6, 6, 6] -> 
+         (g[54]*\[ScriptCapitalF][4, 4, 4, 6, 6, 6])/g[32], 
+        \[ScriptCapitalF][4, 4, 5, 1, 5, 4] -> 
+         (g[25]*g[40]*\[ScriptCapitalF][4, 4, 5, 1, 5, 4])/(g[24]*g[28]), 
+        \[ScriptCapitalF][4, 4, 5, 2, 6, 3] -> 
+         (g[26]*g[55]*\[ScriptCapitalF][4, 4, 5, 2, 6, 3])/(g[21]*g[27]), 
+        \[ScriptCapitalF][4, 4, 5, 3, 6, 5] -> 
+         (g[26]*g[56]*\[ScriptCapitalF][4, 4, 5, 3, 6, 5])/(g[27]*g[29]), 
+        \[ScriptCapitalF][4, 4, 5, 4, 5, 5] -> 
+         (g[25]*g[41]*\[ScriptCapitalF][4, 4, 5, 4, 5, 5])/(g[28]*g[29]), 
+        \[ScriptCapitalF][4, 4, 5, 5, 1, 3] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 5, 5, 1, 3])/(g[22]*g[27]), 
+        \[ScriptCapitalF][4, 4, 5, 5, 1, 4] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 5, 5, 1, 4])/(g[25]*g[28]), 
+        \[ScriptCapitalF][4, 4, 5, 5, 1, 5] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 5, 5, 1, 5])/g[29]^2, 
+        \[ScriptCapitalF][4, 4, 5, 5, 5, 3] -> 
+         (g[25]*g[42]*\[ScriptCapitalF][4, 4, 5, 5, 5, 3])/(g[22]*g[27]), 
+        \[ScriptCapitalF][4, 4, 5, 5, 5, 4] -> 
+         (g[42]*\[ScriptCapitalF][4, 4, 5, 5, 5, 4])/g[28], 
+        \[ScriptCapitalF][4, 4, 5, 5, 5, 5] -> 
+         (g[25]*g[42]*\[ScriptCapitalF][4, 4, 5, 5, 5, 5])/g[29]^2, 
+        \[ScriptCapitalF][4, 4, 5, 5, 6, 3] -> 
+         (g[26]*g[57]*\[ScriptCapitalF][4, 4, 5, 5, 6, 3])/(g[22]*g[27]), 
+        \[ScriptCapitalF][4, 4, 5, 5, 6, 4] -> 
+         (g[26]*g[57]*\[ScriptCapitalF][4, 4, 5, 5, 6, 4])/(g[25]*g[28]), 
+        \[ScriptCapitalF][4, 4, 5, 5, 6, 5] -> 
+         (g[26]*g[57]*\[ScriptCapitalF][4, 4, 5, 5, 6, 5])/g[29]^2, 
+        \[ScriptCapitalF][4, 4, 5, 6, 5, 3] -> 
+         (g[25]*g[43]*\[ScriptCapitalF][4, 4, 5, 6, 5, 3])/(g[23]*g[27]), 
+        \[ScriptCapitalF][4, 4, 5, 6, 5, 4] -> 
+         (g[25]*g[43]*\[ScriptCapitalF][4, 4, 5, 6, 5, 4])/(g[26]*g[28]), 
+        \[ScriptCapitalF][4, 4, 5, 6, 6, 3] -> 
+         (g[26]*g[58]*\[ScriptCapitalF][4, 4, 5, 6, 6, 3])/(g[23]*g[27]), 
+        \[ScriptCapitalF][4, 4, 5, 6, 6, 4] -> 
+         (g[58]*\[ScriptCapitalF][4, 4, 5, 6, 6, 4])/g[28], 
+        \[ScriptCapitalF][4, 4, 6, 1, 6, 4] -> 
+         (g[26]*g[59]*\[ScriptCapitalF][4, 4, 6, 1, 6, 4])/(g[24]*g[31]), 
+        \[ScriptCapitalF][4, 4, 6, 2, 5, 3] -> 
+         (g[25]*g[44]*\[ScriptCapitalF][4, 4, 6, 2, 5, 3])/(g[21]*g[30]), 
+        \[ScriptCapitalF][4, 4, 6, 3, 5, 6] -> 
+         (g[25]*g[45]*\[ScriptCapitalF][4, 4, 6, 3, 5, 6])/(g[30]*g[32]), 
+        \[ScriptCapitalF][4, 4, 6, 4, 6, 6] -> 
+         (g[26]*g[60]*\[ScriptCapitalF][4, 4, 6, 4, 6, 6])/(g[31]*g[32]), 
+        \[ScriptCapitalF][4, 4, 6, 5, 5, 3] -> 
+         (g[25]*g[46]*\[ScriptCapitalF][4, 4, 6, 5, 5, 3])/(g[22]*g[30]), 
+        \[ScriptCapitalF][4, 4, 6, 5, 5, 4] -> 
+         (g[46]*\[ScriptCapitalF][4, 4, 6, 5, 5, 4])/g[31], 
+        \[ScriptCapitalF][4, 4, 6, 5, 6, 3] -> 
+         (g[26]*g[61]*\[ScriptCapitalF][4, 4, 6, 5, 6, 3])/(g[22]*g[30]), 
+        \[ScriptCapitalF][4, 4, 6, 5, 6, 4] -> 
+         (g[26]*g[61]*\[ScriptCapitalF][4, 4, 6, 5, 6, 4])/(g[25]*g[31]), 
+        \[ScriptCapitalF][4, 4, 6, 6, 1, 3] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 6, 6, 1, 3])/(g[23]*g[30]), 
+        \[ScriptCapitalF][4, 4, 6, 6, 1, 4] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 6, 6, 1, 4])/(g[26]*g[31]), 
+        \[ScriptCapitalF][4, 4, 6, 6, 1, 6] -> 
+         (g[1]*g[24]*\[ScriptCapitalF][4, 4, 6, 6, 1, 6])/g[32]^2, 
+        \[ScriptCapitalF][4, 4, 6, 6, 5, 3] -> 
+         (g[25]*g[47]*\[ScriptCapitalF][4, 4, 6, 6, 5, 3])/(g[23]*g[30]), 
+        \[ScriptCapitalF][4, 4, 6, 6, 5, 4] -> 
+         (g[25]*g[47]*\[ScriptCapitalF][4, 4, 6, 6, 5, 4])/(g[26]*g[31]), 
+        \[ScriptCapitalF][4, 4, 6, 6, 5, 6] -> 
+         (g[25]*g[47]*\[ScriptCapitalF][4, 4, 6, 6, 5, 6])/g[32]^2, 
+        \[ScriptCapitalF][4, 4, 6, 6, 6, 3] -> 
+         (g[26]*g[62]*\[ScriptCapitalF][4, 4, 6, 6, 6, 3])/(g[23]*g[30]), 
+        \[ScriptCapitalF][4, 4, 6, 6, 6, 4] -> 
+         (g[62]*\[ScriptCapitalF][4, 4, 6, 6, 6, 4])/g[31], 
+        \[ScriptCapitalF][4, 4, 6, 6, 6, 6] -> 
+         (g[26]*g[62]*\[ScriptCapitalF][4, 4, 6, 6, 6, 6])/g[32]^2, 
+        \[ScriptCapitalF][4, 5, 2, 3, 4, 6] -> 
+         (g[20]*g[28]*\[ScriptCapitalF][4, 5, 2, 3, 4, 6])/(g[30]*g[33]), 
+        \[ScriptCapitalF][4, 5, 2, 4, 3, 6] -> 
+         (g[7]*g[27]*\[ScriptCapitalF][4, 5, 2, 4, 3, 6])/(g[31]*g[33]), 
+        \[ScriptCapitalF][4, 5, 2, 6, 5, 6] -> 
+         (g[29]*\[ScriptCapitalF][4, 5, 2, 6, 5, 6])/g[32], 
+        \[ScriptCapitalF][4, 5, 3, 1, 3, 4] -> 
+         (g[8]*g[27]*\[ScriptCapitalF][4, 5, 3, 1, 3, 4])/(g[24]*g[35]), 
+        \[ScriptCapitalF][4, 5, 3, 2, 4, 3] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 3, 2, 4, 3])/g[34], 
+        \[ScriptCapitalF][4, 5, 3, 3, 5, 6] -> 
+         (g[29]*g[34]*\[ScriptCapitalF][4, 5, 3, 3, 5, 6])/(g[30]*g[36]), 
+        \[ScriptCapitalF][4, 5, 3, 4, 5, 6] -> 
+         (g[29]*g[35]*\[ScriptCapitalF][4, 5, 3, 4, 5, 6])/(g[31]*g[36]), 
+        \[ScriptCapitalF][4, 5, 3, 5, 3, 3] -> 
+         (g[9]*g[27]*\[ScriptCapitalF][4, 5, 3, 5, 3, 3])/(g[22]*g[34]), 
+        \[ScriptCapitalF][4, 5, 3, 5, 3, 4] -> 
+         (g[9]*g[27]*\[ScriptCapitalF][4, 5, 3, 5, 3, 4])/(g[25]*g[35]), 
+        \[ScriptCapitalF][4, 5, 3, 5, 4, 3] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 3, 5, 4, 3])/g[34], 
+        \[ScriptCapitalF][4, 5, 3, 5, 4, 4] -> 
+         (g[22]*g[28]*\[ScriptCapitalF][4, 5, 3, 5, 4, 4])/(g[25]*g[35]), 
+        \[ScriptCapitalF][4, 5, 3, 6, 3, 3] -> 
+         (g[10]*g[27]*\[ScriptCapitalF][4, 5, 3, 6, 3, 3])/(g[23]*g[34]), 
+        \[ScriptCapitalF][4, 5, 3, 6, 3, 4] -> 
+         (g[10]*g[27]*\[ScriptCapitalF][4, 5, 3, 6, 3, 4])/(g[26]*g[35]), 
+        \[ScriptCapitalF][4, 5, 3, 6, 3, 6] -> 
+         (g[10]*g[27]*\[ScriptCapitalF][4, 5, 3, 6, 3, 6])/(g[32]*g[36]), 
+        \[ScriptCapitalF][4, 5, 3, 6, 4, 3] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 3, 6, 4, 3])/g[34], 
+        \[ScriptCapitalF][4, 5, 3, 6, 4, 4] -> 
+         (g[23]*g[28]*\[ScriptCapitalF][4, 5, 3, 6, 4, 4])/(g[26]*g[35]), 
+        \[ScriptCapitalF][4, 5, 3, 6, 4, 6] -> 
+         (g[23]*g[28]*\[ScriptCapitalF][4, 5, 3, 6, 4, 6])/(g[32]*g[36]), 
+        \[ScriptCapitalF][4, 5, 3, 6, 5, 3] -> 
+         (g[29]*g[36]*\[ScriptCapitalF][4, 5, 3, 6, 5, 3])/(g[23]*g[34]), 
+        \[ScriptCapitalF][4, 5, 3, 6, 5, 4] -> 
+         (g[29]*g[36]*\[ScriptCapitalF][4, 5, 3, 6, 5, 4])/(g[26]*g[35]), 
+        \[ScriptCapitalF][4, 5, 3, 6, 5, 6] -> 
+         (g[29]*\[ScriptCapitalF][4, 5, 3, 6, 5, 6])/g[32], 
+        \[ScriptCapitalF][4, 5, 4, 1, 4, 4] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 4, 1, 4, 4])/g[38], 
+        \[ScriptCapitalF][4, 5, 4, 2, 3, 3] -> 
+         (g[11]*g[27]*\[ScriptCapitalF][4, 5, 4, 2, 3, 3])/(g[21]*g[37]), 
+        \[ScriptCapitalF][4, 5, 4, 3, 5, 5] -> 
+         (g[29]*g[37]*\[ScriptCapitalF][4, 5, 4, 3, 5, 5])/(g[27]*g[39]), 
+        \[ScriptCapitalF][4, 5, 4, 4, 5, 5] -> 
+         (g[29]*g[38]*\[ScriptCapitalF][4, 5, 4, 4, 5, 5])/(g[28]*g[39]), 
+        \[ScriptCapitalF][4, 5, 4, 5, 3, 3] -> 
+         (g[12]*g[27]*\[ScriptCapitalF][4, 5, 4, 5, 3, 3])/(g[22]*g[37]), 
+        \[ScriptCapitalF][4, 5, 4, 5, 3, 4] -> 
+         (g[12]*g[27]*\[ScriptCapitalF][4, 5, 4, 5, 3, 4])/(g[25]*g[38]), 
+        \[ScriptCapitalF][4, 5, 4, 5, 3, 5] -> 
+         (g[12]*g[27]*\[ScriptCapitalF][4, 5, 4, 5, 3, 5])/(g[29]*g[39]), 
+        \[ScriptCapitalF][4, 5, 4, 5, 4, 3] -> 
+         (g[25]*g[28]*\[ScriptCapitalF][4, 5, 4, 5, 4, 3])/(g[22]*g[37]), 
+        \[ScriptCapitalF][4, 5, 4, 5, 4, 4] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 4, 5, 4, 4])/g[38], 
+        \[ScriptCapitalF][4, 5, 4, 5, 4, 5] -> 
+         (g[25]*g[28]*\[ScriptCapitalF][4, 5, 4, 5, 4, 5])/(g[29]*g[39]), 
+        \[ScriptCapitalF][4, 5, 4, 5, 5, 3] -> 
+         (g[29]*g[39]*\[ScriptCapitalF][4, 5, 4, 5, 5, 3])/(g[22]*g[37]), 
+        \[ScriptCapitalF][4, 5, 4, 5, 5, 4] -> 
+         (g[29]*g[39]*\[ScriptCapitalF][4, 5, 4, 5, 5, 4])/(g[25]*g[38]), 
+        \[ScriptCapitalF][4, 5, 4, 5, 5, 5] -> \[ScriptCapitalF][4, 5, 4, 5, 
+          5, 5], \[ScriptCapitalF][4, 5, 4, 6, 3, 3] -> 
+         (g[13]*g[27]*\[ScriptCapitalF][4, 5, 4, 6, 3, 3])/(g[23]*g[37]), 
+        \[ScriptCapitalF][4, 5, 4, 6, 3, 4] -> 
+         (g[13]*g[27]*\[ScriptCapitalF][4, 5, 4, 6, 3, 4])/(g[26]*g[38]), 
+        \[ScriptCapitalF][4, 5, 4, 6, 4, 3] -> 
+         (g[26]*g[28]*\[ScriptCapitalF][4, 5, 4, 6, 4, 3])/(g[23]*g[37]), 
+        \[ScriptCapitalF][4, 5, 4, 6, 4, 4] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 4, 6, 4, 4])/g[38], 
+        \[ScriptCapitalF][4, 5, 5, 1, 5, 4] -> 
+         (g[29]*g[40]*\[ScriptCapitalF][4, 5, 5, 1, 5, 4])/(g[24]*g[41]), 
+        \[ScriptCapitalF][4, 5, 5, 3, 3, 5] -> 
+         (g[14]*\[ScriptCapitalF][4, 5, 5, 3, 3, 5])/g[42], 
+        \[ScriptCapitalF][4, 5, 5, 3, 3, 6] -> 
+         (g[14]*g[27]*\[ScriptCapitalF][4, 5, 5, 3, 3, 6])/(g[30]*g[43]), 
+        \[ScriptCapitalF][4, 5, 5, 3, 4, 5] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 5, 3, 4, 5])/g[42], 
+        \[ScriptCapitalF][4, 5, 5, 3, 4, 6] -> 
+         (g[27]*g[28]*\[ScriptCapitalF][4, 5, 5, 3, 4, 6])/(g[30]*g[43]), 
+        \[ScriptCapitalF][4, 5, 5, 4, 3, 1] -> 
+         (g[15]*g[27]*\[ScriptCapitalF][4, 5, 5, 4, 3, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][4, 5, 5, 4, 3, 5] -> 
+         (g[15]*g[27]*\[ScriptCapitalF][4, 5, 5, 4, 3, 5])/(g[28]*g[42]), 
+        \[ScriptCapitalF][4, 5, 5, 4, 3, 6] -> 
+         (g[15]*g[27]*\[ScriptCapitalF][4, 5, 5, 4, 3, 6])/(g[31]*g[43]), 
+        \[ScriptCapitalF][4, 5, 5, 4, 4, 1] -> 
+         (g[28]^2*\[ScriptCapitalF][4, 5, 5, 4, 4, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][4, 5, 5, 4, 4, 5] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 5, 4, 4, 5])/g[42], 
+        \[ScriptCapitalF][4, 5, 5, 4, 4, 6] -> 
+         (g[28]^2*\[ScriptCapitalF][4, 5, 5, 4, 4, 6])/(g[31]*g[43]), 
+        \[ScriptCapitalF][4, 5, 5, 4, 5, 1] -> 
+         (g[29]*g[41]*\[ScriptCapitalF][4, 5, 5, 4, 5, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][4, 5, 5, 4, 5, 5] -> 
+         (g[29]*g[41]*\[ScriptCapitalF][4, 5, 5, 4, 5, 5])/(g[28]*g[42]), 
+        \[ScriptCapitalF][4, 5, 5, 4, 5, 6] -> 
+         (g[29]*g[41]*\[ScriptCapitalF][4, 5, 5, 4, 5, 6])/(g[31]*g[43]), 
+        \[ScriptCapitalF][4, 5, 5, 5, 4, 4] -> 
+         (g[28]*g[29]*\[ScriptCapitalF][4, 5, 5, 5, 4, 4])/(g[25]*g[41]), 
+        \[ScriptCapitalF][4, 5, 5, 5, 4, 5] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 5, 5, 4, 5])/g[42], 
+        \[ScriptCapitalF][4, 5, 5, 5, 5, 4] -> 
+         (g[29]*g[42]*\[ScriptCapitalF][4, 5, 5, 5, 5, 4])/(g[25]*g[41]), 
+        \[ScriptCapitalF][4, 5, 5, 5, 5, 5] -> \[ScriptCapitalF][4, 5, 5, 5, 
+          5, 5], \[ScriptCapitalF][4, 5, 5, 6, 3, 4] -> 
+         (g[16]*g[27]*\[ScriptCapitalF][4, 5, 5, 6, 3, 4])/(g[26]*g[41]), 
+        \[ScriptCapitalF][4, 5, 5, 6, 3, 6] -> 
+         (g[16]*g[27]*\[ScriptCapitalF][4, 5, 5, 6, 3, 6])/(g[32]*g[43]), 
+        \[ScriptCapitalF][4, 5, 5, 6, 5, 4] -> 
+         (g[29]*g[43]*\[ScriptCapitalF][4, 5, 5, 6, 5, 4])/(g[26]*g[41]), 
+        \[ScriptCapitalF][4, 5, 5, 6, 5, 6] -> 
+         (g[29]*\[ScriptCapitalF][4, 5, 5, 6, 5, 6])/g[32], 
+        \[ScriptCapitalF][4, 5, 6, 2, 5, 3] -> 
+         (g[29]*g[44]*\[ScriptCapitalF][4, 5, 6, 2, 5, 3])/(g[21]*g[45]), 
+        \[ScriptCapitalF][4, 5, 6, 3, 3, 2] -> 
+         (g[17]*g[27]*\[ScriptCapitalF][4, 5, 6, 3, 3, 2])/(g[20]*g[44]), 
+        \[ScriptCapitalF][4, 5, 6, 3, 3, 5] -> 
+         (g[17]*\[ScriptCapitalF][4, 5, 6, 3, 3, 5])/g[46], 
+        \[ScriptCapitalF][4, 5, 6, 3, 3, 6] -> 
+         (g[17]*g[27]*\[ScriptCapitalF][4, 5, 6, 3, 3, 6])/(g[30]*g[47]), 
+        \[ScriptCapitalF][4, 5, 6, 3, 4, 2] -> 
+         (g[28]*g[30]*\[ScriptCapitalF][4, 5, 6, 3, 4, 2])/(g[20]*g[44]), 
+        \[ScriptCapitalF][4, 5, 6, 3, 4, 5] -> 
+         (g[28]*g[30]*\[ScriptCapitalF][4, 5, 6, 3, 4, 5])/(g[27]*g[46]), 
+        \[ScriptCapitalF][4, 5, 6, 3, 4, 6] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 6, 3, 4, 6])/g[47], 
+        \[ScriptCapitalF][4, 5, 6, 3, 5, 2] -> 
+         (g[29]*g[45]*\[ScriptCapitalF][4, 5, 6, 3, 5, 2])/(g[20]*g[44]), 
+        \[ScriptCapitalF][4, 5, 6, 3, 5, 5] -> 
+         (g[29]*g[45]*\[ScriptCapitalF][4, 5, 6, 3, 5, 5])/(g[27]*g[46]), 
+        \[ScriptCapitalF][4, 5, 6, 3, 5, 6] -> 
+         (g[29]*g[45]*\[ScriptCapitalF][4, 5, 6, 3, 5, 6])/(g[30]*g[47]), 
+        \[ScriptCapitalF][4, 5, 6, 4, 3, 5] -> 
+         (g[18]*g[27]*\[ScriptCapitalF][4, 5, 6, 4, 3, 5])/(g[28]*g[46]), 
+        \[ScriptCapitalF][4, 5, 6, 4, 3, 6] -> 
+         (g[18]*g[27]*\[ScriptCapitalF][4, 5, 6, 4, 3, 6])/(g[31]*g[47]), 
+        \[ScriptCapitalF][4, 5, 6, 4, 4, 5] -> 
+         (g[31]*\[ScriptCapitalF][4, 5, 6, 4, 4, 5])/g[46], 
+        \[ScriptCapitalF][4, 5, 6, 4, 4, 6] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 6, 4, 4, 6])/g[47], 
+        \[ScriptCapitalF][4, 5, 6, 5, 3, 3] -> 
+         (g[19]*g[27]*\[ScriptCapitalF][4, 5, 6, 5, 3, 3])/(g[22]*g[45]), 
+        \[ScriptCapitalF][4, 5, 6, 5, 3, 5] -> 
+         (g[19]*g[27]*\[ScriptCapitalF][4, 5, 6, 5, 3, 5])/(g[29]*g[46]), 
+        \[ScriptCapitalF][4, 5, 6, 5, 5, 3] -> 
+         (g[29]*g[46]*\[ScriptCapitalF][4, 5, 6, 5, 5, 3])/(g[22]*g[45]), 
+        \[ScriptCapitalF][4, 5, 6, 5, 5, 5] -> \[ScriptCapitalF][4, 5, 6, 5, 
+          5, 5], \[ScriptCapitalF][4, 5, 6, 6, 4, 3] -> 
+         (g[28]*g[32]*\[ScriptCapitalF][4, 5, 6, 6, 4, 3])/(g[23]*g[45]), 
+        \[ScriptCapitalF][4, 5, 6, 6, 4, 6] -> 
+         (g[28]*\[ScriptCapitalF][4, 5, 6, 6, 4, 6])/g[47], 
+        \[ScriptCapitalF][4, 5, 6, 6, 5, 3] -> 
+         (g[29]*g[47]*\[ScriptCapitalF][4, 5, 6, 6, 5, 3])/(g[23]*g[45]), 
+        \[ScriptCapitalF][4, 5, 6, 6, 5, 6] -> 
+         (g[29]*\[ScriptCapitalF][4, 5, 6, 6, 5, 6])/g[32], 
+        \[ScriptCapitalF][4, 6, 2, 3, 4, 5] -> 
+         (g[20]*g[31]*\[ScriptCapitalF][4, 6, 2, 3, 4, 5])/(g[27]*g[48]), 
+        \[ScriptCapitalF][4, 6, 2, 4, 3, 5] -> 
+         (g[7]*g[30]*\[ScriptCapitalF][4, 6, 2, 4, 3, 5])/(g[28]*g[48]), 
+        \[ScriptCapitalF][4, 6, 2, 5, 6, 5] -> 
+         (g[32]*\[ScriptCapitalF][4, 6, 2, 5, 6, 5])/g[29], 
+        \[ScriptCapitalF][4, 6, 3, 1, 3, 4] -> 
+         (g[8]*g[30]*\[ScriptCapitalF][4, 6, 3, 1, 3, 4])/(g[24]*g[50]), 
+        \[ScriptCapitalF][4, 6, 3, 2, 4, 3] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 3, 2, 4, 3])/g[49], 
+        \[ScriptCapitalF][4, 6, 3, 3, 6, 5] -> 
+         (g[32]*g[49]*\[ScriptCapitalF][4, 6, 3, 3, 6, 5])/(g[27]*g[51]), 
+        \[ScriptCapitalF][4, 6, 3, 4, 6, 5] -> 
+         (g[32]*g[50]*\[ScriptCapitalF][4, 6, 3, 4, 6, 5])/(g[28]*g[51]), 
+        \[ScriptCapitalF][4, 6, 3, 5, 3, 3] -> 
+         (g[9]*g[30]*\[ScriptCapitalF][4, 6, 3, 5, 3, 3])/(g[22]*g[49]), 
+        \[ScriptCapitalF][4, 6, 3, 5, 3, 4] -> 
+         (g[9]*g[30]*\[ScriptCapitalF][4, 6, 3, 5, 3, 4])/(g[25]*g[50]), 
+        \[ScriptCapitalF][4, 6, 3, 5, 3, 5] -> 
+         (g[9]*g[30]*\[ScriptCapitalF][4, 6, 3, 5, 3, 5])/(g[29]*g[51]), 
+        \[ScriptCapitalF][4, 6, 3, 5, 4, 3] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 3, 5, 4, 3])/g[49], 
+        \[ScriptCapitalF][4, 6, 3, 5, 4, 4] -> 
+         (g[22]*g[31]*\[ScriptCapitalF][4, 6, 3, 5, 4, 4])/(g[25]*g[50]), 
+        \[ScriptCapitalF][4, 6, 3, 5, 4, 5] -> 
+         (g[22]*g[31]*\[ScriptCapitalF][4, 6, 3, 5, 4, 5])/(g[29]*g[51]), 
+        \[ScriptCapitalF][4, 6, 3, 5, 6, 3] -> 
+         (g[32]*g[51]*\[ScriptCapitalF][4, 6, 3, 5, 6, 3])/(g[22]*g[49]), 
+        \[ScriptCapitalF][4, 6, 3, 5, 6, 4] -> 
+         (g[32]*g[51]*\[ScriptCapitalF][4, 6, 3, 5, 6, 4])/(g[25]*g[50]), 
+        \[ScriptCapitalF][4, 6, 3, 5, 6, 5] -> 
+         (g[32]*\[ScriptCapitalF][4, 6, 3, 5, 6, 5])/g[29], 
+        \[ScriptCapitalF][4, 6, 3, 6, 3, 3] -> 
+         (g[10]*g[30]*\[ScriptCapitalF][4, 6, 3, 6, 3, 3])/(g[23]*g[49]), 
+        \[ScriptCapitalF][4, 6, 3, 6, 3, 4] -> 
+         (g[10]*g[30]*\[ScriptCapitalF][4, 6, 3, 6, 3, 4])/(g[26]*g[50]), 
+        \[ScriptCapitalF][4, 6, 3, 6, 4, 3] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 3, 6, 4, 3])/g[49], 
+        \[ScriptCapitalF][4, 6, 3, 6, 4, 4] -> 
+         (g[23]*g[31]*\[ScriptCapitalF][4, 6, 3, 6, 4, 4])/(g[26]*g[50]), 
+        \[ScriptCapitalF][4, 6, 4, 1, 4, 4] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 4, 1, 4, 4])/g[53], 
+        \[ScriptCapitalF][4, 6, 4, 2, 3, 3] -> 
+         (g[11]*g[30]*\[ScriptCapitalF][4, 6, 4, 2, 3, 3])/(g[21]*g[52]), 
+        \[ScriptCapitalF][4, 6, 4, 3, 6, 6] -> 
+         (g[32]*g[52]*\[ScriptCapitalF][4, 6, 4, 3, 6, 6])/(g[30]*g[54]), 
+        \[ScriptCapitalF][4, 6, 4, 4, 6, 6] -> 
+         (g[32]*g[53]*\[ScriptCapitalF][4, 6, 4, 4, 6, 6])/(g[31]*g[54]), 
+        \[ScriptCapitalF][4, 6, 4, 5, 3, 3] -> 
+         (g[12]*g[30]*\[ScriptCapitalF][4, 6, 4, 5, 3, 3])/(g[22]*g[52]), 
+        \[ScriptCapitalF][4, 6, 4, 5, 3, 4] -> 
+         (g[12]*g[30]*\[ScriptCapitalF][4, 6, 4, 5, 3, 4])/(g[25]*g[53]), 
+        \[ScriptCapitalF][4, 6, 4, 5, 4, 3] -> 
+         (g[25]*g[31]*\[ScriptCapitalF][4, 6, 4, 5, 4, 3])/(g[22]*g[52]), 
+        \[ScriptCapitalF][4, 6, 4, 5, 4, 4] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 4, 5, 4, 4])/g[53], 
+        \[ScriptCapitalF][4, 6, 4, 6, 3, 3] -> 
+         (g[13]*g[30]*\[ScriptCapitalF][4, 6, 4, 6, 3, 3])/(g[23]*g[52]), 
+        \[ScriptCapitalF][4, 6, 4, 6, 3, 4] -> 
+         (g[13]*g[30]*\[ScriptCapitalF][4, 6, 4, 6, 3, 4])/(g[26]*g[53]), 
+        \[ScriptCapitalF][4, 6, 4, 6, 3, 6] -> 
+         (g[13]*g[30]*\[ScriptCapitalF][4, 6, 4, 6, 3, 6])/(g[32]*g[54]), 
+        \[ScriptCapitalF][4, 6, 4, 6, 4, 3] -> 
+         (g[26]*g[31]*\[ScriptCapitalF][4, 6, 4, 6, 4, 3])/(g[23]*g[52]), 
+        \[ScriptCapitalF][4, 6, 4, 6, 4, 4] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 4, 6, 4, 4])/g[53], 
+        \[ScriptCapitalF][4, 6, 4, 6, 4, 6] -> 
+         (g[26]*g[31]*\[ScriptCapitalF][4, 6, 4, 6, 4, 6])/(g[32]*g[54]), 
+        \[ScriptCapitalF][4, 6, 4, 6, 6, 3] -> 
+         (g[32]*g[54]*\[ScriptCapitalF][4, 6, 4, 6, 6, 3])/(g[23]*g[52]), 
+        \[ScriptCapitalF][4, 6, 4, 6, 6, 4] -> 
+         (g[32]*g[54]*\[ScriptCapitalF][4, 6, 4, 6, 6, 4])/(g[26]*g[53]), 
+        \[ScriptCapitalF][4, 6, 4, 6, 6, 6] -> \[ScriptCapitalF][4, 6, 4, 6, 
+          6, 6], \[ScriptCapitalF][4, 6, 5, 2, 6, 3] -> 
+         (g[32]*g[55]*\[ScriptCapitalF][4, 6, 5, 2, 6, 3])/(g[21]*g[56]), 
+        \[ScriptCapitalF][4, 6, 5, 3, 3, 2] -> 
+         (g[14]*g[30]*\[ScriptCapitalF][4, 6, 5, 3, 3, 2])/(g[20]*g[55]), 
+        \[ScriptCapitalF][4, 6, 5, 3, 3, 5] -> 
+         (g[14]*g[30]*\[ScriptCapitalF][4, 6, 5, 3, 3, 5])/(g[27]*g[57]), 
+        \[ScriptCapitalF][4, 6, 5, 3, 3, 6] -> 
+         (g[14]*\[ScriptCapitalF][4, 6, 5, 3, 3, 6])/g[58], 
+        \[ScriptCapitalF][4, 6, 5, 3, 4, 2] -> 
+         (g[27]*g[31]*\[ScriptCapitalF][4, 6, 5, 3, 4, 2])/(g[20]*g[55]), 
+        \[ScriptCapitalF][4, 6, 5, 3, 4, 5] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 5, 3, 4, 5])/g[57], 
+        \[ScriptCapitalF][4, 6, 5, 3, 4, 6] -> 
+         (g[27]*g[31]*\[ScriptCapitalF][4, 6, 5, 3, 4, 6])/(g[30]*g[58]), 
+        \[ScriptCapitalF][4, 6, 5, 3, 6, 2] -> 
+         (g[32]*g[56]*\[ScriptCapitalF][4, 6, 5, 3, 6, 2])/(g[20]*g[55]), 
+        \[ScriptCapitalF][4, 6, 5, 3, 6, 5] -> 
+         (g[32]*g[56]*\[ScriptCapitalF][4, 6, 5, 3, 6, 5])/(g[27]*g[57]), 
+        \[ScriptCapitalF][4, 6, 5, 3, 6, 6] -> 
+         (g[32]*g[56]*\[ScriptCapitalF][4, 6, 5, 3, 6, 6])/(g[30]*g[58]), 
+        \[ScriptCapitalF][4, 6, 5, 4, 3, 5] -> 
+         (g[15]*g[30]*\[ScriptCapitalF][4, 6, 5, 4, 3, 5])/(g[28]*g[57]), 
+        \[ScriptCapitalF][4, 6, 5, 4, 3, 6] -> 
+         (g[15]*g[30]*\[ScriptCapitalF][4, 6, 5, 4, 3, 6])/(g[31]*g[58]), 
+        \[ScriptCapitalF][4, 6, 5, 4, 4, 5] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 5, 4, 4, 5])/g[57], 
+        \[ScriptCapitalF][4, 6, 5, 4, 4, 6] -> 
+         (g[28]*\[ScriptCapitalF][4, 6, 5, 4, 4, 6])/g[58], 
+        \[ScriptCapitalF][4, 6, 5, 5, 4, 3] -> 
+         (g[29]*g[31]*\[ScriptCapitalF][4, 6, 5, 5, 4, 3])/(g[22]*g[56]), 
+        \[ScriptCapitalF][4, 6, 5, 5, 4, 5] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 5, 5, 4, 5])/g[57], 
+        \[ScriptCapitalF][4, 6, 5, 5, 6, 3] -> 
+         (g[32]*g[57]*\[ScriptCapitalF][4, 6, 5, 5, 6, 3])/(g[22]*g[56]), 
+        \[ScriptCapitalF][4, 6, 5, 5, 6, 5] -> 
+         (g[32]*\[ScriptCapitalF][4, 6, 5, 5, 6, 5])/g[29], 
+        \[ScriptCapitalF][4, 6, 5, 6, 3, 3] -> 
+         (g[16]*g[30]*\[ScriptCapitalF][4, 6, 5, 6, 3, 3])/(g[23]*g[56]), 
+        \[ScriptCapitalF][4, 6, 5, 6, 3, 6] -> 
+         (g[16]*g[30]*\[ScriptCapitalF][4, 6, 5, 6, 3, 6])/(g[32]*g[58]), 
+        \[ScriptCapitalF][4, 6, 5, 6, 6, 3] -> 
+         (g[32]*g[58]*\[ScriptCapitalF][4, 6, 5, 6, 6, 3])/(g[23]*g[56]), 
+        \[ScriptCapitalF][4, 6, 5, 6, 6, 6] -> \[ScriptCapitalF][4, 6, 5, 6, 
+          6, 6], \[ScriptCapitalF][4, 6, 6, 1, 6, 4] -> 
+         (g[32]*g[59]*\[ScriptCapitalF][4, 6, 6, 1, 6, 4])/(g[24]*g[60]), 
+        \[ScriptCapitalF][4, 6, 6, 3, 3, 5] -> 
+         (g[17]*g[30]*\[ScriptCapitalF][4, 6, 6, 3, 3, 5])/(g[27]*g[61]), 
+        \[ScriptCapitalF][4, 6, 6, 3, 3, 6] -> 
+         (g[17]*\[ScriptCapitalF][4, 6, 6, 3, 3, 6])/g[62], 
+        \[ScriptCapitalF][4, 6, 6, 3, 4, 5] -> 
+         (g[30]*g[31]*\[ScriptCapitalF][4, 6, 6, 3, 4, 5])/(g[27]*g[61]), 
+        \[ScriptCapitalF][4, 6, 6, 3, 4, 6] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 6, 3, 4, 6])/g[62], 
+        \[ScriptCapitalF][4, 6, 6, 4, 3, 1] -> 
+         (g[18]*g[30]*\[ScriptCapitalF][4, 6, 6, 4, 3, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][4, 6, 6, 4, 3, 5] -> 
+         (g[18]*g[30]*\[ScriptCapitalF][4, 6, 6, 4, 3, 5])/(g[28]*g[61]), 
+        \[ScriptCapitalF][4, 6, 6, 4, 3, 6] -> 
+         (g[18]*g[30]*\[ScriptCapitalF][4, 6, 6, 4, 3, 6])/(g[31]*g[62]), 
+        \[ScriptCapitalF][4, 6, 6, 4, 4, 1] -> 
+         (g[31]^2*\[ScriptCapitalF][4, 6, 6, 4, 4, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][4, 6, 6, 4, 4, 5] -> 
+         (g[31]^2*\[ScriptCapitalF][4, 6, 6, 4, 4, 5])/(g[28]*g[61]), 
+        \[ScriptCapitalF][4, 6, 6, 4, 4, 6] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 6, 4, 4, 6])/g[62], 
+        \[ScriptCapitalF][4, 6, 6, 4, 6, 1] -> 
+         (g[32]*g[60]*\[ScriptCapitalF][4, 6, 6, 4, 6, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][4, 6, 6, 4, 6, 5] -> 
+         (g[32]*g[60]*\[ScriptCapitalF][4, 6, 6, 4, 6, 5])/(g[28]*g[61]), 
+        \[ScriptCapitalF][4, 6, 6, 4, 6, 6] -> 
+         (g[32]*g[60]*\[ScriptCapitalF][4, 6, 6, 4, 6, 6])/(g[31]*g[62]), 
+        \[ScriptCapitalF][4, 6, 6, 5, 3, 4] -> 
+         (g[19]*g[30]*\[ScriptCapitalF][4, 6, 6, 5, 3, 4])/(g[25]*g[60]), 
+        \[ScriptCapitalF][4, 6, 6, 5, 3, 5] -> 
+         (g[19]*g[30]*\[ScriptCapitalF][4, 6, 6, 5, 3, 5])/(g[29]*g[61]), 
+        \[ScriptCapitalF][4, 6, 6, 5, 6, 4] -> 
+         (g[32]*g[61]*\[ScriptCapitalF][4, 6, 6, 5, 6, 4])/(g[25]*g[60]), 
+        \[ScriptCapitalF][4, 6, 6, 5, 6, 5] -> 
+         (g[32]*\[ScriptCapitalF][4, 6, 6, 5, 6, 5])/g[29], 
+        \[ScriptCapitalF][4, 6, 6, 6, 4, 4] -> 
+         (g[31]*g[32]*\[ScriptCapitalF][4, 6, 6, 6, 4, 4])/(g[26]*g[60]), 
+        \[ScriptCapitalF][4, 6, 6, 6, 4, 6] -> 
+         (g[31]*\[ScriptCapitalF][4, 6, 6, 6, 4, 6])/g[62], 
+        \[ScriptCapitalF][4, 6, 6, 6, 6, 4] -> 
+         (g[32]*g[62]*\[ScriptCapitalF][4, 6, 6, 6, 6, 4])/(g[26]*g[60]), 
+        \[ScriptCapitalF][4, 6, 6, 6, 6, 6] -> \[ScriptCapitalF][4, 6, 6, 6, 
+          6, 6], \[ScriptCapitalF][5, 2, 2, 5, 6, 1] -> 
+         (g[33]*g[48]*\[ScriptCapitalF][5, 2, 2, 5, 6, 1])/(g[1]*g[2]), 
+        \[ScriptCapitalF][5, 2, 3, 3, 6, 4] -> 
+         (g[33]*g[49]*\[ScriptCapitalF][5, 2, 3, 3, 6, 4])/(g[3]*g[37]), 
+        \[ScriptCapitalF][5, 2, 3, 4, 6, 4] -> 
+         (g[33]*g[50]*\[ScriptCapitalF][5, 2, 3, 4, 6, 4])/(g[3]*g[38]), 
+        \[ScriptCapitalF][5, 2, 3, 5, 6, 4] -> 
+         (g[33]*g[51]*\[ScriptCapitalF][5, 2, 3, 5, 6, 4])/(g[3]*g[39]), 
+        \[ScriptCapitalF][5, 2, 4, 3, 6, 3] -> 
+         (g[33]*g[52]*\[ScriptCapitalF][5, 2, 4, 3, 6, 3])/(g[4]*g[34]), 
+        \[ScriptCapitalF][5, 2, 4, 4, 6, 3] -> 
+         (g[33]*g[53]*\[ScriptCapitalF][5, 2, 4, 4, 6, 3])/(g[4]*g[35]), 
+        \[ScriptCapitalF][5, 2, 4, 6, 6, 3] -> 
+         (g[33]*g[54]*\[ScriptCapitalF][5, 2, 4, 6, 6, 3])/(g[4]*g[36]), 
+        \[ScriptCapitalF][5, 2, 5, 2, 6, 6] -> 
+         (g[33]*g[55]*\[ScriptCapitalF][5, 2, 5, 2, 6, 6])/(g[5]*g[44]), 
+        \[ScriptCapitalF][5, 2, 5, 3, 6, 6] -> 
+         (g[33]*g[56]*\[ScriptCapitalF][5, 2, 5, 3, 6, 6])/(g[5]*g[45]), 
+        \[ScriptCapitalF][5, 2, 5, 5, 6, 6] -> 
+         (g[33]*g[57]*\[ScriptCapitalF][5, 2, 5, 5, 6, 6])/(g[5]*g[46]), 
+        \[ScriptCapitalF][5, 2, 5, 6, 6, 6] -> 
+         (g[33]*g[58]*\[ScriptCapitalF][5, 2, 5, 6, 6, 6])/(g[5]*g[47]), 
+        \[ScriptCapitalF][5, 2, 6, 1, 6, 5] -> 
+         (g[33]*g[59]*\[ScriptCapitalF][5, 2, 6, 1, 6, 5])/(g[6]*g[40]), 
+        \[ScriptCapitalF][5, 2, 6, 4, 6, 5] -> 
+         (g[33]*g[60]*\[ScriptCapitalF][5, 2, 6, 4, 6, 5])/(g[6]*g[41]), 
+        \[ScriptCapitalF][5, 2, 6, 5, 6, 5] -> 
+         (g[33]*g[61]*\[ScriptCapitalF][5, 2, 6, 5, 6, 5])/(g[6]*g[42]), 
+        \[ScriptCapitalF][5, 2, 6, 6, 6, 5] -> 
+         (g[33]*g[62]*\[ScriptCapitalF][5, 2, 6, 6, 6, 5])/(g[6]*g[43]), 
+        \[ScriptCapitalF][5, 3, 2, 3, 4, 4] -> 
+         (g[20]*g[35]*\[ScriptCapitalF][5, 3, 2, 3, 4, 4])/(g[7]*g[37]), 
+        \[ScriptCapitalF][5, 3, 2, 4, 3, 4] -> 
+         (g[34]*\[ScriptCapitalF][5, 3, 2, 4, 3, 4])/g[38], 
+        \[ScriptCapitalF][5, 3, 2, 5, 6, 4] -> 
+         (g[36]*g[48]*\[ScriptCapitalF][5, 3, 2, 5, 6, 4])/(g[7]*g[39]), 
+        \[ScriptCapitalF][5, 3, 3, 1, 3, 5] -> 
+         (g[8]*g[34]*\[ScriptCapitalF][5, 3, 3, 1, 3, 5])/(g[9]*g[40]), 
+        \[ScriptCapitalF][5, 3, 3, 2, 4, 6] -> 
+         (g[21]*g[35]*\[ScriptCapitalF][5, 3, 3, 2, 4, 6])/(g[10]*g[44]), 
+        \[ScriptCapitalF][5, 3, 3, 3, 6, 6] -> 
+         (g[36]*g[49]*\[ScriptCapitalF][5, 3, 3, 3, 6, 6])/(g[10]*g[45]), 
+        \[ScriptCapitalF][5, 3, 3, 4, 6, 5] -> 
+         (g[36]*g[50]*\[ScriptCapitalF][5, 3, 3, 4, 6, 5])/(g[9]*g[41]), 
+        \[ScriptCapitalF][5, 3, 3, 5, 3, 1] -> 
+         (g[9]*g[34]*\[ScriptCapitalF][5, 3, 3, 5, 3, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][5, 3, 3, 5, 3, 5] -> 
+         (g[34]*\[ScriptCapitalF][5, 3, 3, 5, 3, 5])/g[42], 
+        \[ScriptCapitalF][5, 3, 3, 5, 3, 6] -> 
+         (g[9]*g[34]*\[ScriptCapitalF][5, 3, 3, 5, 3, 6])/(g[10]*g[46]), 
+        \[ScriptCapitalF][5, 3, 3, 5, 4, 1] -> 
+         (g[22]*g[35]*\[ScriptCapitalF][5, 3, 3, 5, 4, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][5, 3, 3, 5, 4, 5] -> 
+         (g[22]*g[35]*\[ScriptCapitalF][5, 3, 3, 5, 4, 5])/(g[9]*g[42]), 
+        \[ScriptCapitalF][5, 3, 3, 5, 4, 6] -> 
+         (g[22]*g[35]*\[ScriptCapitalF][5, 3, 3, 5, 4, 6])/(g[10]*g[46]), 
+        \[ScriptCapitalF][5, 3, 3, 5, 6, 1] -> 
+         (g[36]*g[51]*\[ScriptCapitalF][5, 3, 3, 5, 6, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][5, 3, 3, 5, 6, 5] -> 
+         (g[36]*g[51]*\[ScriptCapitalF][5, 3, 3, 5, 6, 5])/(g[9]*g[42]), 
+        \[ScriptCapitalF][5, 3, 3, 5, 6, 6] -> 
+         (g[36]*g[51]*\[ScriptCapitalF][5, 3, 3, 5, 6, 6])/(g[10]*g[46]), 
+        \[ScriptCapitalF][5, 3, 3, 6, 3, 5] -> 
+         (g[10]*g[34]*\[ScriptCapitalF][5, 3, 3, 6, 3, 5])/(g[9]*g[43]), 
+        \[ScriptCapitalF][5, 3, 3, 6, 3, 6] -> 
+         (g[34]*\[ScriptCapitalF][5, 3, 3, 6, 3, 6])/g[47], 
+        \[ScriptCapitalF][5, 3, 3, 6, 4, 5] -> 
+         (g[23]*g[35]*\[ScriptCapitalF][5, 3, 3, 6, 4, 5])/(g[9]*g[43]), 
+        \[ScriptCapitalF][5, 3, 3, 6, 4, 6] -> 
+         (g[23]*g[35]*\[ScriptCapitalF][5, 3, 3, 6, 4, 6])/(g[10]*g[47]), 
+        \[ScriptCapitalF][5, 3, 4, 1, 4, 5] -> 
+         (g[24]*g[35]*\[ScriptCapitalF][5, 3, 4, 1, 4, 5])/(g[12]*g[40]), 
+        \[ScriptCapitalF][5, 3, 4, 2, 3, 6] -> 
+         (g[11]*g[34]*\[ScriptCapitalF][5, 3, 4, 2, 3, 6])/(g[13]*g[44]), 
+        \[ScriptCapitalF][5, 3, 4, 3, 6, 6] -> 
+         (g[36]*g[52]*\[ScriptCapitalF][5, 3, 4, 3, 6, 6])/(g[13]*g[45]), 
+        \[ScriptCapitalF][5, 3, 4, 4, 6, 5] -> 
+         (g[36]*g[53]*\[ScriptCapitalF][5, 3, 4, 4, 6, 5])/(g[12]*g[41]), 
+        \[ScriptCapitalF][5, 3, 4, 5, 3, 5] -> 
+         (g[34]*\[ScriptCapitalF][5, 3, 4, 5, 3, 5])/g[42], 
+        \[ScriptCapitalF][5, 3, 4, 5, 3, 6] -> 
+         (g[12]*g[34]*\[ScriptCapitalF][5, 3, 4, 5, 3, 6])/(g[13]*g[46]), 
+        \[ScriptCapitalF][5, 3, 4, 5, 4, 5] -> 
+         (g[25]*g[35]*\[ScriptCapitalF][5, 3, 4, 5, 4, 5])/(g[12]*g[42]), 
+        \[ScriptCapitalF][5, 3, 4, 5, 4, 6] -> 
+         (g[25]*g[35]*\[ScriptCapitalF][5, 3, 4, 5, 4, 6])/(g[13]*g[46]), 
+        \[ScriptCapitalF][5, 3, 4, 6, 3, 2] -> 
+         (g[13]*g[34]*\[ScriptCapitalF][5, 3, 4, 6, 3, 2])/(g[11]*g[33]), 
+        \[ScriptCapitalF][5, 3, 4, 6, 3, 5] -> 
+         (g[13]*g[34]*\[ScriptCapitalF][5, 3, 4, 6, 3, 5])/(g[12]*g[43]), 
+        \[ScriptCapitalF][5, 3, 4, 6, 3, 6] -> 
+         (g[34]*\[ScriptCapitalF][5, 3, 4, 6, 3, 6])/g[47], 
+        \[ScriptCapitalF][5, 3, 4, 6, 4, 2] -> 
+         (g[26]*g[35]*\[ScriptCapitalF][5, 3, 4, 6, 4, 2])/(g[11]*g[33]), 
+        \[ScriptCapitalF][5, 3, 4, 6, 4, 5] -> 
+         (g[26]*g[35]*\[ScriptCapitalF][5, 3, 4, 6, 4, 5])/(g[12]*g[43]), 
+        \[ScriptCapitalF][5, 3, 4, 6, 4, 6] -> 
+         (g[26]*g[35]*\[ScriptCapitalF][5, 3, 4, 6, 4, 6])/(g[13]*g[47]), 
+        \[ScriptCapitalF][5, 3, 4, 6, 6, 2] -> 
+         (g[36]*g[54]*\[ScriptCapitalF][5, 3, 4, 6, 6, 2])/(g[11]*g[33]), 
+        \[ScriptCapitalF][5, 3, 4, 6, 6, 5] -> 
+         (g[36]*g[54]*\[ScriptCapitalF][5, 3, 4, 6, 6, 5])/(g[12]*g[43]), 
+        \[ScriptCapitalF][5, 3, 4, 6, 6, 6] -> 
+         (g[36]*g[54]*\[ScriptCapitalF][5, 3, 4, 6, 6, 6])/(g[13]*g[47]), 
+        \[ScriptCapitalF][5, 3, 5, 2, 6, 6] -> 
+         (g[36]*g[55]*\[ScriptCapitalF][5, 3, 5, 2, 6, 6])/(g[16]*g[44]), 
+        \[ScriptCapitalF][5, 3, 5, 3, 3, 3] -> \[ScriptCapitalF][5, 3, 5, 3, 
+          3, 3], \[ScriptCapitalF][5, 3, 5, 3, 3, 4] -> 
+         (g[14]*g[34]*\[ScriptCapitalF][5, 3, 5, 3, 3, 4])/(g[15]*g[37]), 
+        \[ScriptCapitalF][5, 3, 5, 3, 3, 6] -> 
+         (g[14]*g[34]*\[ScriptCapitalF][5, 3, 5, 3, 3, 6])/(g[16]*g[45]), 
+        \[ScriptCapitalF][5, 3, 5, 3, 4, 3] -> 
+         (g[27]*g[35]*\[ScriptCapitalF][5, 3, 5, 3, 4, 3])/(g[14]*g[34]), 
+        \[ScriptCapitalF][5, 3, 5, 3, 4, 4] -> 
+         (g[27]*g[35]*\[ScriptCapitalF][5, 3, 5, 3, 4, 4])/(g[15]*g[37]), 
+        \[ScriptCapitalF][5, 3, 5, 3, 4, 6] -> 
+         (g[27]*g[35]*\[ScriptCapitalF][5, 3, 5, 3, 4, 6])/(g[16]*g[45]), 
+        \[ScriptCapitalF][5, 3, 5, 3, 6, 3] -> 
+         (g[36]*g[56]*\[ScriptCapitalF][5, 3, 5, 3, 6, 3])/(g[14]*g[34]), 
+        \[ScriptCapitalF][5, 3, 5, 3, 6, 4] -> 
+         (g[36]*g[56]*\[ScriptCapitalF][5, 3, 5, 3, 6, 4])/(g[15]*g[37]), 
+        \[ScriptCapitalF][5, 3, 5, 3, 6, 6] -> 
+         (g[36]*g[56]*\[ScriptCapitalF][5, 3, 5, 3, 6, 6])/(g[16]*g[45]), 
+        \[ScriptCapitalF][5, 3, 5, 4, 3, 3] -> 
+         (g[15]*g[34]*\[ScriptCapitalF][5, 3, 5, 4, 3, 3])/(g[14]*g[35]), 
+        \[ScriptCapitalF][5, 3, 5, 4, 3, 4] -> 
+         (g[34]*\[ScriptCapitalF][5, 3, 5, 4, 3, 4])/g[38], 
+        \[ScriptCapitalF][5, 3, 5, 4, 4, 3] -> 
+         (g[28]*\[ScriptCapitalF][5, 3, 5, 4, 4, 3])/g[14], 
+        \[ScriptCapitalF][5, 3, 5, 4, 4, 4] -> 
+         (g[28]*g[35]*\[ScriptCapitalF][5, 3, 5, 4, 4, 4])/(g[15]*g[38]), 
+        \[ScriptCapitalF][5, 3, 5, 5, 4, 4] -> 
+         (g[29]*g[35]*\[ScriptCapitalF][5, 3, 5, 5, 4, 4])/(g[15]*g[39]), 
+        \[ScriptCapitalF][5, 3, 5, 5, 4, 6] -> 
+         (g[29]*g[35]*\[ScriptCapitalF][5, 3, 5, 5, 4, 6])/(g[16]*g[46]), 
+        \[ScriptCapitalF][5, 3, 5, 5, 6, 4] -> 
+         (g[36]*g[57]*\[ScriptCapitalF][5, 3, 5, 5, 6, 4])/(g[15]*g[39]), 
+        \[ScriptCapitalF][5, 3, 5, 5, 6, 6] -> 
+         (g[36]*g[57]*\[ScriptCapitalF][5, 3, 5, 5, 6, 6])/(g[16]*g[46]), 
+        \[ScriptCapitalF][5, 3, 5, 6, 3, 3] -> 
+         (g[16]*g[34]*\[ScriptCapitalF][5, 3, 5, 6, 3, 3])/(g[14]*g[36]), 
+        \[ScriptCapitalF][5, 3, 5, 6, 3, 6] -> 
+         (g[34]*\[ScriptCapitalF][5, 3, 5, 6, 3, 6])/g[47], 
+        \[ScriptCapitalF][5, 3, 5, 6, 6, 3] -> 
+         (g[58]*\[ScriptCapitalF][5, 3, 5, 6, 6, 3])/g[14], 
+        \[ScriptCapitalF][5, 3, 5, 6, 6, 6] -> 
+         (g[36]*g[58]*\[ScriptCapitalF][5, 3, 5, 6, 6, 6])/(g[16]*g[47]), 
+        \[ScriptCapitalF][5, 3, 6, 1, 6, 5] -> 
+         (g[36]*g[59]*\[ScriptCapitalF][5, 3, 6, 1, 6, 5])/(g[19]*g[40]), 
+        \[ScriptCapitalF][5, 3, 6, 3, 3, 3] -> \[ScriptCapitalF][5, 3, 6, 3, 
+          3, 3], \[ScriptCapitalF][5, 3, 6, 3, 3, 4] -> 
+         (g[17]*g[34]*\[ScriptCapitalF][5, 3, 6, 3, 3, 4])/(g[18]*g[37]), 
+        \[ScriptCapitalF][5, 3, 6, 3, 4, 3] -> 
+         (g[30]*g[35]*\[ScriptCapitalF][5, 3, 6, 3, 4, 3])/(g[17]*g[34]), 
+        \[ScriptCapitalF][5, 3, 6, 3, 4, 4] -> 
+         (g[30]*g[35]*\[ScriptCapitalF][5, 3, 6, 3, 4, 4])/(g[18]*g[37]), 
+        \[ScriptCapitalF][5, 3, 6, 4, 3, 3] -> 
+         (g[18]*g[34]*\[ScriptCapitalF][5, 3, 6, 4, 3, 3])/(g[17]*g[35]), 
+        \[ScriptCapitalF][5, 3, 6, 4, 3, 4] -> 
+         (g[34]*\[ScriptCapitalF][5, 3, 6, 4, 3, 4])/g[38], 
+        \[ScriptCapitalF][5, 3, 6, 4, 3, 5] -> 
+         (g[18]*g[34]*\[ScriptCapitalF][5, 3, 6, 4, 3, 5])/(g[19]*g[41]), 
+        \[ScriptCapitalF][5, 3, 6, 4, 4, 3] -> 
+         (g[31]*\[ScriptCapitalF][5, 3, 6, 4, 4, 3])/g[17], 
+        \[ScriptCapitalF][5, 3, 6, 4, 4, 4] -> 
+         (g[31]*g[35]*\[ScriptCapitalF][5, 3, 6, 4, 4, 4])/(g[18]*g[38]), 
+        \[ScriptCapitalF][5, 3, 6, 4, 4, 5] -> 
+         (g[31]*g[35]*\[ScriptCapitalF][5, 3, 6, 4, 4, 5])/(g[19]*g[41]), 
+        \[ScriptCapitalF][5, 3, 6, 4, 6, 3] -> 
+         (g[36]*g[60]*\[ScriptCapitalF][5, 3, 6, 4, 6, 3])/(g[17]*g[35]), 
+        \[ScriptCapitalF][5, 3, 6, 4, 6, 4] -> 
+         (g[36]*g[60]*\[ScriptCapitalF][5, 3, 6, 4, 6, 4])/(g[18]*g[38]), 
+        \[ScriptCapitalF][5, 3, 6, 4, 6, 5] -> 
+         (g[36]*g[60]*\[ScriptCapitalF][5, 3, 6, 4, 6, 5])/(g[19]*g[41]), 
+        \[ScriptCapitalF][5, 3, 6, 5, 3, 4] -> 
+         (g[19]*g[34]*\[ScriptCapitalF][5, 3, 6, 5, 3, 4])/(g[18]*g[39]), 
+        \[ScriptCapitalF][5, 3, 6, 5, 3, 5] -> 
+         (g[34]*\[ScriptCapitalF][5, 3, 6, 5, 3, 5])/g[42], 
+        \[ScriptCapitalF][5, 3, 6, 5, 6, 4] -> 
+         (g[36]*g[61]*\[ScriptCapitalF][5, 3, 6, 5, 6, 4])/(g[18]*g[39]), 
+        \[ScriptCapitalF][5, 3, 6, 5, 6, 5] -> 
+         (g[36]*g[61]*\[ScriptCapitalF][5, 3, 6, 5, 6, 5])/(g[19]*g[42]), 
+        \[ScriptCapitalF][5, 3, 6, 6, 4, 3] -> 
+         (g[32]*g[35]*\[ScriptCapitalF][5, 3, 6, 6, 4, 3])/(g[17]*g[36]), 
+        \[ScriptCapitalF][5, 3, 6, 6, 4, 5] -> 
+         (g[32]*g[35]*\[ScriptCapitalF][5, 3, 6, 6, 4, 5])/(g[19]*g[43]), 
+        \[ScriptCapitalF][5, 3, 6, 6, 6, 3] -> 
+         (g[62]*\[ScriptCapitalF][5, 3, 6, 6, 6, 3])/g[17], 
+        \[ScriptCapitalF][5, 3, 6, 6, 6, 5] -> 
+         (g[36]*g[62]*\[ScriptCapitalF][5, 3, 6, 6, 6, 5])/(g[19]*g[43]), 
+        \[ScriptCapitalF][5, 4, 2, 3, 4, 3] -> 
+         (g[38]*\[ScriptCapitalF][5, 4, 2, 3, 4, 3])/g[34], 
+        \[ScriptCapitalF][5, 4, 2, 4, 3, 3] -> 
+         (g[7]*g[37]*\[ScriptCapitalF][5, 4, 2, 4, 3, 3])/(g[20]*g[35]), 
+        \[ScriptCapitalF][5, 4, 2, 6, 5, 3] -> 
+         (g[33]*g[39]*\[ScriptCapitalF][5, 4, 2, 6, 5, 3])/(g[20]*g[36]), 
+        \[ScriptCapitalF][5, 4, 3, 1, 3, 5] -> 
+         (g[8]*g[37]*\[ScriptCapitalF][5, 4, 3, 1, 3, 5])/(g[22]*g[40]), 
+        \[ScriptCapitalF][5, 4, 3, 2, 4, 6] -> 
+         (g[21]*g[38]*\[ScriptCapitalF][5, 4, 3, 2, 4, 6])/(g[23]*g[44]), 
+        \[ScriptCapitalF][5, 4, 3, 3, 5, 6] -> 
+         (g[34]*g[39]*\[ScriptCapitalF][5, 4, 3, 3, 5, 6])/(g[23]*g[45]), 
+        \[ScriptCapitalF][5, 4, 3, 4, 5, 5] -> 
+         (g[35]*g[39]*\[ScriptCapitalF][5, 4, 3, 4, 5, 5])/(g[22]*g[41]), 
+        \[ScriptCapitalF][5, 4, 3, 5, 3, 5] -> 
+         (g[9]*g[37]*\[ScriptCapitalF][5, 4, 3, 5, 3, 5])/(g[22]*g[42]), 
+        \[ScriptCapitalF][5, 4, 3, 5, 3, 6] -> 
+         (g[9]*g[37]*\[ScriptCapitalF][5, 4, 3, 5, 3, 6])/(g[23]*g[46]), 
+        \[ScriptCapitalF][5, 4, 3, 5, 4, 5] -> 
+         (g[38]*\[ScriptCapitalF][5, 4, 3, 5, 4, 5])/g[42], 
+        \[ScriptCapitalF][5, 4, 3, 5, 4, 6] -> 
+         (g[22]*g[38]*\[ScriptCapitalF][5, 4, 3, 5, 4, 6])/(g[23]*g[46]), 
+        \[ScriptCapitalF][5, 4, 3, 6, 3, 2] -> 
+         (g[10]*g[37]*\[ScriptCapitalF][5, 4, 3, 6, 3, 2])/(g[21]*g[33]), 
+        \[ScriptCapitalF][5, 4, 3, 6, 3, 5] -> 
+         (g[10]*g[37]*\[ScriptCapitalF][5, 4, 3, 6, 3, 5])/(g[22]*g[43]), 
+        \[ScriptCapitalF][5, 4, 3, 6, 3, 6] -> 
+         (g[10]*g[37]*\[ScriptCapitalF][5, 4, 3, 6, 3, 6])/(g[23]*g[47]), 
+        \[ScriptCapitalF][5, 4, 3, 6, 4, 2] -> 
+         (g[23]*g[38]*\[ScriptCapitalF][5, 4, 3, 6, 4, 2])/(g[21]*g[33]), 
+        \[ScriptCapitalF][5, 4, 3, 6, 4, 5] -> 
+         (g[23]*g[38]*\[ScriptCapitalF][5, 4, 3, 6, 4, 5])/(g[22]*g[43]), 
+        \[ScriptCapitalF][5, 4, 3, 6, 4, 6] -> 
+         (g[38]*\[ScriptCapitalF][5, 4, 3, 6, 4, 6])/g[47], 
+        \[ScriptCapitalF][5, 4, 3, 6, 5, 2] -> 
+         (g[36]*g[39]*\[ScriptCapitalF][5, 4, 3, 6, 5, 2])/(g[21]*g[33]), 
+        \[ScriptCapitalF][5, 4, 3, 6, 5, 5] -> 
+         (g[36]*g[39]*\[ScriptCapitalF][5, 4, 3, 6, 5, 5])/(g[22]*g[43]), 
+        \[ScriptCapitalF][5, 4, 3, 6, 5, 6] -> 
+         (g[36]*g[39]*\[ScriptCapitalF][5, 4, 3, 6, 5, 6])/(g[23]*g[47]), 
+        \[ScriptCapitalF][5, 4, 4, 1, 4, 5] -> 
+         (g[24]*g[38]*\[ScriptCapitalF][5, 4, 4, 1, 4, 5])/(g[25]*g[40]), 
+        \[ScriptCapitalF][5, 4, 4, 2, 3, 6] -> 
+         (g[11]*g[37]*\[ScriptCapitalF][5, 4, 4, 2, 3, 6])/(g[26]*g[44]), 
+        \[ScriptCapitalF][5, 4, 4, 3, 5, 6] -> 
+         (g[37]*g[39]*\[ScriptCapitalF][5, 4, 4, 3, 5, 6])/(g[26]*g[45]), 
+        \[ScriptCapitalF][5, 4, 4, 4, 5, 5] -> 
+         (g[38]*g[39]*\[ScriptCapitalF][5, 4, 4, 4, 5, 5])/(g[25]*g[41]), 
+        \[ScriptCapitalF][5, 4, 4, 5, 3, 1] -> 
+         (g[12]*g[37]*\[ScriptCapitalF][5, 4, 4, 5, 3, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][5, 4, 4, 5, 3, 5] -> 
+         (g[12]*g[37]*\[ScriptCapitalF][5, 4, 4, 5, 3, 5])/(g[25]*g[42]), 
+        \[ScriptCapitalF][5, 4, 4, 5, 3, 6] -> 
+         (g[12]*g[37]*\[ScriptCapitalF][5, 4, 4, 5, 3, 6])/(g[26]*g[46]), 
+        \[ScriptCapitalF][5, 4, 4, 5, 4, 1] -> 
+         (g[25]*g[38]*\[ScriptCapitalF][5, 4, 4, 5, 4, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][5, 4, 4, 5, 4, 5] -> 
+         (g[38]*\[ScriptCapitalF][5, 4, 4, 5, 4, 5])/g[42], 
+        \[ScriptCapitalF][5, 4, 4, 5, 4, 6] -> 
+         (g[25]*g[38]*\[ScriptCapitalF][5, 4, 4, 5, 4, 6])/(g[26]*g[46]), 
+        \[ScriptCapitalF][5, 4, 4, 5, 5, 1] -> 
+         (g[39]^2*\[ScriptCapitalF][5, 4, 4, 5, 5, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][5, 4, 4, 5, 5, 5] -> 
+         (g[39]^2*\[ScriptCapitalF][5, 4, 4, 5, 5, 5])/(g[25]*g[42]), 
+        \[ScriptCapitalF][5, 4, 4, 5, 5, 6] -> 
+         (g[39]^2*\[ScriptCapitalF][5, 4, 4, 5, 5, 6])/(g[26]*g[46]), 
+        \[ScriptCapitalF][5, 4, 4, 6, 3, 5] -> 
+         (g[13]*g[37]*\[ScriptCapitalF][5, 4, 4, 6, 3, 5])/(g[25]*g[43]), 
+        \[ScriptCapitalF][5, 4, 4, 6, 3, 6] -> 
+         (g[13]*g[37]*\[ScriptCapitalF][5, 4, 4, 6, 3, 6])/(g[26]*g[47]), 
+        \[ScriptCapitalF][5, 4, 4, 6, 4, 5] -> 
+         (g[26]*g[38]*\[ScriptCapitalF][5, 4, 4, 6, 4, 5])/(g[25]*g[43]), 
+        \[ScriptCapitalF][5, 4, 4, 6, 4, 6] -> 
+         (g[38]*\[ScriptCapitalF][5, 4, 4, 6, 4, 6])/g[47], 
+        \[ScriptCapitalF][5, 4, 5, 1, 5, 5] -> 
+         (g[39]*\[ScriptCapitalF][5, 4, 5, 1, 5, 5])/g[29], 
+        \[ScriptCapitalF][5, 4, 5, 3, 3, 3] -> 
+         (g[14]*g[37]*\[ScriptCapitalF][5, 4, 5, 3, 3, 3])/(g[27]*g[34]), 
+        \[ScriptCapitalF][5, 4, 5, 3, 3, 4] -> 
+         (g[14]*\[ScriptCapitalF][5, 4, 5, 3, 3, 4])/g[28], 
+        \[ScriptCapitalF][5, 4, 5, 3, 4, 3] -> 
+         (g[38]*\[ScriptCapitalF][5, 4, 5, 3, 4, 3])/g[34], 
+        \[ScriptCapitalF][5, 4, 5, 3, 4, 4] -> 
+         (g[27]*g[38]*\[ScriptCapitalF][5, 4, 5, 3, 4, 4])/(g[28]*g[37]), 
+        \[ScriptCapitalF][5, 4, 5, 4, 3, 3] -> 
+         (g[15]*g[37]*\[ScriptCapitalF][5, 4, 5, 4, 3, 3])/(g[27]*g[35]), 
+        \[ScriptCapitalF][5, 4, 5, 4, 3, 4] -> 
+         (g[15]*g[37]*\[ScriptCapitalF][5, 4, 5, 4, 3, 4])/(g[28]*g[38]), 
+        \[ScriptCapitalF][5, 4, 5, 4, 3, 5] -> 
+         (g[15]*g[37]*\[ScriptCapitalF][5, 4, 5, 4, 3, 5])/(g[29]*g[41]), 
+        \[ScriptCapitalF][5, 4, 5, 4, 4, 3] -> 
+         (g[28]*g[38]*\[ScriptCapitalF][5, 4, 5, 4, 4, 3])/(g[27]*g[35]), 
+        \[ScriptCapitalF][5, 4, 5, 4, 4, 4] -> \[ScriptCapitalF][5, 4, 5, 4, 
+          4, 4], \[ScriptCapitalF][5, 4, 5, 4, 4, 5] -> 
+         (g[28]*g[38]*\[ScriptCapitalF][5, 4, 5, 4, 4, 5])/(g[29]*g[41]), 
+        \[ScriptCapitalF][5, 4, 5, 4, 5, 3] -> 
+         (g[39]*g[41]*\[ScriptCapitalF][5, 4, 5, 4, 5, 3])/(g[27]*g[35]), 
+        \[ScriptCapitalF][5, 4, 5, 4, 5, 4] -> 
+         (g[39]*g[41]*\[ScriptCapitalF][5, 4, 5, 4, 5, 4])/(g[28]*g[38]), 
+        \[ScriptCapitalF][5, 4, 5, 4, 5, 5] -> 
+         (g[39]*\[ScriptCapitalF][5, 4, 5, 4, 5, 5])/g[29], 
+        \[ScriptCapitalF][5, 4, 5, 5, 4, 4] -> 
+         (g[29]*g[38]*\[ScriptCapitalF][5, 4, 5, 5, 4, 4])/(g[28]*g[39]), 
+        \[ScriptCapitalF][5, 4, 5, 5, 4, 5] -> 
+         (g[38]*\[ScriptCapitalF][5, 4, 5, 5, 4, 5])/g[42], 
+        \[ScriptCapitalF][5, 4, 5, 5, 5, 4] -> 
+         (g[42]*\[ScriptCapitalF][5, 4, 5, 5, 5, 4])/g[28], 
+        \[ScriptCapitalF][5, 4, 5, 5, 5, 5] -> 
+         (g[39]*\[ScriptCapitalF][5, 4, 5, 5, 5, 5])/g[29], 
+        \[ScriptCapitalF][5, 4, 5, 6, 3, 3] -> 
+         (g[16]*g[37]*\[ScriptCapitalF][5, 4, 5, 6, 3, 3])/(g[27]*g[36]), 
+        \[ScriptCapitalF][5, 4, 5, 6, 3, 5] -> 
+         (g[16]*g[37]*\[ScriptCapitalF][5, 4, 5, 6, 3, 5])/(g[29]*g[43]), 
+        \[ScriptCapitalF][5, 4, 5, 6, 5, 3] -> 
+         (g[39]*g[43]*\[ScriptCapitalF][5, 4, 5, 6, 5, 3])/(g[27]*g[36]), 
+        \[ScriptCapitalF][5, 4, 5, 6, 5, 5] -> 
+         (g[39]*\[ScriptCapitalF][5, 4, 5, 6, 5, 5])/g[29], 
+        \[ScriptCapitalF][5, 4, 6, 2, 5, 6] -> 
+         (g[39]*\[ScriptCapitalF][5, 4, 6, 2, 5, 6])/g[32], 
+        \[ScriptCapitalF][5, 4, 6, 3, 3, 3] -> 
+         (g[17]*g[37]*\[ScriptCapitalF][5, 4, 6, 3, 3, 3])/(g[30]*g[34]), 
+        \[ScriptCapitalF][5, 4, 6, 3, 3, 4] -> 
+         (g[17]*\[ScriptCapitalF][5, 4, 6, 3, 3, 4])/g[31], 
+        \[ScriptCapitalF][5, 4, 6, 3, 3, 6] -> 
+         (g[17]*g[37]*\[ScriptCapitalF][5, 4, 6, 3, 3, 6])/(g[32]*g[45]), 
+        \[ScriptCapitalF][5, 4, 6, 3, 4, 3] -> 
+         (g[38]*\[ScriptCapitalF][5, 4, 6, 3, 4, 3])/g[34], 
+        \[ScriptCapitalF][5, 4, 6, 3, 4, 4] -> 
+         (g[30]*g[38]*\[ScriptCapitalF][5, 4, 6, 3, 4, 4])/(g[31]*g[37]), 
+        \[ScriptCapitalF][5, 4, 6, 3, 4, 6] -> 
+         (g[30]*g[38]*\[ScriptCapitalF][5, 4, 6, 3, 4, 6])/(g[32]*g[45]), 
+        \[ScriptCapitalF][5, 4, 6, 3, 5, 3] -> 
+         (g[39]*g[45]*\[ScriptCapitalF][5, 4, 6, 3, 5, 3])/(g[30]*g[34]), 
+        \[ScriptCapitalF][5, 4, 6, 3, 5, 4] -> 
+         (g[39]*g[45]*\[ScriptCapitalF][5, 4, 6, 3, 5, 4])/(g[31]*g[37]), 
+        \[ScriptCapitalF][5, 4, 6, 3, 5, 6] -> 
+         (g[39]*\[ScriptCapitalF][5, 4, 6, 3, 5, 6])/g[32], 
+        \[ScriptCapitalF][5, 4, 6, 4, 3, 3] -> 
+         (g[18]*g[37]*\[ScriptCapitalF][5, 4, 6, 4, 3, 3])/(g[30]*g[35]), 
+        \[ScriptCapitalF][5, 4, 6, 4, 3, 4] -> 
+         (g[18]*g[37]*\[ScriptCapitalF][5, 4, 6, 4, 3, 4])/(g[31]*g[38]), 
+        \[ScriptCapitalF][5, 4, 6, 4, 4, 3] -> 
+         (g[31]*g[38]*\[ScriptCapitalF][5, 4, 6, 4, 4, 3])/(g[30]*g[35]), 
+        \[ScriptCapitalF][5, 4, 6, 4, 4, 4] -> \[ScriptCapitalF][5, 4, 6, 4, 
+          4, 4], \[ScriptCapitalF][5, 4, 6, 5, 3, 4] -> 
+         (g[19]*g[37]*\[ScriptCapitalF][5, 4, 6, 5, 3, 4])/(g[31]*g[39]), 
+        \[ScriptCapitalF][5, 4, 6, 5, 3, 6] -> 
+         (g[19]*g[37]*\[ScriptCapitalF][5, 4, 6, 5, 3, 6])/(g[32]*g[46]), 
+        \[ScriptCapitalF][5, 4, 6, 5, 5, 4] -> 
+         (g[46]*\[ScriptCapitalF][5, 4, 6, 5, 5, 4])/g[31], 
+        \[ScriptCapitalF][5, 4, 6, 5, 5, 6] -> 
+         (g[39]*\[ScriptCapitalF][5, 4, 6, 5, 5, 6])/g[32], 
+        \[ScriptCapitalF][5, 4, 6, 6, 4, 3] -> 
+         (g[32]*g[38]*\[ScriptCapitalF][5, 4, 6, 6, 4, 3])/(g[30]*g[36]), 
+        \[ScriptCapitalF][5, 4, 6, 6, 4, 6] -> 
+         (g[38]*\[ScriptCapitalF][5, 4, 6, 6, 4, 6])/g[47], 
+        \[ScriptCapitalF][5, 4, 6, 6, 5, 3] -> 
+         (g[39]*g[47]*\[ScriptCapitalF][5, 4, 6, 6, 5, 3])/(g[30]*g[36]), 
+        \[ScriptCapitalF][5, 4, 6, 6, 5, 6] -> 
+         (g[39]*\[ScriptCapitalF][5, 4, 6, 6, 5, 6])/g[32], 
+        \[ScriptCapitalF][5, 5, 2, 2, 1, 6] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 2, 2, 1, 6])/(g[33]*g[44]), 
+        \[ScriptCapitalF][5, 5, 2, 3, 4, 6] -> 
+         (g[20]*g[41]*\[ScriptCapitalF][5, 5, 2, 3, 4, 6])/(g[33]*g[45]), 
+        \[ScriptCapitalF][5, 5, 2, 5, 6, 6] -> 
+         (g[43]*g[48]*\[ScriptCapitalF][5, 5, 2, 5, 6, 6])/(g[33]*g[46]), 
+        \[ScriptCapitalF][5, 5, 2, 6, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 2, 6, 5, 6])/g[47], 
+        \[ScriptCapitalF][5, 5, 3, 2, 4, 6] -> 
+         (g[21]*g[41]*\[ScriptCapitalF][5, 5, 3, 2, 4, 6])/(g[36]*g[44]), 
+        \[ScriptCapitalF][5, 5, 3, 3, 1, 3] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 3, 3, 1, 3])/g[34]^2, 
+        \[ScriptCapitalF][5, 5, 3, 3, 1, 4] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 3, 3, 1, 4])/(g[35]*g[37]), 
+        \[ScriptCapitalF][5, 5, 3, 3, 1, 6] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 3, 3, 1, 6])/(g[36]*g[45]), 
+        \[ScriptCapitalF][5, 5, 3, 3, 5, 3] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 3, 3, 5, 3])/g[34], 
+        \[ScriptCapitalF][5, 5, 3, 3, 5, 4] -> 
+         (g[34]*g[42]*\[ScriptCapitalF][5, 5, 3, 3, 5, 4])/(g[35]*g[37]), 
+        \[ScriptCapitalF][5, 5, 3, 3, 5, 6] -> 
+         (g[34]*g[42]*\[ScriptCapitalF][5, 5, 3, 3, 5, 6])/(g[36]*g[45]), 
+        \[ScriptCapitalF][5, 5, 3, 3, 6, 3] -> 
+         (g[43]*g[49]*\[ScriptCapitalF][5, 5, 3, 3, 6, 3])/g[34]^2, 
+        \[ScriptCapitalF][5, 5, 3, 3, 6, 4] -> 
+         (g[43]*g[49]*\[ScriptCapitalF][5, 5, 3, 3, 6, 4])/(g[35]*g[37]), 
+        \[ScriptCapitalF][5, 5, 3, 3, 6, 6] -> 
+         (g[43]*g[49]*\[ScriptCapitalF][5, 5, 3, 3, 6, 6])/(g[36]*g[45]), 
+        \[ScriptCapitalF][5, 5, 3, 4, 5, 3] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 3, 4, 5, 3])/g[34], 
+        \[ScriptCapitalF][5, 5, 3, 4, 5, 4] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 3, 4, 5, 4])/g[38], 
+        \[ScriptCapitalF][5, 5, 3, 4, 6, 3] -> 
+         (g[43]*g[50]*\[ScriptCapitalF][5, 5, 3, 4, 6, 3])/(g[34]*g[35]), 
+        \[ScriptCapitalF][5, 5, 3, 4, 6, 4] -> 
+         (g[43]*g[50]*\[ScriptCapitalF][5, 5, 3, 4, 6, 4])/(g[35]*g[38]), 
+        \[ScriptCapitalF][5, 5, 3, 5, 4, 4] -> 
+         (g[22]*g[41]*\[ScriptCapitalF][5, 5, 3, 5, 4, 4])/(g[35]*g[39]), 
+        \[ScriptCapitalF][5, 5, 3, 5, 4, 6] -> 
+         (g[22]*g[41]*\[ScriptCapitalF][5, 5, 3, 5, 4, 6])/(g[36]*g[46]), 
+        \[ScriptCapitalF][5, 5, 3, 5, 6, 4] -> 
+         (g[43]*g[51]*\[ScriptCapitalF][5, 5, 3, 5, 6, 4])/(g[35]*g[39]), 
+        \[ScriptCapitalF][5, 5, 3, 5, 6, 6] -> 
+         (g[43]*g[51]*\[ScriptCapitalF][5, 5, 3, 5, 6, 6])/(g[36]*g[46]), 
+        \[ScriptCapitalF][5, 5, 3, 6, 4, 3] -> 
+         (g[23]*g[41]*\[ScriptCapitalF][5, 5, 3, 6, 4, 3])/(g[34]*g[36]), 
+        \[ScriptCapitalF][5, 5, 3, 6, 4, 6] -> 
+         (g[23]*g[41]*\[ScriptCapitalF][5, 5, 3, 6, 4, 6])/(g[36]*g[47]), 
+        \[ScriptCapitalF][5, 5, 3, 6, 5, 3] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 3, 6, 5, 3])/g[34], 
+        \[ScriptCapitalF][5, 5, 3, 6, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 3, 6, 5, 6])/g[47], 
+        \[ScriptCapitalF][5, 5, 4, 1, 4, 5] -> 
+         (g[24]*g[41]*\[ScriptCapitalF][5, 5, 4, 1, 4, 5])/(g[39]*g[40]), 
+        \[ScriptCapitalF][5, 5, 4, 3, 5, 3] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 4, 3, 5, 3])/g[34], 
+        \[ScriptCapitalF][5, 5, 4, 3, 5, 4] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 4, 3, 5, 4])/g[38], 
+        \[ScriptCapitalF][5, 5, 4, 3, 6, 3] -> 
+         (g[43]*g[52]*\[ScriptCapitalF][5, 5, 4, 3, 6, 3])/(g[34]*g[37]), 
+        \[ScriptCapitalF][5, 5, 4, 3, 6, 4] -> 
+         (g[43]*g[52]*\[ScriptCapitalF][5, 5, 4, 3, 6, 4])/(g[37]*g[38]), 
+        \[ScriptCapitalF][5, 5, 4, 4, 1, 3] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 4, 4, 1, 3])/(g[35]*g[37]), 
+        \[ScriptCapitalF][5, 5, 4, 4, 1, 4] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 4, 4, 1, 4])/g[38]^2, 
+        \[ScriptCapitalF][5, 5, 4, 4, 1, 5] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 4, 4, 1, 5])/(g[39]*g[41]), 
+        \[ScriptCapitalF][5, 5, 4, 4, 5, 3] -> 
+         (g[38]*g[42]*\[ScriptCapitalF][5, 5, 4, 4, 5, 3])/(g[35]*g[37]), 
+        \[ScriptCapitalF][5, 5, 4, 4, 5, 4] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 4, 4, 5, 4])/g[38], 
+        \[ScriptCapitalF][5, 5, 4, 4, 5, 5] -> 
+         (g[38]*g[42]*\[ScriptCapitalF][5, 5, 4, 4, 5, 5])/(g[39]*g[41]), 
+        \[ScriptCapitalF][5, 5, 4, 4, 6, 3] -> 
+         (g[43]*g[53]*\[ScriptCapitalF][5, 5, 4, 4, 6, 3])/(g[35]*g[37]), 
+        \[ScriptCapitalF][5, 5, 4, 4, 6, 4] -> 
+         (g[43]*g[53]*\[ScriptCapitalF][5, 5, 4, 4, 6, 4])/g[38]^2, 
+        \[ScriptCapitalF][5, 5, 4, 4, 6, 5] -> 
+         (g[43]*g[53]*\[ScriptCapitalF][5, 5, 4, 4, 6, 5])/(g[39]*g[41]), 
+        \[ScriptCapitalF][5, 5, 4, 5, 4, 4] -> 
+         (g[25]*g[41]*\[ScriptCapitalF][5, 5, 4, 5, 4, 4])/(g[38]*g[39]), 
+        \[ScriptCapitalF][5, 5, 4, 5, 4, 5] -> 
+         (g[25]*g[41]*\[ScriptCapitalF][5, 5, 4, 5, 4, 5])/(g[39]*g[42]), 
+        \[ScriptCapitalF][5, 5, 4, 5, 5, 4] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 4, 5, 5, 4])/g[38], 
+        \[ScriptCapitalF][5, 5, 4, 5, 5, 5] -> \[ScriptCapitalF][5, 5, 4, 5, 
+          5, 5], \[ScriptCapitalF][5, 5, 4, 6, 4, 3] -> 
+         (g[26]*g[41]*\[ScriptCapitalF][5, 5, 4, 6, 4, 3])/(g[36]*g[37]), 
+        \[ScriptCapitalF][5, 5, 4, 6, 4, 5] -> 
+         (g[26]*g[41]*\[ScriptCapitalF][5, 5, 4, 6, 4, 5])/(g[39]*g[43]), 
+        \[ScriptCapitalF][5, 5, 4, 6, 6, 3] -> 
+         (g[43]*g[54]*\[ScriptCapitalF][5, 5, 4, 6, 6, 3])/(g[36]*g[37]), 
+        \[ScriptCapitalF][5, 5, 4, 6, 6, 5] -> 
+         (g[54]*\[ScriptCapitalF][5, 5, 4, 6, 6, 5])/g[39], 
+        \[ScriptCapitalF][5, 5, 5, 1, 5, 5] -> \[ScriptCapitalF][5, 5, 5, 1, 
+          5, 5], \[ScriptCapitalF][5, 5, 5, 2, 6, 6] -> 
+         (g[55]*\[ScriptCapitalF][5, 5, 5, 2, 6, 6])/g[44], 
+        \[ScriptCapitalF][5, 5, 5, 3, 4, 4] -> 
+         (g[27]*\[ScriptCapitalF][5, 5, 5, 3, 4, 4])/g[37], 
+        \[ScriptCapitalF][5, 5, 5, 3, 4, 6] -> 
+         (g[27]*g[41]*\[ScriptCapitalF][5, 5, 5, 3, 4, 6])/(g[43]*g[45]), 
+        \[ScriptCapitalF][5, 5, 5, 3, 6, 4] -> 
+         (g[43]*g[56]*\[ScriptCapitalF][5, 5, 5, 3, 6, 4])/(g[37]*g[41]), 
+        \[ScriptCapitalF][5, 5, 5, 3, 6, 6] -> 
+         (g[56]*\[ScriptCapitalF][5, 5, 5, 3, 6, 6])/g[45], 
+        \[ScriptCapitalF][5, 5, 5, 4, 4, 4] -> 
+         (g[28]*\[ScriptCapitalF][5, 5, 5, 4, 4, 4])/g[38], 
+        \[ScriptCapitalF][5, 5, 5, 4, 4, 5] -> 
+         (g[28]*\[ScriptCapitalF][5, 5, 5, 4, 4, 5])/g[42], 
+        \[ScriptCapitalF][5, 5, 5, 4, 5, 4] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 5, 4, 5, 4])/g[38], 
+        \[ScriptCapitalF][5, 5, 5, 4, 5, 5] -> \[ScriptCapitalF][5, 5, 5, 4, 
+          5, 5], \[ScriptCapitalF][5, 5, 5, 5, 1, 1] -> \[ScriptCapitalF][5, 
+          5, 5, 5, 1, 1], \[ScriptCapitalF][5, 5, 5, 5, 1, 4] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 5, 5, 1, 4])/(g[39]*g[41]), 
+        \[ScriptCapitalF][5, 5, 5, 5, 1, 5] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 5, 5, 1, 5])/g[42]^2, 
+        \[ScriptCapitalF][5, 5, 5, 5, 1, 6] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 5, 5, 1, 6])/(g[43]*g[46]), 
+        \[ScriptCapitalF][5, 5, 5, 5, 4, 1] -> 
+         (g[29]*g[41]*\[ScriptCapitalF][5, 5, 5, 5, 4, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][5, 5, 5, 5, 4, 4] -> 
+         (g[29]*\[ScriptCapitalF][5, 5, 5, 5, 4, 4])/g[39], 
+        \[ScriptCapitalF][5, 5, 5, 5, 4, 5] -> 
+         (g[29]*g[41]*\[ScriptCapitalF][5, 5, 5, 5, 4, 5])/g[42]^2, 
+        \[ScriptCapitalF][5, 5, 5, 5, 4, 6] -> 
+         (g[29]*g[41]*\[ScriptCapitalF][5, 5, 5, 5, 4, 6])/(g[43]*g[46]), 
+        \[ScriptCapitalF][5, 5, 5, 5, 5, 1] -> 
+         (g[42]^2*\[ScriptCapitalF][5, 5, 5, 5, 5, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][5, 5, 5, 5, 5, 4] -> 
+         (g[42]^2*\[ScriptCapitalF][5, 5, 5, 5, 5, 4])/(g[39]*g[41]), 
+        \[ScriptCapitalF][5, 5, 5, 5, 5, 5] -> \[ScriptCapitalF][5, 5, 5, 5, 
+          5, 5], \[ScriptCapitalF][5, 5, 5, 5, 5, 6] -> 
+         (g[42]^2*\[ScriptCapitalF][5, 5, 5, 5, 5, 6])/(g[43]*g[46]), 
+        \[ScriptCapitalF][5, 5, 5, 5, 6, 1] -> 
+         (g[43]*g[57]*\[ScriptCapitalF][5, 5, 5, 5, 6, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][5, 5, 5, 5, 6, 4] -> 
+         (g[43]*g[57]*\[ScriptCapitalF][5, 5, 5, 5, 6, 4])/(g[39]*g[41]), 
+        \[ScriptCapitalF][5, 5, 5, 5, 6, 5] -> 
+         (g[43]*g[57]*\[ScriptCapitalF][5, 5, 5, 5, 6, 5])/g[42]^2, 
+        \[ScriptCapitalF][5, 5, 5, 5, 6, 6] -> 
+         (g[57]*\[ScriptCapitalF][5, 5, 5, 5, 6, 6])/g[46], 
+        \[ScriptCapitalF][5, 5, 5, 6, 5, 5] -> \[ScriptCapitalF][5, 5, 5, 6, 
+          5, 5], \[ScriptCapitalF][5, 5, 5, 6, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 5, 6, 5, 6])/g[47], 
+        \[ScriptCapitalF][5, 5, 5, 6, 6, 5] -> 
+         (g[58]*\[ScriptCapitalF][5, 5, 5, 6, 6, 5])/g[42], 
+        \[ScriptCapitalF][5, 5, 5, 6, 6, 6] -> 
+         (g[58]*\[ScriptCapitalF][5, 5, 5, 6, 6, 6])/g[47], 
+        \[ScriptCapitalF][5, 5, 6, 1, 6, 5] -> 
+         (g[43]*g[59]*\[ScriptCapitalF][5, 5, 6, 1, 6, 5])/(g[40]*g[46]), 
+        \[ScriptCapitalF][5, 5, 6, 2, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 6, 2, 5, 6])/g[47], 
+        \[ScriptCapitalF][5, 5, 6, 3, 4, 3] -> 
+         (g[30]*g[41]*\[ScriptCapitalF][5, 5, 6, 3, 4, 3])/(g[34]*g[45]), 
+        \[ScriptCapitalF][5, 5, 6, 3, 4, 6] -> 
+         (g[30]*g[41]*\[ScriptCapitalF][5, 5, 6, 3, 4, 6])/(g[45]*g[47]), 
+        \[ScriptCapitalF][5, 5, 6, 3, 5, 3] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 6, 3, 5, 3])/g[34], 
+        \[ScriptCapitalF][5, 5, 6, 3, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 6, 3, 5, 6])/g[47], 
+        \[ScriptCapitalF][5, 5, 6, 4, 4, 3] -> 
+         (g[31]*g[41]*\[ScriptCapitalF][5, 5, 6, 4, 4, 3])/(g[35]*g[45]), 
+        \[ScriptCapitalF][5, 5, 6, 4, 4, 5] -> 
+         (g[31]*\[ScriptCapitalF][5, 5, 6, 4, 4, 5])/g[46], 
+        \[ScriptCapitalF][5, 5, 6, 4, 6, 3] -> 
+         (g[43]*g[60]*\[ScriptCapitalF][5, 5, 6, 4, 6, 3])/(g[35]*g[45]), 
+        \[ScriptCapitalF][5, 5, 6, 4, 6, 5] -> 
+         (g[43]*g[60]*\[ScriptCapitalF][5, 5, 6, 4, 6, 5])/(g[41]*g[46]), 
+        \[ScriptCapitalF][5, 5, 6, 5, 5, 5] -> \[ScriptCapitalF][5, 5, 6, 5, 
+          5, 5], \[ScriptCapitalF][5, 5, 6, 5, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 6, 5, 5, 6])/g[47], 
+        \[ScriptCapitalF][5, 5, 6, 5, 6, 5] -> 
+         (g[43]*g[61]*\[ScriptCapitalF][5, 5, 6, 5, 6, 5])/(g[42]*g[46]), 
+        \[ScriptCapitalF][5, 5, 6, 5, 6, 6] -> 
+         (g[43]*g[61]*\[ScriptCapitalF][5, 5, 6, 5, 6, 6])/(g[46]*g[47]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 1, 2] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 6, 6, 1, 2])/(g[33]*g[44]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 1, 3] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 6, 6, 1, 3])/(g[36]*g[45]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 1, 5] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 6, 6, 1, 5])/(g[43]*g[46]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 1, 6] -> 
+         (g[1]*g[40]*\[ScriptCapitalF][5, 5, 6, 6, 1, 6])/g[47]^2, 
+        \[ScriptCapitalF][5, 5, 6, 6, 4, 2] -> 
+         (g[32]*g[41]*\[ScriptCapitalF][5, 5, 6, 6, 4, 2])/(g[33]*g[44]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 4, 3] -> 
+         (g[32]*g[41]*\[ScriptCapitalF][5, 5, 6, 6, 4, 3])/(g[36]*g[45]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 4, 5] -> 
+         (g[32]*g[41]*\[ScriptCapitalF][5, 5, 6, 6, 4, 5])/(g[43]*g[46]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 4, 6] -> 
+         (g[32]*g[41]*\[ScriptCapitalF][5, 5, 6, 6, 4, 6])/g[47]^2, 
+        \[ScriptCapitalF][5, 5, 6, 6, 5, 2] -> 
+         (g[42]*g[47]*\[ScriptCapitalF][5, 5, 6, 6, 5, 2])/(g[33]*g[44]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 5, 3] -> 
+         (g[42]*g[47]*\[ScriptCapitalF][5, 5, 6, 6, 5, 3])/(g[36]*g[45]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 5, 5] -> 
+         (g[42]*g[47]*\[ScriptCapitalF][5, 5, 6, 6, 5, 5])/(g[43]*g[46]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][5, 5, 6, 6, 5, 6])/g[47], 
+        \[ScriptCapitalF][5, 5, 6, 6, 6, 2] -> 
+         (g[43]*g[62]*\[ScriptCapitalF][5, 5, 6, 6, 6, 2])/(g[33]*g[44]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 6, 3] -> 
+         (g[43]*g[62]*\[ScriptCapitalF][5, 5, 6, 6, 6, 3])/(g[36]*g[45]), 
+        \[ScriptCapitalF][5, 5, 6, 6, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][5, 5, 6, 6, 6, 5])/g[46], 
+        \[ScriptCapitalF][5, 5, 6, 6, 6, 6] -> 
+         (g[43]*g[62]*\[ScriptCapitalF][5, 5, 6, 6, 6, 6])/g[47]^2, 
+        \[ScriptCapitalF][5, 6, 2, 1, 2, 5] -> 
+         (g[2]*g[44]*\[ScriptCapitalF][5, 6, 2, 1, 2, 5])/(g[40]*g[48]), 
+        \[ScriptCapitalF][5, 6, 2, 4, 3, 5] -> 
+         (g[7]*g[45]*\[ScriptCapitalF][5, 6, 2, 4, 3, 5])/(g[41]*g[48]), 
+        \[ScriptCapitalF][5, 6, 2, 5, 6, 5] -> 
+         (g[47]*\[ScriptCapitalF][5, 6, 2, 5, 6, 5])/g[42], 
+        \[ScriptCapitalF][5, 6, 2, 6, 5, 5] -> 
+         (g[33]*g[46]*\[ScriptCapitalF][5, 6, 2, 6, 5, 5])/(g[43]*g[48]), 
+        \[ScriptCapitalF][5, 6, 3, 1, 3, 5] -> 
+         (g[8]*g[45]*\[ScriptCapitalF][5, 6, 3, 1, 3, 5])/(g[40]*g[51]), 
+        \[ScriptCapitalF][5, 6, 3, 3, 5, 3] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 3, 3, 5, 3])/g[49], 
+        \[ScriptCapitalF][5, 6, 3, 3, 5, 4] -> 
+         (g[34]*g[46]*\[ScriptCapitalF][5, 6, 3, 3, 5, 4])/(g[37]*g[50]), 
+        \[ScriptCapitalF][5, 6, 3, 3, 6, 3] -> 
+         (g[47]*\[ScriptCapitalF][5, 6, 3, 3, 6, 3])/g[34], 
+        \[ScriptCapitalF][5, 6, 3, 3, 6, 4] -> 
+         (g[47]*g[49]*\[ScriptCapitalF][5, 6, 3, 3, 6, 4])/(g[37]*g[50]), 
+        \[ScriptCapitalF][5, 6, 3, 4, 2, 3] -> 
+         (g[3]*g[44]*\[ScriptCapitalF][5, 6, 3, 4, 2, 3])/(g[35]*g[49]), 
+        \[ScriptCapitalF][5, 6, 3, 4, 2, 4] -> 
+         (g[3]*g[44]*\[ScriptCapitalF][5, 6, 3, 4, 2, 4])/(g[38]*g[50]), 
+        \[ScriptCapitalF][5, 6, 3, 4, 2, 5] -> 
+         (g[3]*g[44]*\[ScriptCapitalF][5, 6, 3, 4, 2, 5])/(g[41]*g[51]), 
+        \[ScriptCapitalF][5, 6, 3, 4, 5, 3] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 3, 4, 5, 3])/g[49], 
+        \[ScriptCapitalF][5, 6, 3, 4, 5, 4] -> 
+         (g[35]*g[46]*\[ScriptCapitalF][5, 6, 3, 4, 5, 4])/(g[38]*g[50]), 
+        \[ScriptCapitalF][5, 6, 3, 4, 5, 5] -> 
+         (g[35]*g[46]*\[ScriptCapitalF][5, 6, 3, 4, 5, 5])/(g[41]*g[51]), 
+        \[ScriptCapitalF][5, 6, 3, 4, 6, 3] -> 
+         (g[47]*g[50]*\[ScriptCapitalF][5, 6, 3, 4, 6, 3])/(g[35]*g[49]), 
+        \[ScriptCapitalF][5, 6, 3, 4, 6, 4] -> 
+         (g[47]*\[ScriptCapitalF][5, 6, 3, 4, 6, 4])/g[38], 
+        \[ScriptCapitalF][5, 6, 3, 4, 6, 5] -> 
+         (g[47]*g[50]*\[ScriptCapitalF][5, 6, 3, 4, 6, 5])/(g[41]*g[51]), 
+        \[ScriptCapitalF][5, 6, 3, 5, 3, 4] -> 
+         (g[9]*g[45]*\[ScriptCapitalF][5, 6, 3, 5, 3, 4])/(g[39]*g[50]), 
+        \[ScriptCapitalF][5, 6, 3, 5, 3, 5] -> 
+         (g[9]*g[45]*\[ScriptCapitalF][5, 6, 3, 5, 3, 5])/(g[42]*g[51]), 
+        \[ScriptCapitalF][5, 6, 3, 5, 6, 4] -> 
+         (g[47]*g[51]*\[ScriptCapitalF][5, 6, 3, 5, 6, 4])/(g[39]*g[50]), 
+        \[ScriptCapitalF][5, 6, 3, 5, 6, 5] -> 
+         (g[47]*\[ScriptCapitalF][5, 6, 3, 5, 6, 5])/g[42], 
+        \[ScriptCapitalF][5, 6, 3, 6, 3, 3] -> 
+         (g[10]*g[45]*\[ScriptCapitalF][5, 6, 3, 6, 3, 3])/(g[36]*g[49]), 
+        \[ScriptCapitalF][5, 6, 3, 6, 3, 5] -> 
+         (g[10]*g[45]*\[ScriptCapitalF][5, 6, 3, 6, 3, 5])/(g[43]*g[51]), 
+        \[ScriptCapitalF][5, 6, 3, 6, 5, 3] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 3, 6, 5, 3])/g[49], 
+        \[ScriptCapitalF][5, 6, 3, 6, 5, 5] -> 
+         (g[36]*g[46]*\[ScriptCapitalF][5, 6, 3, 6, 5, 5])/(g[43]*g[51]), 
+        \[ScriptCapitalF][5, 6, 4, 2, 3, 6] -> 
+         (g[11]*g[45]*\[ScriptCapitalF][5, 6, 4, 2, 3, 6])/(g[44]*g[54]), 
+        \[ScriptCapitalF][5, 6, 4, 3, 2, 3] -> 
+         (g[4]*g[44]*\[ScriptCapitalF][5, 6, 4, 3, 2, 3])/(g[34]*g[52]), 
+        \[ScriptCapitalF][5, 6, 4, 3, 2, 4] -> 
+         (g[4]*g[44]*\[ScriptCapitalF][5, 6, 4, 3, 2, 4])/(g[37]*g[53]), 
+        \[ScriptCapitalF][5, 6, 4, 3, 2, 6] -> 
+         (g[4]*g[44]*\[ScriptCapitalF][5, 6, 4, 3, 2, 6])/(g[45]*g[54]), 
+        \[ScriptCapitalF][5, 6, 4, 3, 5, 3] -> 
+         (g[37]*g[46]*\[ScriptCapitalF][5, 6, 4, 3, 5, 3])/(g[34]*g[52]), 
+        \[ScriptCapitalF][5, 6, 4, 3, 5, 4] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 4, 3, 5, 4])/g[53], 
+        \[ScriptCapitalF][5, 6, 4, 3, 5, 6] -> 
+         (g[37]*g[46]*\[ScriptCapitalF][5, 6, 4, 3, 5, 6])/(g[45]*g[54]), 
+        \[ScriptCapitalF][5, 6, 4, 3, 6, 3] -> 
+         (g[47]*\[ScriptCapitalF][5, 6, 4, 3, 6, 3])/g[34], 
+        \[ScriptCapitalF][5, 6, 4, 3, 6, 4] -> 
+         (g[47]*g[52]*\[ScriptCapitalF][5, 6, 4, 3, 6, 4])/(g[37]*g[53]), 
+        \[ScriptCapitalF][5, 6, 4, 3, 6, 6] -> 
+         (g[47]*g[52]*\[ScriptCapitalF][5, 6, 4, 3, 6, 6])/(g[45]*g[54]), 
+        \[ScriptCapitalF][5, 6, 4, 4, 5, 3] -> 
+         (g[38]*g[46]*\[ScriptCapitalF][5, 6, 4, 4, 5, 3])/(g[35]*g[52]), 
+        \[ScriptCapitalF][5, 6, 4, 4, 5, 4] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 4, 4, 5, 4])/g[53], 
+        \[ScriptCapitalF][5, 6, 4, 4, 6, 3] -> 
+         (g[47]*g[53]*\[ScriptCapitalF][5, 6, 4, 4, 6, 3])/(g[35]*g[52]), 
+        \[ScriptCapitalF][5, 6, 4, 4, 6, 4] -> 
+         (g[47]*\[ScriptCapitalF][5, 6, 4, 4, 6, 4])/g[38], 
+        \[ScriptCapitalF][5, 6, 4, 5, 3, 4] -> 
+         (g[12]*g[45]*\[ScriptCapitalF][5, 6, 4, 5, 3, 4])/(g[39]*g[53]), 
+        \[ScriptCapitalF][5, 6, 4, 5, 3, 6] -> 
+         (g[12]*g[45]*\[ScriptCapitalF][5, 6, 4, 5, 3, 6])/(g[46]*g[54]), 
+        \[ScriptCapitalF][5, 6, 4, 5, 5, 4] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 4, 5, 5, 4])/g[53], 
+        \[ScriptCapitalF][5, 6, 4, 5, 5, 6] -> 
+         (g[39]*\[ScriptCapitalF][5, 6, 4, 5, 5, 6])/g[54], 
+        \[ScriptCapitalF][5, 6, 4, 6, 3, 3] -> 
+         (g[13]*g[45]*\[ScriptCapitalF][5, 6, 4, 6, 3, 3])/(g[36]*g[52]), 
+        \[ScriptCapitalF][5, 6, 4, 6, 3, 6] -> 
+         (g[13]*g[45]*\[ScriptCapitalF][5, 6, 4, 6, 3, 6])/(g[47]*g[54]), 
+        \[ScriptCapitalF][5, 6, 4, 6, 6, 3] -> 
+         (g[47]*g[54]*\[ScriptCapitalF][5, 6, 4, 6, 6, 3])/(g[36]*g[52]), 
+        \[ScriptCapitalF][5, 6, 4, 6, 6, 6] -> \[ScriptCapitalF][5, 6, 4, 6, 
+          6, 6], \[ScriptCapitalF][5, 6, 5, 1, 5, 5] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 5, 1, 5, 5])/g[57], 
+        \[ScriptCapitalF][5, 6, 5, 2, 6, 6] -> 
+         (g[47]*g[55]*\[ScriptCapitalF][5, 6, 5, 2, 6, 6])/(g[44]*g[58]), 
+        \[ScriptCapitalF][5, 6, 5, 3, 3, 3] -> 
+         (g[14]*g[45]*\[ScriptCapitalF][5, 6, 5, 3, 3, 3])/(g[34]*g[56]), 
+        \[ScriptCapitalF][5, 6, 5, 3, 3, 6] -> 
+         (g[14]*\[ScriptCapitalF][5, 6, 5, 3, 3, 6])/g[58], 
+        \[ScriptCapitalF][5, 6, 5, 3, 6, 3] -> 
+         (g[47]*\[ScriptCapitalF][5, 6, 5, 3, 6, 3])/g[34], 
+        \[ScriptCapitalF][5, 6, 5, 3, 6, 6] -> 
+         (g[47]*g[56]*\[ScriptCapitalF][5, 6, 5, 3, 6, 6])/(g[45]*g[58]), 
+        \[ScriptCapitalF][5, 6, 5, 4, 3, 3] -> 
+         (g[15]*g[45]*\[ScriptCapitalF][5, 6, 5, 4, 3, 3])/(g[35]*g[56]), 
+        \[ScriptCapitalF][5, 6, 5, 4, 3, 5] -> 
+         (g[15]*g[45]*\[ScriptCapitalF][5, 6, 5, 4, 3, 5])/(g[41]*g[57]), 
+        \[ScriptCapitalF][5, 6, 5, 4, 5, 3] -> 
+         (g[41]*g[46]*\[ScriptCapitalF][5, 6, 5, 4, 5, 3])/(g[35]*g[56]), 
+        \[ScriptCapitalF][5, 6, 5, 4, 5, 5] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 5, 4, 5, 5])/g[57], 
+        \[ScriptCapitalF][5, 6, 5, 5, 5, 5] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 5, 5, 5, 5])/g[57], 
+        \[ScriptCapitalF][5, 6, 5, 5, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][5, 6, 5, 5, 5, 6])/g[58], 
+        \[ScriptCapitalF][5, 6, 5, 5, 6, 5] -> 
+         (g[47]*\[ScriptCapitalF][5, 6, 5, 5, 6, 5])/g[42], 
+        \[ScriptCapitalF][5, 6, 5, 5, 6, 6] -> 
+         (g[47]*g[57]*\[ScriptCapitalF][5, 6, 5, 5, 6, 6])/(g[46]*g[58]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 2, 2] -> 
+         (g[5]*g[44]*\[ScriptCapitalF][5, 6, 5, 6, 2, 2])/(g[33]*g[55]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 2, 3] -> 
+         (g[5]*g[44]*\[ScriptCapitalF][5, 6, 5, 6, 2, 3])/(g[36]*g[56]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 2, 5] -> 
+         (g[5]*g[44]*\[ScriptCapitalF][5, 6, 5, 6, 2, 5])/(g[43]*g[57]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 2, 6] -> 
+         (g[5]*g[44]*\[ScriptCapitalF][5, 6, 5, 6, 2, 6])/(g[47]*g[58]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 3, 2] -> 
+         (g[16]*g[45]*\[ScriptCapitalF][5, 6, 5, 6, 3, 2])/(g[33]*g[55]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 3, 3] -> 
+         (g[16]*g[45]*\[ScriptCapitalF][5, 6, 5, 6, 3, 3])/(g[36]*g[56]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 3, 5] -> 
+         (g[16]*g[45]*\[ScriptCapitalF][5, 6, 5, 6, 3, 5])/(g[43]*g[57]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 3, 6] -> 
+         (g[16]*g[45]*\[ScriptCapitalF][5, 6, 5, 6, 3, 6])/(g[47]*g[58]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 5, 2] -> 
+         (g[43]*g[46]*\[ScriptCapitalF][5, 6, 5, 6, 5, 2])/(g[33]*g[55]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 5, 3] -> 
+         (g[43]*g[46]*\[ScriptCapitalF][5, 6, 5, 6, 5, 3])/(g[36]*g[56]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 5, 5] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 5, 6, 5, 5])/g[57], 
+        \[ScriptCapitalF][5, 6, 5, 6, 5, 6] -> 
+         (g[43]*g[46]*\[ScriptCapitalF][5, 6, 5, 6, 5, 6])/(g[47]*g[58]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 6, 2] -> 
+         (g[47]*g[58]*\[ScriptCapitalF][5, 6, 5, 6, 6, 2])/(g[33]*g[55]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 6, 3] -> 
+         (g[47]*g[58]*\[ScriptCapitalF][5, 6, 5, 6, 6, 3])/(g[36]*g[56]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 6, 5] -> 
+         (g[47]*g[58]*\[ScriptCapitalF][5, 6, 5, 6, 6, 5])/(g[43]*g[57]), 
+        \[ScriptCapitalF][5, 6, 5, 6, 6, 6] -> \[ScriptCapitalF][5, 6, 5, 6, 
+          6, 6], \[ScriptCapitalF][5, 6, 6, 1, 6, 5] -> 
+         (g[47]*g[59]*\[ScriptCapitalF][5, 6, 6, 1, 6, 5])/(g[40]*g[61]), 
+        \[ScriptCapitalF][5, 6, 6, 2, 5, 6] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 6, 2, 5, 6])/g[62], 
+        \[ScriptCapitalF][5, 6, 6, 3, 3, 4] -> 
+         (g[17]*g[45]*\[ScriptCapitalF][5, 6, 6, 3, 3, 4])/(g[37]*g[60]), 
+        \[ScriptCapitalF][5, 6, 6, 3, 3, 6] -> 
+         (g[17]*\[ScriptCapitalF][5, 6, 6, 3, 3, 6])/g[62], 
+        \[ScriptCapitalF][5, 6, 6, 3, 5, 4] -> 
+         (g[45]*g[46]*\[ScriptCapitalF][5, 6, 6, 3, 5, 4])/(g[37]*g[60]), 
+        \[ScriptCapitalF][5, 6, 6, 3, 5, 6] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 6, 3, 5, 6])/g[62], 
+        \[ScriptCapitalF][5, 6, 6, 4, 3, 4] -> 
+         (g[18]*g[45]*\[ScriptCapitalF][5, 6, 6, 4, 3, 4])/(g[38]*g[60]), 
+        \[ScriptCapitalF][5, 6, 6, 4, 3, 5] -> 
+         (g[18]*g[45]*\[ScriptCapitalF][5, 6, 6, 4, 3, 5])/(g[41]*g[61]), 
+        \[ScriptCapitalF][5, 6, 6, 4, 6, 4] -> 
+         (g[47]*\[ScriptCapitalF][5, 6, 6, 4, 6, 4])/g[38], 
+        \[ScriptCapitalF][5, 6, 6, 4, 6, 5] -> 
+         (g[47]*g[60]*\[ScriptCapitalF][5, 6, 6, 4, 6, 5])/(g[41]*g[61]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 2, 1] -> 
+         (g[6]*g[44]*\[ScriptCapitalF][5, 6, 6, 5, 2, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 2, 4] -> 
+         (g[6]*g[44]*\[ScriptCapitalF][5, 6, 6, 5, 2, 4])/(g[39]*g[60]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 2, 5] -> 
+         (g[6]*g[44]*\[ScriptCapitalF][5, 6, 6, 5, 2, 5])/(g[42]*g[61]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 2, 6] -> 
+         (g[6]*g[44]*\[ScriptCapitalF][5, 6, 6, 5, 2, 6])/(g[46]*g[62]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 3, 1] -> 
+         (g[19]*g[45]*\[ScriptCapitalF][5, 6, 6, 5, 3, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 3, 4] -> 
+         (g[19]*g[45]*\[ScriptCapitalF][5, 6, 6, 5, 3, 4])/(g[39]*g[60]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 3, 5] -> 
+         (g[19]*g[45]*\[ScriptCapitalF][5, 6, 6, 5, 3, 5])/(g[42]*g[61]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 3, 6] -> 
+         (g[19]*g[45]*\[ScriptCapitalF][5, 6, 6, 5, 3, 6])/(g[46]*g[62]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 5, 1] -> 
+         (g[46]^2*\[ScriptCapitalF][5, 6, 6, 5, 5, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 5, 4] -> 
+         (g[46]^2*\[ScriptCapitalF][5, 6, 6, 5, 5, 4])/(g[39]*g[60]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 5, 5] -> 
+         (g[46]^2*\[ScriptCapitalF][5, 6, 6, 5, 5, 5])/(g[42]*g[61]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 5, 6] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 6, 5, 5, 6])/g[62], 
+        \[ScriptCapitalF][5, 6, 6, 5, 6, 1] -> 
+         (g[47]*g[61]*\[ScriptCapitalF][5, 6, 6, 5, 6, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 6, 4] -> 
+         (g[47]*g[61]*\[ScriptCapitalF][5, 6, 6, 5, 6, 4])/(g[39]*g[60]), 
+        \[ScriptCapitalF][5, 6, 6, 5, 6, 5] -> 
+         (g[47]*\[ScriptCapitalF][5, 6, 6, 5, 6, 5])/g[42], 
+        \[ScriptCapitalF][5, 6, 6, 5, 6, 6] -> 
+         (g[47]*g[61]*\[ScriptCapitalF][5, 6, 6, 5, 6, 6])/(g[46]*g[62]), 
+        \[ScriptCapitalF][5, 6, 6, 6, 5, 5] -> 
+         (g[46]*g[47]*\[ScriptCapitalF][5, 6, 6, 6, 5, 5])/(g[43]*g[61]), 
+        \[ScriptCapitalF][5, 6, 6, 6, 5, 6] -> 
+         (g[46]*\[ScriptCapitalF][5, 6, 6, 6, 5, 6])/g[62], 
+        \[ScriptCapitalF][5, 6, 6, 6, 6, 5] -> 
+         (g[47]*g[62]*\[ScriptCapitalF][5, 6, 6, 6, 6, 5])/(g[43]*g[61]), 
+        \[ScriptCapitalF][5, 6, 6, 6, 6, 6] -> \[ScriptCapitalF][5, 6, 6, 6, 
+          6, 6], \[ScriptCapitalF][6, 2, 2, 6, 5, 1] -> 
+         (g[33]*g[48]*\[ScriptCapitalF][6, 2, 2, 6, 5, 1])/(g[1]*g[2]), 
+        \[ScriptCapitalF][6, 2, 3, 3, 5, 4] -> 
+         (g[34]*g[48]*\[ScriptCapitalF][6, 2, 3, 3, 5, 4])/(g[3]*g[52]), 
+        \[ScriptCapitalF][6, 2, 3, 4, 5, 4] -> 
+         (g[35]*g[48]*\[ScriptCapitalF][6, 2, 3, 4, 5, 4])/(g[3]*g[53]), 
+        \[ScriptCapitalF][6, 2, 3, 6, 5, 4] -> 
+         (g[36]*g[48]*\[ScriptCapitalF][6, 2, 3, 6, 5, 4])/(g[3]*g[54]), 
+        \[ScriptCapitalF][6, 2, 4, 3, 5, 3] -> 
+         (g[37]*g[48]*\[ScriptCapitalF][6, 2, 4, 3, 5, 3])/(g[4]*g[49]), 
+        \[ScriptCapitalF][6, 2, 4, 4, 5, 3] -> 
+         (g[38]*g[48]*\[ScriptCapitalF][6, 2, 4, 4, 5, 3])/(g[4]*g[50]), 
+        \[ScriptCapitalF][6, 2, 4, 5, 5, 3] -> 
+         (g[39]*g[48]*\[ScriptCapitalF][6, 2, 4, 5, 5, 3])/(g[4]*g[51]), 
+        \[ScriptCapitalF][6, 2, 5, 1, 5, 6] -> 
+         (g[40]*g[48]*\[ScriptCapitalF][6, 2, 5, 1, 5, 6])/(g[5]*g[59]), 
+        \[ScriptCapitalF][6, 2, 5, 4, 5, 6] -> 
+         (g[41]*g[48]*\[ScriptCapitalF][6, 2, 5, 4, 5, 6])/(g[5]*g[60]), 
+        \[ScriptCapitalF][6, 2, 5, 5, 5, 6] -> 
+         (g[42]*g[48]*\[ScriptCapitalF][6, 2, 5, 5, 5, 6])/(g[5]*g[61]), 
+        \[ScriptCapitalF][6, 2, 5, 6, 5, 6] -> 
+         (g[43]*g[48]*\[ScriptCapitalF][6, 2, 5, 6, 5, 6])/(g[5]*g[62]), 
+        \[ScriptCapitalF][6, 2, 6, 2, 5, 5] -> 
+         (g[44]*g[48]*\[ScriptCapitalF][6, 2, 6, 2, 5, 5])/(g[6]*g[55]), 
+        \[ScriptCapitalF][6, 2, 6, 3, 5, 5] -> 
+         (g[45]*g[48]*\[ScriptCapitalF][6, 2, 6, 3, 5, 5])/(g[6]*g[56]), 
+        \[ScriptCapitalF][6, 2, 6, 5, 5, 5] -> 
+         (g[46]*g[48]*\[ScriptCapitalF][6, 2, 6, 5, 5, 5])/(g[6]*g[57]), 
+        \[ScriptCapitalF][6, 2, 6, 6, 5, 5] -> 
+         (g[47]*g[48]*\[ScriptCapitalF][6, 2, 6, 6, 5, 5])/(g[6]*g[58]), 
+        \[ScriptCapitalF][6, 3, 2, 3, 4, 4] -> 
+         (g[20]*g[50]*\[ScriptCapitalF][6, 3, 2, 3, 4, 4])/(g[7]*g[52]), 
+        \[ScriptCapitalF][6, 3, 2, 4, 3, 4] -> 
+         (g[49]*\[ScriptCapitalF][6, 3, 2, 4, 3, 4])/g[53], 
+        \[ScriptCapitalF][6, 3, 2, 6, 5, 4] -> 
+         (g[33]*g[51]*\[ScriptCapitalF][6, 3, 2, 6, 5, 4])/(g[7]*g[54]), 
+        \[ScriptCapitalF][6, 3, 3, 1, 3, 6] -> 
+         (g[8]*g[49]*\[ScriptCapitalF][6, 3, 3, 1, 3, 6])/(g[10]*g[59]), 
+        \[ScriptCapitalF][6, 3, 3, 2, 4, 5] -> 
+         (g[21]*g[50]*\[ScriptCapitalF][6, 3, 3, 2, 4, 5])/(g[9]*g[55]), 
+        \[ScriptCapitalF][6, 3, 3, 3, 5, 5] -> 
+         (g[34]*g[51]*\[ScriptCapitalF][6, 3, 3, 3, 5, 5])/(g[9]*g[56]), 
+        \[ScriptCapitalF][6, 3, 3, 4, 5, 6] -> 
+         (g[35]*g[51]*\[ScriptCapitalF][6, 3, 3, 4, 5, 6])/(g[10]*g[60]), 
+        \[ScriptCapitalF][6, 3, 3, 5, 3, 5] -> 
+         (g[49]*\[ScriptCapitalF][6, 3, 3, 5, 3, 5])/g[57], 
+        \[ScriptCapitalF][6, 3, 3, 5, 3, 6] -> 
+         (g[9]*g[49]*\[ScriptCapitalF][6, 3, 3, 5, 3, 6])/(g[10]*g[61]), 
+        \[ScriptCapitalF][6, 3, 3, 5, 4, 5] -> 
+         (g[22]*g[50]*\[ScriptCapitalF][6, 3, 3, 5, 4, 5])/(g[9]*g[57]), 
+        \[ScriptCapitalF][6, 3, 3, 5, 4, 6] -> 
+         (g[22]*g[50]*\[ScriptCapitalF][6, 3, 3, 5, 4, 6])/(g[10]*g[61]), 
+        \[ScriptCapitalF][6, 3, 3, 6, 3, 1] -> 
+         (g[10]*g[49]*\[ScriptCapitalF][6, 3, 3, 6, 3, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][6, 3, 3, 6, 3, 5] -> 
+         (g[10]*g[49]*\[ScriptCapitalF][6, 3, 3, 6, 3, 5])/(g[9]*g[58]), 
+        \[ScriptCapitalF][6, 3, 3, 6, 3, 6] -> 
+         (g[49]*\[ScriptCapitalF][6, 3, 3, 6, 3, 6])/g[62], 
+        \[ScriptCapitalF][6, 3, 3, 6, 4, 1] -> 
+         (g[23]*g[50]*\[ScriptCapitalF][6, 3, 3, 6, 4, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][6, 3, 3, 6, 4, 5] -> 
+         (g[23]*g[50]*\[ScriptCapitalF][6, 3, 3, 6, 4, 5])/(g[9]*g[58]), 
+        \[ScriptCapitalF][6, 3, 3, 6, 4, 6] -> 
+         (g[23]*g[50]*\[ScriptCapitalF][6, 3, 3, 6, 4, 6])/(g[10]*g[62]), 
+        \[ScriptCapitalF][6, 3, 3, 6, 5, 1] -> 
+         (g[36]*g[51]*\[ScriptCapitalF][6, 3, 3, 6, 5, 1])/(g[1]*g[8]), 
+        \[ScriptCapitalF][6, 3, 3, 6, 5, 5] -> 
+         (g[36]*g[51]*\[ScriptCapitalF][6, 3, 3, 6, 5, 5])/(g[9]*g[58]), 
+        \[ScriptCapitalF][6, 3, 3, 6, 5, 6] -> 
+         (g[36]*g[51]*\[ScriptCapitalF][6, 3, 3, 6, 5, 6])/(g[10]*g[62]), 
+        \[ScriptCapitalF][6, 3, 4, 1, 4, 6] -> 
+         (g[24]*g[50]*\[ScriptCapitalF][6, 3, 4, 1, 4, 6])/(g[13]*g[59]), 
+        \[ScriptCapitalF][6, 3, 4, 2, 3, 5] -> 
+         (g[11]*g[49]*\[ScriptCapitalF][6, 3, 4, 2, 3, 5])/(g[12]*g[55]), 
+        \[ScriptCapitalF][6, 3, 4, 3, 5, 5] -> 
+         (g[37]*g[51]*\[ScriptCapitalF][6, 3, 4, 3, 5, 5])/(g[12]*g[56]), 
+        \[ScriptCapitalF][6, 3, 4, 4, 5, 6] -> 
+         (g[38]*g[51]*\[ScriptCapitalF][6, 3, 4, 4, 5, 6])/(g[13]*g[60]), 
+        \[ScriptCapitalF][6, 3, 4, 5, 3, 2] -> 
+         (g[12]*g[49]*\[ScriptCapitalF][6, 3, 4, 5, 3, 2])/(g[11]*g[48]), 
+        \[ScriptCapitalF][6, 3, 4, 5, 3, 5] -> 
+         (g[49]*\[ScriptCapitalF][6, 3, 4, 5, 3, 5])/g[57], 
+        \[ScriptCapitalF][6, 3, 4, 5, 3, 6] -> 
+         (g[12]*g[49]*\[ScriptCapitalF][6, 3, 4, 5, 3, 6])/(g[13]*g[61]), 
+        \[ScriptCapitalF][6, 3, 4, 5, 4, 2] -> 
+         (g[25]*g[50]*\[ScriptCapitalF][6, 3, 4, 5, 4, 2])/(g[11]*g[48]), 
+        \[ScriptCapitalF][6, 3, 4, 5, 4, 5] -> 
+         (g[25]*g[50]*\[ScriptCapitalF][6, 3, 4, 5, 4, 5])/(g[12]*g[57]), 
+        \[ScriptCapitalF][6, 3, 4, 5, 4, 6] -> 
+         (g[25]*g[50]*\[ScriptCapitalF][6, 3, 4, 5, 4, 6])/(g[13]*g[61]), 
+        \[ScriptCapitalF][6, 3, 4, 5, 5, 2] -> 
+         (g[39]*g[51]*\[ScriptCapitalF][6, 3, 4, 5, 5, 2])/(g[11]*g[48]), 
+        \[ScriptCapitalF][6, 3, 4, 5, 5, 5] -> 
+         (g[39]*g[51]*\[ScriptCapitalF][6, 3, 4, 5, 5, 5])/(g[12]*g[57]), 
+        \[ScriptCapitalF][6, 3, 4, 5, 5, 6] -> 
+         (g[39]*g[51]*\[ScriptCapitalF][6, 3, 4, 5, 5, 6])/(g[13]*g[61]), 
+        \[ScriptCapitalF][6, 3, 4, 6, 3, 5] -> 
+         (g[13]*g[49]*\[ScriptCapitalF][6, 3, 4, 6, 3, 5])/(g[12]*g[58]), 
+        \[ScriptCapitalF][6, 3, 4, 6, 3, 6] -> 
+         (g[49]*\[ScriptCapitalF][6, 3, 4, 6, 3, 6])/g[62], 
+        \[ScriptCapitalF][6, 3, 4, 6, 4, 5] -> 
+         (g[26]*g[50]*\[ScriptCapitalF][6, 3, 4, 6, 4, 5])/(g[12]*g[58]), 
+        \[ScriptCapitalF][6, 3, 4, 6, 4, 6] -> 
+         (g[26]*g[50]*\[ScriptCapitalF][6, 3, 4, 6, 4, 6])/(g[13]*g[62]), 
+        \[ScriptCapitalF][6, 3, 5, 1, 5, 6] -> 
+         (g[40]*g[51]*\[ScriptCapitalF][6, 3, 5, 1, 5, 6])/(g[16]*g[59]), 
+        \[ScriptCapitalF][6, 3, 5, 3, 3, 3] -> \[ScriptCapitalF][6, 3, 5, 3, 
+          3, 3], \[ScriptCapitalF][6, 3, 5, 3, 3, 4] -> 
+         (g[14]*g[49]*\[ScriptCapitalF][6, 3, 5, 3, 3, 4])/(g[15]*g[52]), 
+        \[ScriptCapitalF][6, 3, 5, 3, 4, 3] -> 
+         (g[27]*g[50]*\[ScriptCapitalF][6, 3, 5, 3, 4, 3])/(g[14]*g[49]), 
+        \[ScriptCapitalF][6, 3, 5, 3, 4, 4] -> 
+         (g[27]*g[50]*\[ScriptCapitalF][6, 3, 5, 3, 4, 4])/(g[15]*g[52]), 
+        \[ScriptCapitalF][6, 3, 5, 4, 3, 3] -> 
+         (g[15]*g[49]*\[ScriptCapitalF][6, 3, 5, 4, 3, 3])/(g[14]*g[50]), 
+        \[ScriptCapitalF][6, 3, 5, 4, 3, 4] -> 
+         (g[49]*\[ScriptCapitalF][6, 3, 5, 4, 3, 4])/g[53], 
+        \[ScriptCapitalF][6, 3, 5, 4, 3, 6] -> 
+         (g[15]*g[49]*\[ScriptCapitalF][6, 3, 5, 4, 3, 6])/(g[16]*g[60]), 
+        \[ScriptCapitalF][6, 3, 5, 4, 4, 3] -> 
+         (g[28]*\[ScriptCapitalF][6, 3, 5, 4, 4, 3])/g[14], 
+        \[ScriptCapitalF][6, 3, 5, 4, 4, 4] -> 
+         (g[28]*g[50]*\[ScriptCapitalF][6, 3, 5, 4, 4, 4])/(g[15]*g[53]), 
+        \[ScriptCapitalF][6, 3, 5, 4, 4, 6] -> 
+         (g[28]*g[50]*\[ScriptCapitalF][6, 3, 5, 4, 4, 6])/(g[16]*g[60]), 
+        \[ScriptCapitalF][6, 3, 5, 4, 5, 3] -> 
+         (g[41]*g[51]*\[ScriptCapitalF][6, 3, 5, 4, 5, 3])/(g[14]*g[50]), 
+        \[ScriptCapitalF][6, 3, 5, 4, 5, 4] -> 
+         (g[41]*g[51]*\[ScriptCapitalF][6, 3, 5, 4, 5, 4])/(g[15]*g[53]), 
+        \[ScriptCapitalF][6, 3, 5, 4, 5, 6] -> 
+         (g[41]*g[51]*\[ScriptCapitalF][6, 3, 5, 4, 5, 6])/(g[16]*g[60]), 
+        \[ScriptCapitalF][6, 3, 5, 5, 4, 3] -> 
+         (g[29]*g[50]*\[ScriptCapitalF][6, 3, 5, 5, 4, 3])/(g[14]*g[51]), 
+        \[ScriptCapitalF][6, 3, 5, 5, 4, 6] -> 
+         (g[29]*g[50]*\[ScriptCapitalF][6, 3, 5, 5, 4, 6])/(g[16]*g[61]), 
+        \[ScriptCapitalF][6, 3, 5, 5, 5, 3] -> 
+         (g[42]*\[ScriptCapitalF][6, 3, 5, 5, 5, 3])/g[14], 
+        \[ScriptCapitalF][6, 3, 5, 5, 5, 6] -> 
+         (g[42]*g[51]*\[ScriptCapitalF][6, 3, 5, 5, 5, 6])/(g[16]*g[61]), 
+        \[ScriptCapitalF][6, 3, 5, 6, 3, 4] -> 
+         (g[16]*g[49]*\[ScriptCapitalF][6, 3, 5, 6, 3, 4])/(g[15]*g[54]), 
+        \[ScriptCapitalF][6, 3, 5, 6, 3, 6] -> 
+         (g[49]*\[ScriptCapitalF][6, 3, 5, 6, 3, 6])/g[62], 
+        \[ScriptCapitalF][6, 3, 5, 6, 5, 4] -> 
+         (g[43]*g[51]*\[ScriptCapitalF][6, 3, 5, 6, 5, 4])/(g[15]*g[54]), 
+        \[ScriptCapitalF][6, 3, 5, 6, 5, 6] -> 
+         (g[43]*g[51]*\[ScriptCapitalF][6, 3, 5, 6, 5, 6])/(g[16]*g[62]), 
+        \[ScriptCapitalF][6, 3, 6, 2, 5, 5] -> 
+         (g[44]*g[51]*\[ScriptCapitalF][6, 3, 6, 2, 5, 5])/(g[19]*g[55]), 
+        \[ScriptCapitalF][6, 3, 6, 3, 3, 3] -> \[ScriptCapitalF][6, 3, 6, 3, 
+          3, 3], \[ScriptCapitalF][6, 3, 6, 3, 3, 4] -> 
+         (g[17]*g[49]*\[ScriptCapitalF][6, 3, 6, 3, 3, 4])/(g[18]*g[52]), 
+        \[ScriptCapitalF][6, 3, 6, 3, 3, 5] -> 
+         (g[17]*g[49]*\[ScriptCapitalF][6, 3, 6, 3, 3, 5])/(g[19]*g[56]), 
+        \[ScriptCapitalF][6, 3, 6, 3, 4, 3] -> 
+         (g[30]*g[50]*\[ScriptCapitalF][6, 3, 6, 3, 4, 3])/(g[17]*g[49]), 
+        \[ScriptCapitalF][6, 3, 6, 3, 4, 4] -> 
+         (g[30]*g[50]*\[ScriptCapitalF][6, 3, 6, 3, 4, 4])/(g[18]*g[52]), 
+        \[ScriptCapitalF][6, 3, 6, 3, 4, 5] -> 
+         (g[30]*g[50]*\[ScriptCapitalF][6, 3, 6, 3, 4, 5])/(g[19]*g[56]), 
+        \[ScriptCapitalF][6, 3, 6, 3, 5, 3] -> 
+         (g[45]*g[51]*\[ScriptCapitalF][6, 3, 6, 3, 5, 3])/(g[17]*g[49]), 
+        \[ScriptCapitalF][6, 3, 6, 3, 5, 4] -> 
+         (g[45]*g[51]*\[ScriptCapitalF][6, 3, 6, 3, 5, 4])/(g[18]*g[52]), 
+        \[ScriptCapitalF][6, 3, 6, 3, 5, 5] -> 
+         (g[45]*g[51]*\[ScriptCapitalF][6, 3, 6, 3, 5, 5])/(g[19]*g[56]), 
+        \[ScriptCapitalF][6, 3, 6, 4, 3, 3] -> 
+         (g[18]*g[49]*\[ScriptCapitalF][6, 3, 6, 4, 3, 3])/(g[17]*g[50]), 
+        \[ScriptCapitalF][6, 3, 6, 4, 3, 4] -> 
+         (g[49]*\[ScriptCapitalF][6, 3, 6, 4, 3, 4])/g[53], 
+        \[ScriptCapitalF][6, 3, 6, 4, 4, 3] -> 
+         (g[31]*\[ScriptCapitalF][6, 3, 6, 4, 4, 3])/g[17], 
+        \[ScriptCapitalF][6, 3, 6, 4, 4, 4] -> 
+         (g[31]*g[50]*\[ScriptCapitalF][6, 3, 6, 4, 4, 4])/(g[18]*g[53]), 
+        \[ScriptCapitalF][6, 3, 6, 5, 3, 3] -> 
+         (g[19]*g[49]*\[ScriptCapitalF][6, 3, 6, 5, 3, 3])/(g[17]*g[51]), 
+        \[ScriptCapitalF][6, 3, 6, 5, 3, 5] -> 
+         (g[49]*\[ScriptCapitalF][6, 3, 6, 5, 3, 5])/g[57], 
+        \[ScriptCapitalF][6, 3, 6, 5, 5, 3] -> 
+         (g[46]*\[ScriptCapitalF][6, 3, 6, 5, 5, 3])/g[17], 
+        \[ScriptCapitalF][6, 3, 6, 5, 5, 5] -> 
+         (g[46]*g[51]*\[ScriptCapitalF][6, 3, 6, 5, 5, 5])/(g[19]*g[57]), 
+        \[ScriptCapitalF][6, 3, 6, 6, 4, 4] -> 
+         (g[32]*g[50]*\[ScriptCapitalF][6, 3, 6, 6, 4, 4])/(g[18]*g[54]), 
+        \[ScriptCapitalF][6, 3, 6, 6, 4, 5] -> 
+         (g[32]*g[50]*\[ScriptCapitalF][6, 3, 6, 6, 4, 5])/(g[19]*g[58]), 
+        \[ScriptCapitalF][6, 3, 6, 6, 5, 4] -> 
+         (g[47]*g[51]*\[ScriptCapitalF][6, 3, 6, 6, 5, 4])/(g[18]*g[54]), 
+        \[ScriptCapitalF][6, 3, 6, 6, 5, 5] -> 
+         (g[47]*g[51]*\[ScriptCapitalF][6, 3, 6, 6, 5, 5])/(g[19]*g[58]), 
+        \[ScriptCapitalF][6, 4, 2, 3, 4, 3] -> 
+         (g[53]*\[ScriptCapitalF][6, 4, 2, 3, 4, 3])/g[49], 
+        \[ScriptCapitalF][6, 4, 2, 4, 3, 3] -> 
+         (g[7]*g[52]*\[ScriptCapitalF][6, 4, 2, 4, 3, 3])/(g[20]*g[50]), 
+        \[ScriptCapitalF][6, 4, 2, 5, 6, 3] -> 
+         (g[48]*g[54]*\[ScriptCapitalF][6, 4, 2, 5, 6, 3])/(g[20]*g[51]), 
+        \[ScriptCapitalF][6, 4, 3, 1, 3, 6] -> 
+         (g[8]*g[52]*\[ScriptCapitalF][6, 4, 3, 1, 3, 6])/(g[23]*g[59]), 
+        \[ScriptCapitalF][6, 4, 3, 2, 4, 5] -> 
+         (g[21]*g[53]*\[ScriptCapitalF][6, 4, 3, 2, 4, 5])/(g[22]*g[55]), 
+        \[ScriptCapitalF][6, 4, 3, 3, 6, 5] -> 
+         (g[49]*g[54]*\[ScriptCapitalF][6, 4, 3, 3, 6, 5])/(g[22]*g[56]), 
+        \[ScriptCapitalF][6, 4, 3, 4, 6, 6] -> 
+         (g[50]*g[54]*\[ScriptCapitalF][6, 4, 3, 4, 6, 6])/(g[23]*g[60]), 
+        \[ScriptCapitalF][6, 4, 3, 5, 3, 2] -> 
+         (g[9]*g[52]*\[ScriptCapitalF][6, 4, 3, 5, 3, 2])/(g[21]*g[48]), 
+        \[ScriptCapitalF][6, 4, 3, 5, 3, 5] -> 
+         (g[9]*g[52]*\[ScriptCapitalF][6, 4, 3, 5, 3, 5])/(g[22]*g[57]), 
+        \[ScriptCapitalF][6, 4, 3, 5, 3, 6] -> 
+         (g[9]*g[52]*\[ScriptCapitalF][6, 4, 3, 5, 3, 6])/(g[23]*g[61]), 
+        \[ScriptCapitalF][6, 4, 3, 5, 4, 2] -> 
+         (g[22]*g[53]*\[ScriptCapitalF][6, 4, 3, 5, 4, 2])/(g[21]*g[48]), 
+        \[ScriptCapitalF][6, 4, 3, 5, 4, 5] -> 
+         (g[53]*\[ScriptCapitalF][6, 4, 3, 5, 4, 5])/g[57], 
+        \[ScriptCapitalF][6, 4, 3, 5, 4, 6] -> 
+         (g[22]*g[53]*\[ScriptCapitalF][6, 4, 3, 5, 4, 6])/(g[23]*g[61]), 
+        \[ScriptCapitalF][6, 4, 3, 5, 6, 2] -> 
+         (g[51]*g[54]*\[ScriptCapitalF][6, 4, 3, 5, 6, 2])/(g[21]*g[48]), 
+        \[ScriptCapitalF][6, 4, 3, 5, 6, 5] -> 
+         (g[51]*g[54]*\[ScriptCapitalF][6, 4, 3, 5, 6, 5])/(g[22]*g[57]), 
+        \[ScriptCapitalF][6, 4, 3, 5, 6, 6] -> 
+         (g[51]*g[54]*\[ScriptCapitalF][6, 4, 3, 5, 6, 6])/(g[23]*g[61]), 
+        \[ScriptCapitalF][6, 4, 3, 6, 3, 5] -> 
+         (g[10]*g[52]*\[ScriptCapitalF][6, 4, 3, 6, 3, 5])/(g[22]*g[58]), 
+        \[ScriptCapitalF][6, 4, 3, 6, 3, 6] -> 
+         (g[10]*g[52]*\[ScriptCapitalF][6, 4, 3, 6, 3, 6])/(g[23]*g[62]), 
+        \[ScriptCapitalF][6, 4, 3, 6, 4, 5] -> 
+         (g[23]*g[53]*\[ScriptCapitalF][6, 4, 3, 6, 4, 5])/(g[22]*g[58]), 
+        \[ScriptCapitalF][6, 4, 3, 6, 4, 6] -> 
+         (g[53]*\[ScriptCapitalF][6, 4, 3, 6, 4, 6])/g[62], 
+        \[ScriptCapitalF][6, 4, 4, 1, 4, 6] -> 
+         (g[24]*g[53]*\[ScriptCapitalF][6, 4, 4, 1, 4, 6])/(g[26]*g[59]), 
+        \[ScriptCapitalF][6, 4, 4, 2, 3, 5] -> 
+         (g[11]*g[52]*\[ScriptCapitalF][6, 4, 4, 2, 3, 5])/(g[25]*g[55]), 
+        \[ScriptCapitalF][6, 4, 4, 3, 6, 5] -> 
+         (g[52]*g[54]*\[ScriptCapitalF][6, 4, 4, 3, 6, 5])/(g[25]*g[56]), 
+        \[ScriptCapitalF][6, 4, 4, 4, 6, 6] -> 
+         (g[53]*g[54]*\[ScriptCapitalF][6, 4, 4, 4, 6, 6])/(g[26]*g[60]), 
+        \[ScriptCapitalF][6, 4, 4, 5, 3, 5] -> 
+         (g[12]*g[52]*\[ScriptCapitalF][6, 4, 4, 5, 3, 5])/(g[25]*g[57]), 
+        \[ScriptCapitalF][6, 4, 4, 5, 3, 6] -> 
+         (g[12]*g[52]*\[ScriptCapitalF][6, 4, 4, 5, 3, 6])/(g[26]*g[61]), 
+        \[ScriptCapitalF][6, 4, 4, 5, 4, 5] -> 
+         (g[53]*\[ScriptCapitalF][6, 4, 4, 5, 4, 5])/g[57], 
+        \[ScriptCapitalF][6, 4, 4, 5, 4, 6] -> 
+         (g[25]*g[53]*\[ScriptCapitalF][6, 4, 4, 5, 4, 6])/(g[26]*g[61]), 
+        \[ScriptCapitalF][6, 4, 4, 6, 3, 1] -> 
+         (g[13]*g[52]*\[ScriptCapitalF][6, 4, 4, 6, 3, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][6, 4, 4, 6, 3, 5] -> 
+         (g[13]*g[52]*\[ScriptCapitalF][6, 4, 4, 6, 3, 5])/(g[25]*g[58]), 
+        \[ScriptCapitalF][6, 4, 4, 6, 3, 6] -> 
+         (g[13]*g[52]*\[ScriptCapitalF][6, 4, 4, 6, 3, 6])/(g[26]*g[62]), 
+        \[ScriptCapitalF][6, 4, 4, 6, 4, 1] -> 
+         (g[26]*g[53]*\[ScriptCapitalF][6, 4, 4, 6, 4, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][6, 4, 4, 6, 4, 5] -> 
+         (g[26]*g[53]*\[ScriptCapitalF][6, 4, 4, 6, 4, 5])/(g[25]*g[58]), 
+        \[ScriptCapitalF][6, 4, 4, 6, 4, 6] -> 
+         (g[53]*\[ScriptCapitalF][6, 4, 4, 6, 4, 6])/g[62], 
+        \[ScriptCapitalF][6, 4, 4, 6, 6, 1] -> 
+         (g[54]^2*\[ScriptCapitalF][6, 4, 4, 6, 6, 1])/(g[1]*g[24]), 
+        \[ScriptCapitalF][6, 4, 4, 6, 6, 5] -> 
+         (g[54]^2*\[ScriptCapitalF][6, 4, 4, 6, 6, 5])/(g[25]*g[58]), 
+        \[ScriptCapitalF][6, 4, 4, 6, 6, 6] -> 
+         (g[54]^2*\[ScriptCapitalF][6, 4, 4, 6, 6, 6])/(g[26]*g[62]), 
+        \[ScriptCapitalF][6, 4, 5, 2, 6, 5] -> 
+         (g[54]*\[ScriptCapitalF][6, 4, 5, 2, 6, 5])/g[29], 
+        \[ScriptCapitalF][6, 4, 5, 3, 3, 3] -> 
+         (g[14]*g[52]*\[ScriptCapitalF][6, 4, 5, 3, 3, 3])/(g[27]*g[49]), 
+        \[ScriptCapitalF][6, 4, 5, 3, 3, 4] -> 
+         (g[14]*\[ScriptCapitalF][6, 4, 5, 3, 3, 4])/g[28], 
+        \[ScriptCapitalF][6, 4, 5, 3, 3, 5] -> 
+         (g[14]*g[52]*\[ScriptCapitalF][6, 4, 5, 3, 3, 5])/(g[29]*g[56]), 
+        \[ScriptCapitalF][6, 4, 5, 3, 4, 3] -> 
+         (g[53]*\[ScriptCapitalF][6, 4, 5, 3, 4, 3])/g[49], 
+        \[ScriptCapitalF][6, 4, 5, 3, 4, 4] -> 
+         (g[27]*g[53]*\[ScriptCapitalF][6, 4, 5, 3, 4, 4])/(g[28]*g[52]), 
+        \[ScriptCapitalF][6, 4, 5, 3, 4, 5] -> 
+         (g[27]*g[53]*\[ScriptCapitalF][6, 4, 5, 3, 4, 5])/(g[29]*g[56]), 
+        \[ScriptCapitalF][6, 4, 5, 3, 6, 3] -> 
+         (g[54]*g[56]*\[ScriptCapitalF][6, 4, 5, 3, 6, 3])/(g[27]*g[49]), 
+        \[ScriptCapitalF][6, 4, 5, 3, 6, 4] -> 
+         (g[54]*g[56]*\[ScriptCapitalF][6, 4, 5, 3, 6, 4])/(g[28]*g[52]), 
+        \[ScriptCapitalF][6, 4, 5, 3, 6, 5] -> 
+         (g[54]*\[ScriptCapitalF][6, 4, 5, 3, 6, 5])/g[29], 
+        \[ScriptCapitalF][6, 4, 5, 4, 3, 3] -> 
+         (g[15]*g[52]*\[ScriptCapitalF][6, 4, 5, 4, 3, 3])/(g[27]*g[50]), 
+        \[ScriptCapitalF][6, 4, 5, 4, 3, 4] -> 
+         (g[15]*g[52]*\[ScriptCapitalF][6, 4, 5, 4, 3, 4])/(g[28]*g[53]), 
+        \[ScriptCapitalF][6, 4, 5, 4, 4, 3] -> 
+         (g[28]*g[53]*\[ScriptCapitalF][6, 4, 5, 4, 4, 3])/(g[27]*g[50]), 
+        \[ScriptCapitalF][6, 4, 5, 4, 4, 4] -> \[ScriptCapitalF][6, 4, 5, 4, 
+          4, 4], \[ScriptCapitalF][6, 4, 5, 5, 4, 3] -> 
+         (g[29]*g[53]*\[ScriptCapitalF][6, 4, 5, 5, 4, 3])/(g[27]*g[51]), 
+        \[ScriptCapitalF][6, 4, 5, 5, 4, 5] -> 
+         (g[53]*\[ScriptCapitalF][6, 4, 5, 5, 4, 5])/g[57], 
+        \[ScriptCapitalF][6, 4, 5, 5, 6, 3] -> 
+         (g[54]*g[57]*\[ScriptCapitalF][6, 4, 5, 5, 6, 3])/(g[27]*g[51]), 
+        \[ScriptCapitalF][6, 4, 5, 5, 6, 5] -> 
+         (g[54]*\[ScriptCapitalF][6, 4, 5, 5, 6, 5])/g[29], 
+        \[ScriptCapitalF][6, 4, 5, 6, 3, 4] -> 
+         (g[16]*g[52]*\[ScriptCapitalF][6, 4, 5, 6, 3, 4])/(g[28]*g[54]), 
+        \[ScriptCapitalF][6, 4, 5, 6, 3, 5] -> 
+         (g[16]*g[52]*\[ScriptCapitalF][6, 4, 5, 6, 3, 5])/(g[29]*g[58]), 
+        \[ScriptCapitalF][6, 4, 5, 6, 6, 4] -> 
+         (g[58]*\[ScriptCapitalF][6, 4, 5, 6, 6, 4])/g[28], 
+        \[ScriptCapitalF][6, 4, 5, 6, 6, 5] -> 
+         (g[54]*\[ScriptCapitalF][6, 4, 5, 6, 6, 5])/g[29], 
+        \[ScriptCapitalF][6, 4, 6, 1, 6, 6] -> 
+         (g[54]*\[ScriptCapitalF][6, 4, 6, 1, 6, 6])/g[32], 
+        \[ScriptCapitalF][6, 4, 6, 3, 3, 3] -> 
+         (g[17]*g[52]*\[ScriptCapitalF][6, 4, 6, 3, 3, 3])/(g[30]*g[49]), 
+        \[ScriptCapitalF][6, 4, 6, 3, 3, 4] -> 
+         (g[17]*\[ScriptCapitalF][6, 4, 6, 3, 3, 4])/g[31], 
+        \[ScriptCapitalF][6, 4, 6, 3, 4, 3] -> 
+         (g[53]*\[ScriptCapitalF][6, 4, 6, 3, 4, 3])/g[49], 
+        \[ScriptCapitalF][6, 4, 6, 3, 4, 4] -> 
+         (g[30]*g[53]*\[ScriptCapitalF][6, 4, 6, 3, 4, 4])/(g[31]*g[52]), 
+        \[ScriptCapitalF][6, 4, 6, 4, 3, 3] -> 
+         (g[18]*g[52]*\[ScriptCapitalF][6, 4, 6, 4, 3, 3])/(g[30]*g[50]), 
+        \[ScriptCapitalF][6, 4, 6, 4, 3, 4] -> 
+         (g[18]*g[52]*\[ScriptCapitalF][6, 4, 6, 4, 3, 4])/(g[31]*g[53]), 
+        \[ScriptCapitalF][6, 4, 6, 4, 3, 6] -> 
+         (g[18]*g[52]*\[ScriptCapitalF][6, 4, 6, 4, 3, 6])/(g[32]*g[60]), 
+        \[ScriptCapitalF][6, 4, 6, 4, 4, 3] -> 
+         (g[31]*g[53]*\[ScriptCapitalF][6, 4, 6, 4, 4, 3])/(g[30]*g[50]), 
+        \[ScriptCapitalF][6, 4, 6, 4, 4, 4] -> \[ScriptCapitalF][6, 4, 6, 4, 
+          4, 4], \[ScriptCapitalF][6, 4, 6, 4, 4, 6] -> 
+         (g[31]*g[53]*\[ScriptCapitalF][6, 4, 6, 4, 4, 6])/(g[32]*g[60]), 
+        \[ScriptCapitalF][6, 4, 6, 4, 6, 3] -> 
+         (g[54]*g[60]*\[ScriptCapitalF][6, 4, 6, 4, 6, 3])/(g[30]*g[50]), 
+        \[ScriptCapitalF][6, 4, 6, 4, 6, 4] -> 
+         (g[54]*g[60]*\[ScriptCapitalF][6, 4, 6, 4, 6, 4])/(g[31]*g[53]), 
+        \[ScriptCapitalF][6, 4, 6, 4, 6, 6] -> 
+         (g[54]*\[ScriptCapitalF][6, 4, 6, 4, 6, 6])/g[32], 
+        \[ScriptCapitalF][6, 4, 6, 5, 3, 3] -> 
+         (g[19]*g[52]*\[ScriptCapitalF][6, 4, 6, 5, 3, 3])/(g[30]*g[51]), 
+        \[ScriptCapitalF][6, 4, 6, 5, 3, 6] -> 
+         (g[19]*g[52]*\[ScriptCapitalF][6, 4, 6, 5, 3, 6])/(g[32]*g[61]), 
+        \[ScriptCapitalF][6, 4, 6, 5, 6, 3] -> 
+         (g[54]*g[61]*\[ScriptCapitalF][6, 4, 6, 5, 6, 3])/(g[30]*g[51]), 
+        \[ScriptCapitalF][6, 4, 6, 5, 6, 6] -> 
+         (g[54]*\[ScriptCapitalF][6, 4, 6, 5, 6, 6])/g[32], 
+        \[ScriptCapitalF][6, 4, 6, 6, 4, 4] -> 
+         (g[32]*g[53]*\[ScriptCapitalF][6, 4, 6, 6, 4, 4])/(g[31]*g[54]), 
+        \[ScriptCapitalF][6, 4, 6, 6, 4, 6] -> 
+         (g[53]*\[ScriptCapitalF][6, 4, 6, 6, 4, 6])/g[62], 
+        \[ScriptCapitalF][6, 4, 6, 6, 6, 4] -> 
+         (g[62]*\[ScriptCapitalF][6, 4, 6, 6, 6, 4])/g[31], 
+        \[ScriptCapitalF][6, 4, 6, 6, 6, 6] -> 
+         (g[54]*\[ScriptCapitalF][6, 4, 6, 6, 6, 6])/g[32], 
+        \[ScriptCapitalF][6, 5, 2, 1, 2, 6] -> 
+         (g[2]*g[55]*\[ScriptCapitalF][6, 5, 2, 1, 2, 6])/(g[33]*g[59]), 
+        \[ScriptCapitalF][6, 5, 2, 4, 3, 6] -> 
+         (g[7]*g[56]*\[ScriptCapitalF][6, 5, 2, 4, 3, 6])/(g[33]*g[60]), 
+        \[ScriptCapitalF][6, 5, 2, 5, 6, 6] -> 
+         (g[48]*g[58]*\[ScriptCapitalF][6, 5, 2, 5, 6, 6])/(g[33]*g[61]), 
+        \[ScriptCapitalF][6, 5, 2, 6, 5, 6] -> 
+         (g[57]*\[ScriptCapitalF][6, 5, 2, 6, 5, 6])/g[62], 
+        \[ScriptCapitalF][6, 5, 3, 1, 3, 6] -> 
+         (g[8]*g[56]*\[ScriptCapitalF][6, 5, 3, 1, 3, 6])/(g[36]*g[59]), 
+        \[ScriptCapitalF][6, 5, 3, 3, 5, 3] -> 
+         (g[57]*\[ScriptCapitalF][6, 5, 3, 3, 5, 3])/g[49], 
+        \[ScriptCapitalF][6, 5, 3, 3, 5, 4] -> 
+         (g[34]*g[57]*\[ScriptCapitalF][6, 5, 3, 3, 5, 4])/(g[35]*g[52]), 
+        \[ScriptCapitalF][6, 5, 3, 3, 6, 3] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 3, 3, 6, 3])/g[34], 
+        \[ScriptCapitalF][6, 5, 3, 3, 6, 4] -> 
+         (g[49]*g[58]*\[ScriptCapitalF][6, 5, 3, 3, 6, 4])/(g[35]*g[52]), 
+        \[ScriptCapitalF][6, 5, 3, 4, 2, 3] -> 
+         (g[3]*g[55]*\[ScriptCapitalF][6, 5, 3, 4, 2, 3])/(g[34]*g[50]), 
+        \[ScriptCapitalF][6, 5, 3, 4, 2, 4] -> 
+         (g[3]*g[55]*\[ScriptCapitalF][6, 5, 3, 4, 2, 4])/(g[35]*g[53]), 
+        \[ScriptCapitalF][6, 5, 3, 4, 2, 6] -> 
+         (g[3]*g[55]*\[ScriptCapitalF][6, 5, 3, 4, 2, 6])/(g[36]*g[60]), 
+        \[ScriptCapitalF][6, 5, 3, 4, 5, 3] -> 
+         (g[35]*g[57]*\[ScriptCapitalF][6, 5, 3, 4, 5, 3])/(g[34]*g[50]), 
+        \[ScriptCapitalF][6, 5, 3, 4, 5, 4] -> 
+         (g[57]*\[ScriptCapitalF][6, 5, 3, 4, 5, 4])/g[53], 
+        \[ScriptCapitalF][6, 5, 3, 4, 5, 6] -> 
+         (g[35]*g[57]*\[ScriptCapitalF][6, 5, 3, 4, 5, 6])/(g[36]*g[60]), 
+        \[ScriptCapitalF][6, 5, 3, 4, 6, 3] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 3, 4, 6, 3])/g[34], 
+        \[ScriptCapitalF][6, 5, 3, 4, 6, 4] -> 
+         (g[50]*g[58]*\[ScriptCapitalF][6, 5, 3, 4, 6, 4])/(g[35]*g[53]), 
+        \[ScriptCapitalF][6, 5, 3, 4, 6, 6] -> 
+         (g[50]*g[58]*\[ScriptCapitalF][6, 5, 3, 4, 6, 6])/(g[36]*g[60]), 
+        \[ScriptCapitalF][6, 5, 3, 5, 3, 3] -> 
+         (g[9]*g[56]*\[ScriptCapitalF][6, 5, 3, 5, 3, 3])/(g[34]*g[51]), 
+        \[ScriptCapitalF][6, 5, 3, 5, 3, 6] -> 
+         (g[9]*g[56]*\[ScriptCapitalF][6, 5, 3, 5, 3, 6])/(g[36]*g[61]), 
+        \[ScriptCapitalF][6, 5, 3, 5, 6, 3] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 3, 5, 6, 3])/g[34], 
+        \[ScriptCapitalF][6, 5, 3, 5, 6, 6] -> 
+         (g[51]*g[58]*\[ScriptCapitalF][6, 5, 3, 5, 6, 6])/(g[36]*g[61]), 
+        \[ScriptCapitalF][6, 5, 3, 6, 3, 4] -> 
+         (g[10]*g[56]*\[ScriptCapitalF][6, 5, 3, 6, 3, 4])/(g[35]*g[54]), 
+        \[ScriptCapitalF][6, 5, 3, 6, 3, 6] -> 
+         (g[10]*g[56]*\[ScriptCapitalF][6, 5, 3, 6, 3, 6])/(g[36]*g[62]), 
+        \[ScriptCapitalF][6, 5, 3, 6, 5, 4] -> 
+         (g[36]*g[57]*\[ScriptCapitalF][6, 5, 3, 6, 5, 4])/(g[35]*g[54]), 
+        \[ScriptCapitalF][6, 5, 3, 6, 5, 6] -> 
+         (g[57]*\[ScriptCapitalF][6, 5, 3, 6, 5, 6])/g[62], 
+        \[ScriptCapitalF][6, 5, 4, 2, 3, 5] -> 
+         (g[11]*g[56]*\[ScriptCapitalF][6, 5, 4, 2, 3, 5])/(g[39]*g[55]), 
+        \[ScriptCapitalF][6, 5, 4, 3, 2, 3] -> 
+         (g[4]*g[55]*\[ScriptCapitalF][6, 5, 4, 3, 2, 3])/(g[37]*g[49]), 
+        \[ScriptCapitalF][6, 5, 4, 3, 2, 4] -> 
+         (g[4]*g[55]*\[ScriptCapitalF][6, 5, 4, 3, 2, 4])/(g[38]*g[52]), 
+        \[ScriptCapitalF][6, 5, 4, 3, 2, 5] -> 
+         (g[4]*g[55]*\[ScriptCapitalF][6, 5, 4, 3, 2, 5])/(g[39]*g[56]), 
+        \[ScriptCapitalF][6, 5, 4, 3, 5, 3] -> 
+         (g[57]*\[ScriptCapitalF][6, 5, 4, 3, 5, 3])/g[49], 
+        \[ScriptCapitalF][6, 5, 4, 3, 5, 4] -> 
+         (g[37]*g[57]*\[ScriptCapitalF][6, 5, 4, 3, 5, 4])/(g[38]*g[52]), 
+        \[ScriptCapitalF][6, 5, 4, 3, 5, 5] -> 
+         (g[37]*g[57]*\[ScriptCapitalF][6, 5, 4, 3, 5, 5])/(g[39]*g[56]), 
+        \[ScriptCapitalF][6, 5, 4, 3, 6, 3] -> 
+         (g[52]*g[58]*\[ScriptCapitalF][6, 5, 4, 3, 6, 3])/(g[37]*g[49]), 
+        \[ScriptCapitalF][6, 5, 4, 3, 6, 4] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 4, 3, 6, 4])/g[38], 
+        \[ScriptCapitalF][6, 5, 4, 3, 6, 5] -> 
+         (g[52]*g[58]*\[ScriptCapitalF][6, 5, 4, 3, 6, 5])/(g[39]*g[56]), 
+        \[ScriptCapitalF][6, 5, 4, 4, 5, 3] -> 
+         (g[38]*g[57]*\[ScriptCapitalF][6, 5, 4, 4, 5, 3])/(g[37]*g[50]), 
+        \[ScriptCapitalF][6, 5, 4, 4, 5, 4] -> 
+         (g[57]*\[ScriptCapitalF][6, 5, 4, 4, 5, 4])/g[53], 
+        \[ScriptCapitalF][6, 5, 4, 4, 6, 3] -> 
+         (g[53]*g[58]*\[ScriptCapitalF][6, 5, 4, 4, 6, 3])/(g[37]*g[50]), 
+        \[ScriptCapitalF][6, 5, 4, 4, 6, 4] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 4, 4, 6, 4])/g[38], 
+        \[ScriptCapitalF][6, 5, 4, 5, 3, 3] -> 
+         (g[12]*g[56]*\[ScriptCapitalF][6, 5, 4, 5, 3, 3])/(g[37]*g[51]), 
+        \[ScriptCapitalF][6, 5, 4, 5, 3, 5] -> 
+         (g[12]*g[56]*\[ScriptCapitalF][6, 5, 4, 5, 3, 5])/(g[39]*g[57]), 
+        \[ScriptCapitalF][6, 5, 4, 5, 5, 3] -> 
+         (g[39]*g[57]*\[ScriptCapitalF][6, 5, 4, 5, 5, 3])/(g[37]*g[51]), 
+        \[ScriptCapitalF][6, 5, 4, 5, 5, 5] -> \[ScriptCapitalF][6, 5, 4, 5, 
+          5, 5], \[ScriptCapitalF][6, 5, 4, 6, 3, 4] -> 
+         (g[13]*g[56]*\[ScriptCapitalF][6, 5, 4, 6, 3, 4])/(g[38]*g[54]), 
+        \[ScriptCapitalF][6, 5, 4, 6, 3, 5] -> 
+         (g[13]*g[56]*\[ScriptCapitalF][6, 5, 4, 6, 3, 5])/(g[39]*g[58]), 
+        \[ScriptCapitalF][6, 5, 4, 6, 6, 4] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 4, 6, 6, 4])/g[38], 
+        \[ScriptCapitalF][6, 5, 4, 6, 6, 5] -> 
+         (g[54]*\[ScriptCapitalF][6, 5, 4, 6, 6, 5])/g[39], 
+        \[ScriptCapitalF][6, 5, 5, 1, 5, 6] -> 
+         (g[40]*g[57]*\[ScriptCapitalF][6, 5, 5, 1, 5, 6])/(g[43]*g[59]), 
+        \[ScriptCapitalF][6, 5, 5, 2, 6, 5] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 5, 2, 6, 5])/g[42], 
+        \[ScriptCapitalF][6, 5, 5, 3, 3, 4] -> 
+         (g[14]*g[56]*\[ScriptCapitalF][6, 5, 5, 3, 3, 4])/(g[41]*g[52]), 
+        \[ScriptCapitalF][6, 5, 5, 3, 3, 5] -> 
+         (g[14]*\[ScriptCapitalF][6, 5, 5, 3, 3, 5])/g[42], 
+        \[ScriptCapitalF][6, 5, 5, 3, 6, 4] -> 
+         (g[56]*g[58]*\[ScriptCapitalF][6, 5, 5, 3, 6, 4])/(g[41]*g[52]), 
+        \[ScriptCapitalF][6, 5, 5, 3, 6, 5] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 5, 3, 6, 5])/g[42], 
+        \[ScriptCapitalF][6, 5, 5, 4, 3, 4] -> 
+         (g[15]*g[56]*\[ScriptCapitalF][6, 5, 5, 4, 3, 4])/(g[41]*g[53]), 
+        \[ScriptCapitalF][6, 5, 5, 4, 3, 6] -> 
+         (g[15]*g[56]*\[ScriptCapitalF][6, 5, 5, 4, 3, 6])/(g[43]*g[60]), 
+        \[ScriptCapitalF][6, 5, 5, 4, 5, 4] -> 
+         (g[57]*\[ScriptCapitalF][6, 5, 5, 4, 5, 4])/g[53], 
+        \[ScriptCapitalF][6, 5, 5, 4, 5, 6] -> 
+         (g[41]*g[57]*\[ScriptCapitalF][6, 5, 5, 4, 5, 6])/(g[43]*g[60]), 
+        \[ScriptCapitalF][6, 5, 5, 5, 5, 5] -> \[ScriptCapitalF][6, 5, 5, 5, 
+          5, 5], \[ScriptCapitalF][6, 5, 5, 5, 5, 6] -> 
+         (g[42]*g[57]*\[ScriptCapitalF][6, 5, 5, 5, 5, 6])/(g[43]*g[61]), 
+        \[ScriptCapitalF][6, 5, 5, 5, 6, 5] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 5, 5, 6, 5])/g[42], 
+        \[ScriptCapitalF][6, 5, 5, 5, 6, 6] -> 
+         (g[57]*g[58]*\[ScriptCapitalF][6, 5, 5, 5, 6, 6])/(g[43]*g[61]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 2, 1] -> 
+         (g[5]*g[55]*\[ScriptCapitalF][6, 5, 5, 6, 2, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 2, 4] -> 
+         (g[5]*g[55]*\[ScriptCapitalF][6, 5, 5, 6, 2, 4])/(g[41]*g[54]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 2, 5] -> 
+         (g[5]*g[55]*\[ScriptCapitalF][6, 5, 5, 6, 2, 5])/(g[42]*g[58]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 2, 6] -> 
+         (g[5]*g[55]*\[ScriptCapitalF][6, 5, 5, 6, 2, 6])/(g[43]*g[62]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 3, 1] -> 
+         (g[16]*g[56]*\[ScriptCapitalF][6, 5, 5, 6, 3, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 3, 4] -> 
+         (g[16]*g[56]*\[ScriptCapitalF][6, 5, 5, 6, 3, 4])/(g[41]*g[54]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 3, 5] -> 
+         (g[16]*g[56]*\[ScriptCapitalF][6, 5, 5, 6, 3, 5])/(g[42]*g[58]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 3, 6] -> 
+         (g[16]*g[56]*\[ScriptCapitalF][6, 5, 5, 6, 3, 6])/(g[43]*g[62]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 5, 1] -> 
+         (g[43]*g[57]*\[ScriptCapitalF][6, 5, 5, 6, 5, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 5, 4] -> 
+         (g[43]*g[57]*\[ScriptCapitalF][6, 5, 5, 6, 5, 4])/(g[41]*g[54]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 5, 5] -> 
+         (g[43]*g[57]*\[ScriptCapitalF][6, 5, 5, 6, 5, 5])/(g[42]*g[58]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 5, 6] -> 
+         (g[57]*\[ScriptCapitalF][6, 5, 5, 6, 5, 6])/g[62], 
+        \[ScriptCapitalF][6, 5, 5, 6, 6, 1] -> 
+         (g[58]^2*\[ScriptCapitalF][6, 5, 5, 6, 6, 1])/(g[1]*g[40]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 6, 4] -> 
+         (g[58]^2*\[ScriptCapitalF][6, 5, 5, 6, 6, 4])/(g[41]*g[54]), 
+        \[ScriptCapitalF][6, 5, 5, 6, 6, 5] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 5, 6, 6, 5])/g[42], 
+        \[ScriptCapitalF][6, 5, 5, 6, 6, 6] -> 
+         (g[58]^2*\[ScriptCapitalF][6, 5, 5, 6, 6, 6])/(g[43]*g[62]), 
+        \[ScriptCapitalF][6, 5, 6, 1, 6, 6] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 6, 1, 6, 6])/g[47], 
+        \[ScriptCapitalF][6, 5, 6, 2, 5, 5] -> 
+         (g[44]*g[57]*\[ScriptCapitalF][6, 5, 6, 2, 5, 5])/(g[46]*g[55]), 
+        \[ScriptCapitalF][6, 5, 6, 3, 3, 3] -> 
+         (g[17]*g[56]*\[ScriptCapitalF][6, 5, 6, 3, 3, 3])/(g[45]*g[49]), 
+        \[ScriptCapitalF][6, 5, 6, 3, 3, 5] -> 
+         (g[17]*\[ScriptCapitalF][6, 5, 6, 3, 3, 5])/g[46], 
+        \[ScriptCapitalF][6, 5, 6, 3, 5, 3] -> 
+         (g[57]*\[ScriptCapitalF][6, 5, 6, 3, 5, 3])/g[49], 
+        \[ScriptCapitalF][6, 5, 6, 3, 5, 5] -> 
+         (g[45]*g[57]*\[ScriptCapitalF][6, 5, 6, 3, 5, 5])/(g[46]*g[56]), 
+        \[ScriptCapitalF][6, 5, 6, 4, 3, 3] -> 
+         (g[18]*g[56]*\[ScriptCapitalF][6, 5, 6, 4, 3, 3])/(g[45]*g[50]), 
+        \[ScriptCapitalF][6, 5, 6, 4, 3, 6] -> 
+         (g[18]*g[56]*\[ScriptCapitalF][6, 5, 6, 4, 3, 6])/(g[47]*g[60]), 
+        \[ScriptCapitalF][6, 5, 6, 4, 6, 3] -> 
+         (g[58]*g[60]*\[ScriptCapitalF][6, 5, 6, 4, 6, 3])/(g[45]*g[50]), 
+        \[ScriptCapitalF][6, 5, 6, 4, 6, 6] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 6, 4, 6, 6])/g[47], 
+        \[ScriptCapitalF][6, 5, 6, 5, 2, 2] -> 
+         (g[6]*g[55]*\[ScriptCapitalF][6, 5, 6, 5, 2, 2])/(g[44]*g[48]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 2, 3] -> 
+         (g[6]*g[55]*\[ScriptCapitalF][6, 5, 6, 5, 2, 3])/(g[45]*g[51]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 2, 5] -> 
+         (g[6]*g[55]*\[ScriptCapitalF][6, 5, 6, 5, 2, 5])/(g[46]*g[57]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 2, 6] -> 
+         (g[6]*g[55]*\[ScriptCapitalF][6, 5, 6, 5, 2, 6])/(g[47]*g[61]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 3, 2] -> 
+         (g[19]*g[56]*\[ScriptCapitalF][6, 5, 6, 5, 3, 2])/(g[44]*g[48]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 3, 3] -> 
+         (g[19]*g[56]*\[ScriptCapitalF][6, 5, 6, 5, 3, 3])/(g[45]*g[51]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 3, 5] -> 
+         (g[19]*g[56]*\[ScriptCapitalF][6, 5, 6, 5, 3, 5])/(g[46]*g[57]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 3, 6] -> 
+         (g[19]*g[56]*\[ScriptCapitalF][6, 5, 6, 5, 3, 6])/(g[47]*g[61]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 5, 2] -> 
+         (g[46]*g[57]*\[ScriptCapitalF][6, 5, 6, 5, 5, 2])/(g[44]*g[48]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 5, 3] -> 
+         (g[46]*g[57]*\[ScriptCapitalF][6, 5, 6, 5, 5, 3])/(g[45]*g[51]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 5, 5] -> \[ScriptCapitalF][6, 5, 6, 5, 
+          5, 5], \[ScriptCapitalF][6, 5, 6, 5, 5, 6] -> 
+         (g[46]*g[57]*\[ScriptCapitalF][6, 5, 6, 5, 5, 6])/(g[47]*g[61]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 6, 2] -> 
+         (g[58]*g[61]*\[ScriptCapitalF][6, 5, 6, 5, 6, 2])/(g[44]*g[48]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 6, 3] -> 
+         (g[58]*g[61]*\[ScriptCapitalF][6, 5, 6, 5, 6, 3])/(g[45]*g[51]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 6, 5] -> 
+         (g[58]*g[61]*\[ScriptCapitalF][6, 5, 6, 5, 6, 5])/(g[46]*g[57]), 
+        \[ScriptCapitalF][6, 5, 6, 5, 6, 6] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 6, 5, 6, 6])/g[47], 
+        \[ScriptCapitalF][6, 5, 6, 6, 5, 5] -> 
+         (g[47]*g[57]*\[ScriptCapitalF][6, 5, 6, 6, 5, 5])/(g[46]*g[58]), 
+        \[ScriptCapitalF][6, 5, 6, 6, 5, 6] -> 
+         (g[57]*\[ScriptCapitalF][6, 5, 6, 6, 5, 6])/g[62], 
+        \[ScriptCapitalF][6, 5, 6, 6, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][6, 5, 6, 6, 6, 5])/g[46], 
+        \[ScriptCapitalF][6, 5, 6, 6, 6, 6] -> 
+         (g[58]*\[ScriptCapitalF][6, 5, 6, 6, 6, 6])/g[47], 
+        \[ScriptCapitalF][6, 6, 2, 2, 1, 5] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 2, 2, 1, 5])/(g[48]*g[55]), 
+        \[ScriptCapitalF][6, 6, 2, 3, 4, 5] -> 
+         (g[20]*g[60]*\[ScriptCapitalF][6, 6, 2, 3, 4, 5])/(g[48]*g[56]), 
+        \[ScriptCapitalF][6, 6, 2, 5, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 2, 5, 6, 5])/g[57], 
+        \[ScriptCapitalF][6, 6, 2, 6, 5, 5] -> 
+         (g[33]*g[61]*\[ScriptCapitalF][6, 6, 2, 6, 5, 5])/(g[48]*g[58]), 
+        \[ScriptCapitalF][6, 6, 3, 2, 4, 5] -> 
+         (g[21]*g[60]*\[ScriptCapitalF][6, 6, 3, 2, 4, 5])/(g[51]*g[55]), 
+        \[ScriptCapitalF][6, 6, 3, 3, 1, 3] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 3, 3, 1, 3])/g[49]^2, 
+        \[ScriptCapitalF][6, 6, 3, 3, 1, 4] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 3, 3, 1, 4])/(g[50]*g[52]), 
+        \[ScriptCapitalF][6, 6, 3, 3, 1, 5] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 3, 3, 1, 5])/(g[51]*g[56]), 
+        \[ScriptCapitalF][6, 6, 3, 3, 5, 3] -> 
+         (g[34]*g[61]*\[ScriptCapitalF][6, 6, 3, 3, 5, 3])/g[49]^2, 
+        \[ScriptCapitalF][6, 6, 3, 3, 5, 4] -> 
+         (g[34]*g[61]*\[ScriptCapitalF][6, 6, 3, 3, 5, 4])/(g[50]*g[52]), 
+        \[ScriptCapitalF][6, 6, 3, 3, 5, 5] -> 
+         (g[34]*g[61]*\[ScriptCapitalF][6, 6, 3, 3, 5, 5])/(g[51]*g[56]), 
+        \[ScriptCapitalF][6, 6, 3, 3, 6, 3] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 3, 3, 6, 3])/g[49], 
+        \[ScriptCapitalF][6, 6, 3, 3, 6, 4] -> 
+         (g[49]*g[62]*\[ScriptCapitalF][6, 6, 3, 3, 6, 4])/(g[50]*g[52]), 
+        \[ScriptCapitalF][6, 6, 3, 3, 6, 5] -> 
+         (g[49]*g[62]*\[ScriptCapitalF][6, 6, 3, 3, 6, 5])/(g[51]*g[56]), 
+        \[ScriptCapitalF][6, 6, 3, 4, 5, 3] -> 
+         (g[35]*g[61]*\[ScriptCapitalF][6, 6, 3, 4, 5, 3])/(g[49]*g[50]), 
+        \[ScriptCapitalF][6, 6, 3, 4, 5, 4] -> 
+         (g[35]*g[61]*\[ScriptCapitalF][6, 6, 3, 4, 5, 4])/(g[50]*g[53]), 
+        \[ScriptCapitalF][6, 6, 3, 4, 6, 3] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 3, 4, 6, 3])/g[49], 
+        \[ScriptCapitalF][6, 6, 3, 4, 6, 4] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 3, 4, 6, 4])/g[53], 
+        \[ScriptCapitalF][6, 6, 3, 5, 4, 3] -> 
+         (g[22]*g[60]*\[ScriptCapitalF][6, 6, 3, 5, 4, 3])/(g[49]*g[51]), 
+        \[ScriptCapitalF][6, 6, 3, 5, 4, 5] -> 
+         (g[22]*g[60]*\[ScriptCapitalF][6, 6, 3, 5, 4, 5])/(g[51]*g[57]), 
+        \[ScriptCapitalF][6, 6, 3, 5, 6, 3] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 3, 5, 6, 3])/g[49], 
+        \[ScriptCapitalF][6, 6, 3, 5, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 3, 5, 6, 5])/g[57], 
+        \[ScriptCapitalF][6, 6, 3, 6, 4, 4] -> 
+         (g[23]*g[60]*\[ScriptCapitalF][6, 6, 3, 6, 4, 4])/(g[50]*g[54]), 
+        \[ScriptCapitalF][6, 6, 3, 6, 4, 5] -> 
+         (g[23]*g[60]*\[ScriptCapitalF][6, 6, 3, 6, 4, 5])/(g[51]*g[58]), 
+        \[ScriptCapitalF][6, 6, 3, 6, 5, 4] -> 
+         (g[36]*g[61]*\[ScriptCapitalF][6, 6, 3, 6, 5, 4])/(g[50]*g[54]), 
+        \[ScriptCapitalF][6, 6, 3, 6, 5, 5] -> 
+         (g[36]*g[61]*\[ScriptCapitalF][6, 6, 3, 6, 5, 5])/(g[51]*g[58]), 
+        \[ScriptCapitalF][6, 6, 4, 1, 4, 6] -> 
+         (g[24]*g[60]*\[ScriptCapitalF][6, 6, 4, 1, 4, 6])/(g[54]*g[59]), 
+        \[ScriptCapitalF][6, 6, 4, 3, 5, 3] -> 
+         (g[37]*g[61]*\[ScriptCapitalF][6, 6, 4, 3, 5, 3])/(g[49]*g[52]), 
+        \[ScriptCapitalF][6, 6, 4, 3, 5, 4] -> 
+         (g[37]*g[61]*\[ScriptCapitalF][6, 6, 4, 3, 5, 4])/(g[52]*g[53]), 
+        \[ScriptCapitalF][6, 6, 4, 3, 6, 3] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 4, 3, 6, 3])/g[49], 
+        \[ScriptCapitalF][6, 6, 4, 3, 6, 4] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 4, 3, 6, 4])/g[53], 
+        \[ScriptCapitalF][6, 6, 4, 4, 1, 3] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 4, 4, 1, 3])/(g[50]*g[52]), 
+        \[ScriptCapitalF][6, 6, 4, 4, 1, 4] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 4, 4, 1, 4])/g[53]^2, 
+        \[ScriptCapitalF][6, 6, 4, 4, 1, 6] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 4, 4, 1, 6])/(g[54]*g[60]), 
+        \[ScriptCapitalF][6, 6, 4, 4, 5, 3] -> 
+         (g[38]*g[61]*\[ScriptCapitalF][6, 6, 4, 4, 5, 3])/(g[50]*g[52]), 
+        \[ScriptCapitalF][6, 6, 4, 4, 5, 4] -> 
+         (g[38]*g[61]*\[ScriptCapitalF][6, 6, 4, 4, 5, 4])/g[53]^2, 
+        \[ScriptCapitalF][6, 6, 4, 4, 5, 6] -> 
+         (g[38]*g[61]*\[ScriptCapitalF][6, 6, 4, 4, 5, 6])/(g[54]*g[60]), 
+        \[ScriptCapitalF][6, 6, 4, 4, 6, 3] -> 
+         (g[53]*g[62]*\[ScriptCapitalF][6, 6, 4, 4, 6, 3])/(g[50]*g[52]), 
+        \[ScriptCapitalF][6, 6, 4, 4, 6, 4] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 4, 4, 6, 4])/g[53], 
+        \[ScriptCapitalF][6, 6, 4, 4, 6, 6] -> 
+         (g[53]*g[62]*\[ScriptCapitalF][6, 6, 4, 4, 6, 6])/(g[54]*g[60]), 
+        \[ScriptCapitalF][6, 6, 4, 5, 4, 3] -> 
+         (g[25]*g[60]*\[ScriptCapitalF][6, 6, 4, 5, 4, 3])/(g[51]*g[52]), 
+        \[ScriptCapitalF][6, 6, 4, 5, 4, 6] -> 
+         (g[25]*g[60]*\[ScriptCapitalF][6, 6, 4, 5, 4, 6])/(g[54]*g[61]), 
+        \[ScriptCapitalF][6, 6, 4, 5, 5, 3] -> 
+         (g[39]*g[61]*\[ScriptCapitalF][6, 6, 4, 5, 5, 3])/(g[51]*g[52]), 
+        \[ScriptCapitalF][6, 6, 4, 5, 5, 6] -> 
+         (g[39]*\[ScriptCapitalF][6, 6, 4, 5, 5, 6])/g[54], 
+        \[ScriptCapitalF][6, 6, 4, 6, 4, 4] -> 
+         (g[26]*g[60]*\[ScriptCapitalF][6, 6, 4, 6, 4, 4])/(g[53]*g[54]), 
+        \[ScriptCapitalF][6, 6, 4, 6, 4, 6] -> 
+         (g[26]*g[60]*\[ScriptCapitalF][6, 6, 4, 6, 4, 6])/(g[54]*g[62]), 
+        \[ScriptCapitalF][6, 6, 4, 6, 6, 4] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 4, 6, 6, 4])/g[53], 
+        \[ScriptCapitalF][6, 6, 4, 6, 6, 6] -> \[ScriptCapitalF][6, 6, 4, 6, 
+          6, 6], \[ScriptCapitalF][6, 6, 5, 1, 5, 6] -> 
+         (g[40]*g[61]*\[ScriptCapitalF][6, 6, 5, 1, 5, 6])/(g[58]*g[59]), 
+        \[ScriptCapitalF][6, 6, 5, 2, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 5, 2, 6, 5])/g[57], 
+        \[ScriptCapitalF][6, 6, 5, 3, 4, 3] -> 
+         (g[27]*g[60]*\[ScriptCapitalF][6, 6, 5, 3, 4, 3])/(g[49]*g[56]), 
+        \[ScriptCapitalF][6, 6, 5, 3, 4, 5] -> 
+         (g[27]*g[60]*\[ScriptCapitalF][6, 6, 5, 3, 4, 5])/(g[56]*g[57]), 
+        \[ScriptCapitalF][6, 6, 5, 3, 6, 3] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 5, 3, 6, 3])/g[49], 
+        \[ScriptCapitalF][6, 6, 5, 3, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 5, 3, 6, 5])/g[57], 
+        \[ScriptCapitalF][6, 6, 5, 4, 4, 3] -> 
+         (g[28]*g[60]*\[ScriptCapitalF][6, 6, 5, 4, 4, 3])/(g[50]*g[56]), 
+        \[ScriptCapitalF][6, 6, 5, 4, 4, 6] -> 
+         (g[28]*\[ScriptCapitalF][6, 6, 5, 4, 4, 6])/g[58], 
+        \[ScriptCapitalF][6, 6, 5, 4, 5, 3] -> 
+         (g[41]*g[61]*\[ScriptCapitalF][6, 6, 5, 4, 5, 3])/(g[50]*g[56]), 
+        \[ScriptCapitalF][6, 6, 5, 4, 5, 6] -> 
+         (g[41]*g[61]*\[ScriptCapitalF][6, 6, 5, 4, 5, 6])/(g[58]*g[60]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 1, 2] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 5, 5, 1, 2])/(g[48]*g[55]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 1, 3] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 5, 5, 1, 3])/(g[51]*g[56]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 1, 5] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 5, 5, 1, 5])/g[57]^2, 
+        \[ScriptCapitalF][6, 6, 5, 5, 1, 6] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 5, 5, 1, 6])/(g[58]*g[61]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 4, 2] -> 
+         (g[29]*g[60]*\[ScriptCapitalF][6, 6, 5, 5, 4, 2])/(g[48]*g[55]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 4, 3] -> 
+         (g[29]*g[60]*\[ScriptCapitalF][6, 6, 5, 5, 4, 3])/(g[51]*g[56]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 4, 5] -> 
+         (g[29]*g[60]*\[ScriptCapitalF][6, 6, 5, 5, 4, 5])/g[57]^2, 
+        \[ScriptCapitalF][6, 6, 5, 5, 4, 6] -> 
+         (g[29]*g[60]*\[ScriptCapitalF][6, 6, 5, 5, 4, 6])/(g[58]*g[61]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 5, 2] -> 
+         (g[42]*g[61]*\[ScriptCapitalF][6, 6, 5, 5, 5, 2])/(g[48]*g[55]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 5, 3] -> 
+         (g[42]*g[61]*\[ScriptCapitalF][6, 6, 5, 5, 5, 3])/(g[51]*g[56]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 5, 5] -> 
+         (g[42]*g[61]*\[ScriptCapitalF][6, 6, 5, 5, 5, 5])/g[57]^2, 
+        \[ScriptCapitalF][6, 6, 5, 5, 5, 6] -> 
+         (g[42]*\[ScriptCapitalF][6, 6, 5, 5, 5, 6])/g[58], 
+        \[ScriptCapitalF][6, 6, 5, 5, 6, 2] -> 
+         (g[57]*g[62]*\[ScriptCapitalF][6, 6, 5, 5, 6, 2])/(g[48]*g[55]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 6, 3] -> 
+         (g[57]*g[62]*\[ScriptCapitalF][6, 6, 5, 5, 6, 3])/(g[51]*g[56]), 
+        \[ScriptCapitalF][6, 6, 5, 5, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 5, 5, 6, 5])/g[57], 
+        \[ScriptCapitalF][6, 6, 5, 5, 6, 6] -> 
+         (g[57]*g[62]*\[ScriptCapitalF][6, 6, 5, 5, 6, 6])/(g[58]*g[61]), 
+        \[ScriptCapitalF][6, 6, 5, 6, 5, 5] -> 
+         (g[43]*g[61]*\[ScriptCapitalF][6, 6, 5, 6, 5, 5])/(g[57]*g[58]), 
+        \[ScriptCapitalF][6, 6, 5, 6, 5, 6] -> 
+         (g[43]*g[61]*\[ScriptCapitalF][6, 6, 5, 6, 5, 6])/(g[58]*g[62]), 
+        \[ScriptCapitalF][6, 6, 5, 6, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 5, 6, 6, 5])/g[57], 
+        \[ScriptCapitalF][6, 6, 5, 6, 6, 6] -> \[ScriptCapitalF][6, 6, 5, 6, 
+          6, 6], \[ScriptCapitalF][6, 6, 6, 1, 6, 6] -> \[ScriptCapitalF][6, 
+          6, 6, 1, 6, 6], \[ScriptCapitalF][6, 6, 6, 2, 5, 5] -> 
+         (g[44]*\[ScriptCapitalF][6, 6, 6, 2, 5, 5])/g[55], 
+        \[ScriptCapitalF][6, 6, 6, 3, 4, 4] -> 
+         (g[30]*\[ScriptCapitalF][6, 6, 6, 3, 4, 4])/g[52], 
+        \[ScriptCapitalF][6, 6, 6, 3, 4, 5] -> 
+         (g[30]*g[60]*\[ScriptCapitalF][6, 6, 6, 3, 4, 5])/(g[56]*g[61]), 
+        \[ScriptCapitalF][6, 6, 6, 3, 5, 4] -> 
+         (g[45]*g[61]*\[ScriptCapitalF][6, 6, 6, 3, 5, 4])/(g[52]*g[60]), 
+        \[ScriptCapitalF][6, 6, 6, 3, 5, 5] -> 
+         (g[45]*\[ScriptCapitalF][6, 6, 6, 3, 5, 5])/g[56], 
+        \[ScriptCapitalF][6, 6, 6, 4, 4, 4] -> 
+         (g[31]*\[ScriptCapitalF][6, 6, 6, 4, 4, 4])/g[53], 
+        \[ScriptCapitalF][6, 6, 6, 4, 4, 6] -> 
+         (g[31]*\[ScriptCapitalF][6, 6, 6, 4, 4, 6])/g[62], 
+        \[ScriptCapitalF][6, 6, 6, 4, 6, 4] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 6, 4, 6, 4])/g[53], 
+        \[ScriptCapitalF][6, 6, 6, 4, 6, 6] -> \[ScriptCapitalF][6, 6, 6, 4, 
+          6, 6], \[ScriptCapitalF][6, 6, 6, 5, 5, 5] -> 
+         (g[46]*\[ScriptCapitalF][6, 6, 6, 5, 5, 5])/g[57], 
+        \[ScriptCapitalF][6, 6, 6, 5, 5, 6] -> 
+         (g[46]*\[ScriptCapitalF][6, 6, 6, 5, 5, 6])/g[62], 
+        \[ScriptCapitalF][6, 6, 6, 5, 6, 5] -> 
+         (g[62]*\[ScriptCapitalF][6, 6, 6, 5, 6, 5])/g[57], 
+        \[ScriptCapitalF][6, 6, 6, 5, 6, 6] -> \[ScriptCapitalF][6, 6, 6, 5, 
+          6, 6], \[ScriptCapitalF][6, 6, 6, 6, 1, 1] -> \[ScriptCapitalF][6, 
+          6, 6, 6, 1, 1], \[ScriptCapitalF][6, 6, 6, 6, 1, 4] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 6, 6, 1, 4])/(g[54]*g[60]), 
+        \[ScriptCapitalF][6, 6, 6, 6, 1, 5] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 6, 6, 1, 5])/(g[58]*g[61]), 
+        \[ScriptCapitalF][6, 6, 6, 6, 1, 6] -> 
+         (g[1]*g[59]*\[ScriptCapitalF][6, 6, 6, 6, 1, 6])/g[62]^2, 
+        \[ScriptCapitalF][6, 6, 6, 6, 4, 1] -> 
+         (g[32]*g[60]*\[ScriptCapitalF][6, 6, 6, 6, 4, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][6, 6, 6, 6, 4, 4] -> 
+         (g[32]*\[ScriptCapitalF][6, 6, 6, 6, 4, 4])/g[54], 
+        \[ScriptCapitalF][6, 6, 6, 6, 4, 5] -> 
+         (g[32]*g[60]*\[ScriptCapitalF][6, 6, 6, 6, 4, 5])/(g[58]*g[61]), 
+        \[ScriptCapitalF][6, 6, 6, 6, 4, 6] -> 
+         (g[32]*g[60]*\[ScriptCapitalF][6, 6, 6, 6, 4, 6])/g[62]^2, 
+        \[ScriptCapitalF][6, 6, 6, 6, 5, 1] -> 
+         (g[47]*g[61]*\[ScriptCapitalF][6, 6, 6, 6, 5, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][6, 6, 6, 6, 5, 4] -> 
+         (g[47]*g[61]*\[ScriptCapitalF][6, 6, 6, 6, 5, 4])/(g[54]*g[60]), 
+        \[ScriptCapitalF][6, 6, 6, 6, 5, 5] -> 
+         (g[47]*\[ScriptCapitalF][6, 6, 6, 6, 5, 5])/g[58], 
+        \[ScriptCapitalF][6, 6, 6, 6, 5, 6] -> 
+         (g[47]*g[61]*\[ScriptCapitalF][6, 6, 6, 6, 5, 6])/g[62]^2, 
+        \[ScriptCapitalF][6, 6, 6, 6, 6, 1] -> 
+         (g[62]^2*\[ScriptCapitalF][6, 6, 6, 6, 6, 1])/(g[1]*g[59]), 
+        \[ScriptCapitalF][6, 6, 6, 6, 6, 4] -> 
+         (g[62]^2*\[ScriptCapitalF][6, 6, 6, 6, 6, 4])/(g[54]*g[60]), 
+        \[ScriptCapitalF][6, 6, 6, 6, 6, 5] -> 
+         (g[62]^2*\[ScriptCapitalF][6, 6, 6, 6, 6, 5])/(g[58]*g[61]), 
+        \[ScriptCapitalF][6, 6, 6, 6, 6, 6] -> \[ScriptCapitalF][6, 6, 6, 6, 
+          6, 6]}, "Symbols" -> {g}|>, SelectWithContents -> True, 
+     Selectable -> False]], "Input"]}]
