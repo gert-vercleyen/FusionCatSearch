@@ -1,0 +1,72 @@
+Notebook[
+ {Cell[BoxData[RowBox[{"{", RowBox[{"\[LeftAssociation]", 
+        RowBox[{RowBox[{"\"Polynomials\"", "\[Rule]", 
+            RowBox[{"{", RowBox[{RowBox[{"1", "+", FractionBox[RowBox[
+                    {"20", " ", SuperscriptBox[RowBox[{"z", "[", "1", "]"}], 
+                      "2"]}], "3"], "+", FractionBox[RowBox[{"40", " ", 
+                     SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "4"]}], 
+                   "3"], "+", FractionBox[RowBox[{"25", " ", SuperscriptBox[
+                      RowBox[{"z", "[", "1", "]"}], "6"]}], "3"]}], ",", 
+                RowBox[{"1", "+", RowBox[{"20", " ", SuperscriptBox[
+                     RowBox[{"z", "[", "1", "]"}], "2"]}], "+", RowBox[
+                   {"105", " ", SuperscriptBox[RowBox[{"z", "[", "1", "]"}], 
+                     "4"]}], "+", RowBox[{"200", " ", SuperscriptBox[
+                     RowBox[{"z", "[", "1", "]"}], "6"]}], "+", RowBox[
+                   {"125", " ", SuperscriptBox[RowBox[{"z", "[", "1", "]"}], 
+                     "8"]}]}], ",", RowBox[{"1", "+", FractionBox[
+                   RowBox[{"25", " ", SuperscriptBox[RowBox[{"z", "[", "1", 
+                        "]"}], "2"]}], "4"], "+", FractionBox[RowBox[
+                    {"45", " ", SuperscriptBox[RowBox[{"z", "[", "1", "]"}], 
+                      "4"]}], "4"], "+", FractionBox[RowBox[{"25", " ", 
+                     SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "6"]}], 
+                   "4"]}], ",", RowBox[{"1", "+", RowBox[{"5", " ", 
+                    SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], "+", 
+                  RowBox[{"5", " ", SuperscriptBox[RowBox[{"z", "[", "1", 
+                       "]"}], "4"]}]}], ",", RowBox[{"1", "+", RowBox[
+                   {"10", " ", SuperscriptBox[RowBox[{"z", "[", "1", "]"}], 
+                     "2"]}], "+", RowBox[{"30", " ", SuperscriptBox[
+                     RowBox[{"z", "[", "1", "]"}], "4"]}], "+", RowBox[
+                   {"25", " ", SuperscriptBox[RowBox[{"z", "[", "1", "]"}], 
+                     "6"]}]}], ",", RowBox[{"1", "+", FractionBox[
+                   RowBox[{"35", " ", SuperscriptBox[RowBox[{"z", "[", "1", 
+                        "]"}], "2"]}], "4"], "+", RowBox[{"30", " ", 
+                    SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "4"]}], "+", 
+                  RowBox[{"50", " ", SuperscriptBox[RowBox[{"z", "[", "1", 
+                       "]"}], "6"]}], "+", FractionBox[RowBox[{"125", " ", 
+                     SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "8"]}], 
+                   "4"]}], ",", RowBox[{"1", "+", FractionBox[RowBox[
+                    {"45", " ", SuperscriptBox[RowBox[{"z", "[", "1", "]"}], 
+                      "2"]}], "8"], "-", FractionBox[RowBox[{"5", " ", 
+                     SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "4"]}], 
+                   "4"], "-", FractionBox[RowBox[{"475", " ", SuperscriptBox[
+                      RowBox[{"z", "[", "1", "]"}], "6"]}], "8"], "-", 
+                  RowBox[{"125", " ", SuperscriptBox[RowBox[{"z", "[", "1", 
+                       "]"}], "8"]}], "-", FractionBox[RowBox[{"625", " ", 
+                     SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "10"]}], 
+                   "8"]}], ",", RowBox[{"1", "+", FractionBox[RowBox[
+                    {"240", " ", SuperscriptBox[RowBox[{"z", "[", "1", "]"}], 
+                      "2"]}], "19"], "+", FractionBox[RowBox[{"1320", " ", 
+                     SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "4"]}], 
+                   "19"], "+", FractionBox[RowBox[{"4100", " ", 
+                     SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "6"]}], 
+                   "19"], "+", FractionBox[RowBox[{"7500", " ", 
+                     SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "8"]}], 
+                   "19"], "+", FractionBox[RowBox[{"7500", " ", 
+                     SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "10"]}], 
+                   "19"], "+", FractionBox[RowBox[{"3125", " ", 
+                     SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "12"]}], 
+                   "19"]}]}], "}"}]}], ",", RowBox[{"\"Assumptions\"", 
+            "\[Rule]", RowBox[{RowBox[{RowBox[{"z", "[", "1", "]"}], " ", 
+                RowBox[{"(", RowBox[{"2", "+", RowBox[{"5", " ", 
+                      SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}]}], 
+                  ")"}]}], "\[NotEqual]", "0"}]}], ",", 
+          RowBox[{"\"Rules\"", "\[Rule]", RowBox[{"{", RowBox[{
+                RowBox[{RowBox[{"z", "[", "1", "]"}], "\[Rule]", 
+                  RowBox[{"z", "[", "1", "]"}]}], ",", RowBox[
+                 {RowBox[{"z", "[", "2", "]"}], "\[Rule]", RowBox[
+                   {"-", FractionBox["1", RowBox[{SqrtBox["5"], " ", 
+                       RowBox[{"(", RowBox[{"2", "+", RowBox[{"5", " ", 
+                          SuperscriptBox[RowBox[{"z", "[", "1", "]"}], 
+                          "2"]}]}], ")"}]}]]}]}]}], "}"}]}], ",", 
+          RowBox[{"\"Parameter\"", "\[Rule]", "z"}]}], 
+        "\[RightAssociation]"}], "}"}]], "Input"]}]
