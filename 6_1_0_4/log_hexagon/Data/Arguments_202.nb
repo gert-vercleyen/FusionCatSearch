@@ -1,0 +1,1852 @@
+Notebook[{Cell[BoxData[InterpretationBox[DynamicModuleBox[
+      {Typeset`open = False}, TemplateBox[
+       {"List", StyleBox["\"Large amount of data\"", "IconizedCustomName", 
+         StripOnInput -> False], GridBox[
+         {{RowBox[{TagBox["\"Head: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["List", "IconizedItem"]}]}, 
+          {RowBox[{TagBox["\"Length: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["5", "IconizedItem"]}]}, 
+          {RowBox[{TagBox["\"Byte count: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["1075984", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+          "Column", GridBoxItemSize -> {"Columns" -> {{Automatic}}, 
+           "Rows" -> {{Automatic}}}], Dynamic[Typeset`open]}, 
+       "IconizedObject"]], {{\[ScriptCapitalR][3, 3, 1]^2/Sqrt[2] == 
+        1/2 + \[ScriptCapitalR][3, 2, 3]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 1]^2) == 
+        1/2 + 1/(2*\[ScriptCapitalR][2, 3, 3]), 
+       (\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][3, 3, 2])/Sqrt[2] == 
+        1/2 - \[ScriptCapitalR][3, 2, 3]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][3, 3, 2]) == 
+        1/2 - 1/(2*\[ScriptCapitalR][2, 3, 3]), 
+       -(\[ScriptCapitalR][3, 3, 2]^2/Sqrt[2]) == 
+        1/2 + \[ScriptCapitalR][3, 2, 3]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 2]^2)) == 
+        1/2 + 1/(2*\[ScriptCapitalR][2, 3, 3]), 
+       (\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][3, 6, 4])/Sqrt[2] == 
+        \[ScriptCapitalR][3, 4, 6]/2 + \[ScriptCapitalR][3, 5, 6]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][6, 3, 4]) == 
+        1/(2*\[ScriptCapitalR][4, 3, 6]) + 1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       (\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][3, 6, 5])/Sqrt[2] == 
+        \[ScriptCapitalR][3, 4, 6]/2 - \[ScriptCapitalR][3, 5, 6]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][6, 3, 5]) == 
+        1/(2*\[ScriptCapitalR][4, 3, 6]) - 1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       (\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][3, 6, 4])/Sqrt[2] == 
+        \[ScriptCapitalR][3, 4, 6]/2 - \[ScriptCapitalR][3, 5, 6]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][6, 3, 4]) == 
+        1/(2*\[ScriptCapitalR][4, 3, 6]) - 1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       -((\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][3, 6, 5])/Sqrt[2]) == 
+        \[ScriptCapitalR][3, 4, 6]/2 + \[ScriptCapitalR][3, 5, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][6, 3, 
+            5])) == 1/(2*\[ScriptCapitalR][4, 3, 6]) + 
+         1/(2*\[ScriptCapitalR][5, 3, 6]), \[ScriptCapitalR][6, 3, 4]^2/
+         Sqrt[2] == -1/2 - \[ScriptCapitalR][6, 2, 6]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 4]^2) == 
+        -1/2 - 1/(2*\[ScriptCapitalR][2, 6, 6]), 
+       (\[ScriptCapitalR][6, 3, 4]*\[ScriptCapitalR][6, 3, 5])/Sqrt[2] == 
+        -1/2 + \[ScriptCapitalR][6, 2, 6]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][3, 6, 5]) == 
+        -1/2 + 1/(2*\[ScriptCapitalR][2, 6, 6]), 
+       -(\[ScriptCapitalR][6, 3, 5]^2/Sqrt[2]) == 
+        -1/2 - \[ScriptCapitalR][6, 2, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 5]^2)) == 
+        -1/2 - 1/(2*\[ScriptCapitalR][2, 6, 6]), 
+       (\[ScriptCapitalR][6, 3, 4]*\[ScriptCapitalR][6, 6, 1])/Sqrt[2] == 
+        -1/2*\[ScriptCapitalR][6, 4, 3] - \[ScriptCapitalR][6, 5, 3]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][6, 6, 1]) == 
+        -1/2*1/\[ScriptCapitalR][4, 6, 3] - 1/(2*\[ScriptCapitalR][5, 6, 3]), 
+       (\[ScriptCapitalR][6, 3, 4]*\[ScriptCapitalR][6, 6, 2])/Sqrt[2] == 
+        -1/2*\[ScriptCapitalR][6, 4, 3] + \[ScriptCapitalR][6, 5, 3]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][6, 6, 2]) == 
+        -1/2*1/\[ScriptCapitalR][4, 6, 3] + 1/(2*\[ScriptCapitalR][5, 6, 3]), 
+       (\[ScriptCapitalR][6, 3, 5]*\[ScriptCapitalR][6, 6, 1])/Sqrt[2] == 
+        -1/2*\[ScriptCapitalR][6, 4, 3] + \[ScriptCapitalR][6, 5, 3]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][6, 6, 1]) == 
+        -1/2*1/\[ScriptCapitalR][4, 6, 3] + 1/(2*\[ScriptCapitalR][5, 6, 3]), 
+       -((\[ScriptCapitalR][6, 3, 5]*\[ScriptCapitalR][6, 6, 2])/Sqrt[2]) == 
+        -1/2*\[ScriptCapitalR][6, 4, 3] - \[ScriptCapitalR][6, 5, 3]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][6, 6, 
+            2])) == -1/2*1/\[ScriptCapitalR][4, 6, 3] - 
+         1/(2*\[ScriptCapitalR][5, 6, 3]), 
+       (\[ScriptCapitalR][6, 3, 4]*\[ScriptCapitalR][6, 6, 4])/Sqrt[2] == 
+        -1/2*\[ScriptCapitalR][6, 4, 6] - \[ScriptCapitalR][6, 5, 6]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][6, 6, 4]) == 
+        -1/2*1/\[ScriptCapitalR][4, 6, 6] - 1/(2*\[ScriptCapitalR][5, 6, 6]), 
+       (\[ScriptCapitalR][6, 3, 4]*\[ScriptCapitalR][6, 6, 5])/Sqrt[2] == 
+        -1/2*\[ScriptCapitalR][6, 4, 6] + \[ScriptCapitalR][6, 5, 6]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][6, 6, 5]) == 
+        -1/2*1/\[ScriptCapitalR][4, 6, 6] + 1/(2*\[ScriptCapitalR][5, 6, 6]), 
+       (\[ScriptCapitalR][6, 3, 5]*\[ScriptCapitalR][6, 6, 4])/Sqrt[2] == 
+        \[ScriptCapitalR][6, 4, 6]/2 - \[ScriptCapitalR][6, 5, 6]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][6, 6, 4]) == 
+        1/(2*\[ScriptCapitalR][4, 6, 6]) - 1/(2*\[ScriptCapitalR][5, 6, 6]), 
+       -((\[ScriptCapitalR][6, 3, 5]*\[ScriptCapitalR][6, 6, 5])/Sqrt[2]) == 
+        \[ScriptCapitalR][6, 4, 6]/2 + \[ScriptCapitalR][6, 5, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][6, 6, 
+            5])) == 1/(2*\[ScriptCapitalR][4, 6, 6]) + 
+         1/(2*\[ScriptCapitalR][5, 6, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][4, 4, 1]^2)/2 == 
+        (-1 - Sqrt[5])^2/4 + Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 5, 4], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 4, 1]^2) == 
+        (-1 - Sqrt[5])^2/4 + (Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           Root[-1 + #1^2 + #1^4 & , 4, 0])/\[ScriptCapitalR][5, 4, 4], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 4, 1]*
+         \[ScriptCapitalR][4, 4, 5] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            5, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][4, 4, 5]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 4, 4]), Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][4, 4, 5] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][4, 
+            5, 4])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][4, 4, 5]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][5, 4, 4]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][4, 4, 5]^2)/2 == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0] + 
+         ((-1 - Sqrt[5])^2*\[ScriptCapitalR][4, 5, 4])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 4, 5]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0] + 
+         (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][5, 4, 4]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][4, 5, 2])/
+         2 == ((-1 - Sqrt[5])^2*\[ScriptCapitalR][4, 2, 5])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][4, 4, 5], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][5, 4, 
+           2]) == (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][2, 4, 5]) + 
+         (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          \[ScriptCapitalR][4, 4, 5], Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][4, 5, 4] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            2, 5])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][4, 4, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][5, 4, 4]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][2, 4, 5]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 4, 5]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][4, 5, 2] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            2, 5])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][4, 4, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][5, 4, 2]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][2, 4, 5]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][4, 4, 5]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][4, 5, 4])/
+         2 == Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][4, 2, 5] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][4, 4, 5])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][5, 4, 
+           4]) == Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][2, 4, 
+           5] + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][4, 4, 
+            5]), ((1 + Sqrt[5])*\[ScriptCapitalR][4, 4, 1]*
+          \[ScriptCapitalR][4, 6, 3])/2 == 
+        ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][4, 3, 6])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]^2*\[ScriptCapitalR][4, 6, 6], 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][6, 4, 
+           3]) == ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][3, 4, 
+            6]) + Root[-1 + #1^2 + #1^4 & , 3, 0]^2/\[ScriptCapitalR][6, 4, 
+           6], Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][4, 4, 1]*
+         \[ScriptCapitalR][4, 6, 6] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            3, 6])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][4, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][6, 4, 6]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 4, 6]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 4, 6]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][4, 6, 3] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            3, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][4, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][6, 4, 3]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 4, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 4, 6]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][4, 6, 6])/
+         2 == Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][4, 3, 6] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][4, 6, 6])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][6, 4, 
+           6]) == Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][3, 4, 
+           6] + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][6, 4, 
+            6]), ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 4, 2]^2)/2 == 
+        (-1 - Sqrt[5])^2/4 + Root[-1 + #1^2 + #1^4 & , 4, 0]^2*
+          \[ScriptCapitalR][5, 5, 5], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 5, 2]^2) == 
+        (-1 - Sqrt[5])^2/4 + Root[-1 + #1^2 + #1^4 & , 4, 0]^2/
+          \[ScriptCapitalR][5, 5, 5], Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][5, 4, 4] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            5, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][4, 5, 4]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 5, 5]), Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][5, 4, 4] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            5, 5])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][4, 5, 4]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 5, 5]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 4, 4]^2)/2 == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][5, 5, 5])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 5, 4]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][5, 5, 5]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][5, 5, 1])/
+         2 == ((-1 - Sqrt[5])^2*\[ScriptCapitalR][5, 2, 4])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][5, 4, 4], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][5, 5, 
+           1]) == (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][2, 5, 4]) + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][4, 5, 4], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 4, 2]*
+         \[ScriptCapitalR][5, 5, 5] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            2, 4])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][5, 4, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][5, 5, 5]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][2, 5, 4]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 5, 4]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][5, 5, 1] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            2, 4])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][5, 4, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][5, 5, 1]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][2, 5, 4]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 5, 4]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][5, 5, 5])/
+         2 == Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][5, 2, 4] + 
+         ((1 + Sqrt[5])^2*\[ScriptCapitalR][5, 4, 4])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][5, 5, 
+           5]) == Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][2, 5, 
+           4] + (1 + Sqrt[5])^2/(4*\[ScriptCapitalR][4, 5, 4]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][5, 6, 3])/
+         2 == ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][5, 3, 6])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][5, 6, 6], 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][6, 5, 
+           3]) == ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][3, 5, 
+            6]) + (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 
+            4, 0])/\[ScriptCapitalR][6, 5, 6], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 4, 2]*
+         \[ScriptCapitalR][5, 6, 6] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            3, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][5, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][6, 5, 6]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 5, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 5, 6]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][5, 6, 3] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            3, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][5, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][6, 5, 3]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 5, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 5, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][5, 6, 6])/
+         2 == Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][5, 3, 6] + 
+         ((1 + Sqrt[5])^2*\[ScriptCapitalR][5, 6, 6])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][6, 5, 
+           6]) == Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][3, 5, 
+           6] + (1 + Sqrt[5])^2/(4*\[ScriptCapitalR][6, 5, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 4, 3]^2)/2 == 
+        ((-1 - Sqrt[5])*(1 + Sqrt[5]))/4 + Root[-1 + #1^2 + #1^4 & , 4, 0]^2*
+          \[ScriptCapitalR][6, 5, 6], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 3]^2) == 
+        ((-1 - Sqrt[5])*(1 + Sqrt[5]))/4 + Root[-1 + #1^2 + #1^4 & , 4, 0]^2/
+          \[ScriptCapitalR][5, 6, 6], Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][6, 4, 3]*\[ScriptCapitalR][6, 4, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            5, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][4, 6, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 6, 6]), Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][6, 4, 3]*\[ScriptCapitalR][6, 4, 6] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            5, 6])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][4, 6, 6]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 6, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 4, 6]^2)/2 == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0]^2 + ((-1 - Sqrt[5])*(1 + Sqrt[5])*
+           \[ScriptCapitalR][6, 5, 6])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 6]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0]^2 + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/
+          (4*\[ScriptCapitalR][5, 6, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 4, 3]*\[ScriptCapitalR][6, 5, 3])/
+         2 == ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][6, 2, 6])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 4, 6], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][5, 6, 
+           3]) == ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][2, 6, 
+            6]) + Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][4, 6, 
+           6], Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 4, 3]*
+         \[ScriptCapitalR][6, 5, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            2, 6])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 4, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][5, 6, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][2, 6, 6]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 6, 6]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 5, 3] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            2, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 4, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][5, 6, 3]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][2, 6, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 6, 6]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 5, 6])/
+         2 == Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 2, 6] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][6, 4, 6])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][5, 6, 
+           6]) == Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][2, 6, 
+           6] + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][4, 6, 
+            6]), ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 4, 3]*
+          \[ScriptCapitalR][6, 6, 1])/2 == 
+        ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][6, 3, 4])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]^2*\[ScriptCapitalR][6, 6, 4], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][6, 6, 
+           1]) == ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][3, 6, 
+            4]) + Root[-1 + #1^2 + #1^4 & , 3, 0]^2/\[ScriptCapitalR][6, 6, 
+           4], Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 4, 3]*
+         \[ScriptCapitalR][6, 6, 5] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            3, 4])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][6, 6, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][6, 6, 5]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 6, 4]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 6, 4]), Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 6, 1] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            3, 4])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][6, 6, 4])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][6, 6, 1]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 6, 4]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 6, 4]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 6, 5])/
+         2 == Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 3, 4] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][6, 6, 4])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][6, 6, 
+           5]) == Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][3, 6, 
+           4] + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][6, 6, 
+            4]), ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 4, 3]*
+          \[ScriptCapitalR][6, 6, 2])/2 == 
+        ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][6, 3, 5])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][6, 6, 5], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][6, 6, 
+           2]) == ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][3, 6, 
+            5]) + (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 
+            4, 0])/\[ScriptCapitalR][6, 6, 5], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 4, 3]*
+         \[ScriptCapitalR][6, 6, 4] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            3, 5])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][6, 6, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][6, 6, 4]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 6, 5]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 6, 5]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 6, 2] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][6, 
+            3, 5])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 6, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][6, 6, 2]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][3, 6, 5]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 6, 5]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 6, 4])/
+         2 == Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][6, 3, 5] + ((-1 - Sqrt[5])*(1 + Sqrt[5])*
+           \[ScriptCapitalR][6, 6, 5])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][6, 6, 
+           4]) == (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 
+            4, 0])/\[ScriptCapitalR][3, 6, 5] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][6, 6, 5]), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 4, 5]*
+         \[ScriptCapitalR][4, 5, 2] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            2, 5])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][4, 4, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][5, 4, 2]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][2, 4, 5]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 4, 5]), Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][4, 5, 4] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][4, 
+            2, 5])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][4, 4, 5])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][5, 4, 4]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][2, 4, 5]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][4, 4, 5]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][4, 5, 4])/
+         2 == Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][4, 2, 5] + ((-1 - Sqrt[5])^2*\[ScriptCapitalR][4, 
+            4, 5])/4, (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 4, 5]*
+          \[ScriptCapitalR][5, 4, 4]) == 
+        (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          \[ScriptCapitalR][2, 4, 5] + (-1 - Sqrt[5])^2/
+          (4*\[ScriptCapitalR][4, 4, 5]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][4, 5, 2]^2)/2 == 
+        (-1 - Sqrt[5])^2/4 + Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 5, 4], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][5, 4, 2]^2) == 
+        (-1 - Sqrt[5])^2/4 + (Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           Root[-1 + #1^2 + #1^4 & , 4, 0])/\[ScriptCapitalR][5, 4, 4], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 5, 2]*
+         \[ScriptCapitalR][4, 5, 4] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            5, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][5, 4, 4]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 4, 4]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][4, 5, 4] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][4, 
+            5, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][5, 4, 4]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][5, 4, 4]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][4, 5, 4]^2)/2 == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0]^2 + ((-1 - Sqrt[5])*(1 + Sqrt[5])*
+           \[ScriptCapitalR][4, 5, 4])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][5, 4, 4]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0]^2 + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/
+          (4*\[ScriptCapitalR][5, 4, 4]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][4, 6, 3])/
+         2 == ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][4, 3, 6])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][4, 6, 6], 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][6, 4, 
+           3]) == ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][3, 4, 
+            6]) + Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][6, 4, 
+           6], Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][4, 5, 2]*
+         \[ScriptCapitalR][4, 6, 6] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            3, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][4, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][6, 4, 6]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 4, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 4, 6]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][4, 6, 3] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            3, 6])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][4, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][6, 4, 3]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 4, 6]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 4, 6]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][4, 6, 6])/
+         2 == Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][4, 3, 6] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][4, 6, 6])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][6, 4, 
+           6]) == Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][3, 4, 
+           6] + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][6, 4, 
+            6]), Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][5, 4, 2]*
+         \[ScriptCapitalR][5, 5, 5] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][5, 
+            2, 4])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][5, 4, 4])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][5, 5, 5]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][2, 5, 4]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 5, 4]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][5, 5, 5])/
+         2 == Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][5, 2, 4] + ((-1 - Sqrt[5])*(1 + Sqrt[5])*
+           \[ScriptCapitalR][5, 4, 4])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][5, 5, 
+           5]) == (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 
+            4, 0])/\[ScriptCapitalR][2, 5, 4] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][4, 5, 4]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 5, 1]^2)/2 == 
+        (-1 - Sqrt[5])^2/4 + Root[-1 + #1^2 + #1^4 & , 4, 0]^2*
+          \[ScriptCapitalR][5, 5, 5], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][5, 5, 1]^2) == 
+        (-1 - Sqrt[5])^2/4 + Root[-1 + #1^2 + #1^4 & , 4, 0]^2/
+          \[ScriptCapitalR][5, 5, 5], Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][5, 5, 1]*\[ScriptCapitalR][5, 5, 5] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            5, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 5, 1]*\[ScriptCapitalR][5, 5, 5]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 5, 5]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][5, 5, 5]^2)/2 == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0]^2 + 
+         ((1 + Sqrt[5])^2*\[ScriptCapitalR][5, 5, 5])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][5, 5, 5]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0]^2 + (1 + Sqrt[5])^2/
+          (4*\[ScriptCapitalR][5, 5, 5]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][5, 5, 1]*\[ScriptCapitalR][5, 6, 3])/
+         2 == ((1 + Sqrt[5])^2*\[ScriptCapitalR][5, 3, 6])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][5, 6, 6], 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][5, 5, 1]*\[ScriptCapitalR][6, 5, 
+           3]) == (1 + Sqrt[5])^2/(4*\[ScriptCapitalR][3, 5, 6]) + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][6, 5, 6], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 5, 1]*
+         \[ScriptCapitalR][5, 6, 6] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][5, 
+            3, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][5, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 5, 1]*\[ScriptCapitalR][6, 5, 6]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][3, 5, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 5, 6]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][5, 5, 5]*\[ScriptCapitalR][5, 6, 3] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            3, 6])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][5, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 5, 5]*\[ScriptCapitalR][6, 5, 3]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 5, 6]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 5, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 5, 5]*\[ScriptCapitalR][5, 6, 6])/
+         2 == Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][5, 3, 6] + ((-1 - Sqrt[5])*(1 + Sqrt[5])*
+           \[ScriptCapitalR][5, 6, 6])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][5, 5, 5]*\[ScriptCapitalR][6, 5, 
+           6]) == (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 
+            4, 0])/\[ScriptCapitalR][3, 5, 6] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][6, 5, 6]), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 4, 6]*
+         \[ScriptCapitalR][6, 5, 3] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][6, 
+            2, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 4, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][5, 6, 3]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][2, 6, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 6, 6]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][6, 4, 3]*\[ScriptCapitalR][6, 5, 6] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][6, 
+            2, 6])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 4, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][5, 6, 6]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][2, 6, 6]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 6, 6]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 5, 6])/
+         2 == Root[-1 + #1^2 + #1^4 & , 3, 0]^2*\[ScriptCapitalR][6, 2, 6] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][6, 4, 6])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][5, 6, 
+           6]) == Root[-1 + #1^2 + #1^4 & , 3, 0]^2/\[ScriptCapitalR][2, 6, 
+           6] + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][4, 6, 
+            6]), ((1 + Sqrt[5])*\[ScriptCapitalR][6, 5, 3]^2)/2 == 
+        ((-1 - Sqrt[5])*(1 + Sqrt[5]))/4 + Root[-1 + #1^2 + #1^4 & , 4, 0]^2*
+          \[ScriptCapitalR][6, 5, 6], 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][5, 6, 3]^2) == 
+        ((-1 - Sqrt[5])*(1 + Sqrt[5]))/4 + Root[-1 + #1^2 + #1^4 & , 4, 0]^2/
+          \[ScriptCapitalR][5, 6, 6], Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][6, 5, 3]*\[ScriptCapitalR][6, 5, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            5, 6])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][5, 6, 3]*\[ScriptCapitalR][5, 6, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 6, 6]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][6, 5, 3]*\[ScriptCapitalR][6, 5, 6] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            5, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 6, 3]*\[ScriptCapitalR][5, 6, 6]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 6, 6]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][6, 5, 6]^2)/2 == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0]^2 + ((-1 - Sqrt[5])*(1 + Sqrt[5])*
+           \[ScriptCapitalR][6, 5, 6])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][5, 6, 6]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0]^2 + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/
+          (4*\[ScriptCapitalR][5, 6, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 5, 3]*\[ScriptCapitalR][6, 6, 2])/
+         2 == ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][6, 3, 4])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 6, 4], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][5, 6, 3]*\[ScriptCapitalR][6, 6, 
+           2]) == ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][3, 6, 
+            4]) + Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][6, 6, 
+           4], Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 5, 3]*
+         \[ScriptCapitalR][6, 6, 4] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            3, 4])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 6, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 6, 3]*\[ScriptCapitalR][6, 6, 4]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 6, 4]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 6, 4]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][6, 5, 6]*\[ScriptCapitalR][6, 6, 2] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            3, 4])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 6, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 6, 6]*\[ScriptCapitalR][6, 6, 2]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 6, 4]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 6, 4]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][6, 5, 6]*\[ScriptCapitalR][6, 6, 4])/
+         2 == Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 3, 4] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][6, 6, 4])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][5, 6, 6]*\[ScriptCapitalR][6, 6, 
+           4]) == Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][3, 6, 
+           4] + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][6, 6, 
+            4]), ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 5, 3]*
+          \[ScriptCapitalR][6, 6, 1])/2 == 
+        ((-1 - Sqrt[5])^2*\[ScriptCapitalR][6, 3, 5])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]^2*\[ScriptCapitalR][6, 6, 5], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][5, 6, 3]*\[ScriptCapitalR][6, 6, 
+           1]) == (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][3, 6, 5]) + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]^2/\[ScriptCapitalR][6, 6, 5], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 5, 3]*
+         \[ScriptCapitalR][6, 6, 5] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            3, 5])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][6, 6, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 6, 3]*\[ScriptCapitalR][6, 6, 5]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 6, 5]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 6, 5]), Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][6, 5, 6]*\[ScriptCapitalR][6, 6, 1] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            3, 5])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][6, 6, 5])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][5, 6, 6]*\[ScriptCapitalR][6, 6, 1]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 6, 5]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 6, 5]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 5, 6]*\[ScriptCapitalR][6, 6, 5])/
+         2 == Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 3, 5] + 
+         ((-1 - Sqrt[5])^2*\[ScriptCapitalR][6, 6, 5])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][5, 6, 6]*\[ScriptCapitalR][6, 6, 
+           5]) == Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][3, 6, 
+           5] + (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][6, 6, 5]), 
+       -((\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][3, 6, 4])/Sqrt[2]) == 
+        -1/2*\[ScriptCapitalR][3, 4, 6] - \[ScriptCapitalR][3, 5, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][6, 3, 
+            4])) == -1/2*1/\[ScriptCapitalR][4, 3, 6] - 
+         1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       -((\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][3, 6, 4])/Sqrt[2]) == 
+        -1/2*\[ScriptCapitalR][3, 4, 6] + \[ScriptCapitalR][3, 5, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][6, 3, 
+            4])) == -1/2*1/\[ScriptCapitalR][4, 3, 6] + 
+         1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       -((\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][3, 6, 5])/Sqrt[2]) == 
+        -1/2*\[ScriptCapitalR][3, 4, 6] + \[ScriptCapitalR][3, 5, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][6, 3, 
+            5])) == -1/2*1/\[ScriptCapitalR][4, 3, 6] + 
+         1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       (\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][3, 6, 5])/Sqrt[2] == 
+        -1/2*\[ScriptCapitalR][3, 4, 6] - \[ScriptCapitalR][3, 5, 6]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][6, 3, 5]) == 
+        -1/2*1/\[ScriptCapitalR][4, 3, 6] - 1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       -(\[ScriptCapitalR][3, 6, 4]^2/Sqrt[2]) == 
+        1/2 + \[ScriptCapitalR][3, 2, 3]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][6, 3, 4]^2)) == 
+        1/2 + 1/(2*\[ScriptCapitalR][2, 3, 3]), 
+       -((\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][3, 6, 5])/Sqrt[2]) == 
+        1/2 - \[ScriptCapitalR][3, 2, 3]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][6, 3, 4]*\[ScriptCapitalR][6, 3, 
+            5])) == 1/2 - 1/(2*\[ScriptCapitalR][2, 3, 3]), 
+       \[ScriptCapitalR][3, 6, 5]^2/Sqrt[2] == 
+        1/2 + \[ScriptCapitalR][3, 2, 3]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][6, 3, 5]^2) == 
+        1/2 + 1/(2*\[ScriptCapitalR][2, 3, 3]), 
+       -(\[ScriptCapitalR][3, 6, 4]^2/Sqrt[2]) == 
+        \[ScriptCapitalR][3, 4, 6]/2 - \[ScriptCapitalR][3, 5, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][6, 3, 4]^2)) == 
+        1/(2*\[ScriptCapitalR][4, 3, 6]) - 1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       -((\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][3, 6, 5])/Sqrt[2]) == 
+        -1/2*\[ScriptCapitalR][3, 4, 6] - \[ScriptCapitalR][3, 5, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][6, 3, 4]*\[ScriptCapitalR][6, 3, 
+            5])) == -1/2*1/\[ScriptCapitalR][4, 3, 6] - 
+         1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       (\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][3, 6, 5])/Sqrt[2] == 
+        \[ScriptCapitalR][3, 4, 6]/2 + \[ScriptCapitalR][3, 5, 6]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][6, 3, 4]*\[ScriptCapitalR][6, 3, 5]) == 
+        1/(2*\[ScriptCapitalR][4, 3, 6]) + 1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       -(\[ScriptCapitalR][3, 6, 5]^2/Sqrt[2]) == 
+        -1/2*\[ScriptCapitalR][3, 4, 6] + \[ScriptCapitalR][3, 5, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][6, 3, 5]^2)) == 
+        -1/2*1/\[ScriptCapitalR][4, 3, 6] + 1/(2*\[ScriptCapitalR][5, 3, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][4, 6, 3])/
+         2 == ((-1 - Sqrt[5])^2*\[ScriptCapitalR][4, 3, 6])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][4, 6, 6], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][6, 4, 
+           3]) == (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][3, 4, 6]) + 
+         (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          \[ScriptCapitalR][6, 4, 6], Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][4, 6, 3] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            3, 6])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][4, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][6, 4, 3]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 4, 6]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 4, 6]), Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][4, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][4, 
+            3, 6])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][4, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 4, 1]*\[ScriptCapitalR][6, 4, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][3, 4, 6]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 4, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][4, 6, 6])/
+         2 == Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][4, 3, 6] + ((-1 - Sqrt[5])^2*\[ScriptCapitalR][4, 
+            6, 6])/4, (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 4, 5]*
+          \[ScriptCapitalR][6, 4, 6]) == 
+        (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          \[ScriptCapitalR][3, 4, 6] + (-1 - Sqrt[5])^2/
+          (4*\[ScriptCapitalR][6, 4, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][4, 6, 3])/
+         2 == ((-1 - Sqrt[5])^2*\[ScriptCapitalR][4, 3, 6])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][4, 6, 6], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][6, 4, 
+           3]) == (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][3, 4, 6]) + 
+         (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          \[ScriptCapitalR][6, 4, 6], Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][4, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            3, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][4, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][6, 4, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 4, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 4, 6]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][4, 6, 3]^2)/2 == 
+        (-1 - Sqrt[5])^2/4 + Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 5, 4], 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][6, 4, 3]^2) == 
+        (-1 - Sqrt[5])^2/4 + (Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           Root[-1 + #1^2 + #1^4 & , 4, 0])/\[ScriptCapitalR][5, 4, 4], 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][4, 6, 3]*
+         \[ScriptCapitalR][4, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            5, 4])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][6, 4, 3]*\[ScriptCapitalR][6, 4, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 4, 4]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][4, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][4, 
+            5, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][6, 4, 3]*\[ScriptCapitalR][6, 4, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][5, 4, 4]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][4, 6, 6]^2)/2 == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0] + 
+         ((-1 - Sqrt[5])^2*\[ScriptCapitalR][4, 5, 4])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][6, 4, 6]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0] + 
+         (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][5, 4, 4]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][4, 6, 3]^2)/2 == 
+        ((-1 - Sqrt[5])^2*\[ScriptCapitalR][4, 2, 5])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][4, 4, 5], 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][6, 4, 3]^2) == 
+        (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][2, 4, 5]) + 
+         (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          \[ScriptCapitalR][4, 4, 5], Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][4, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            2, 5])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][4, 4, 5])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][6, 4, 3]*\[ScriptCapitalR][6, 4, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][2, 4, 5]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 4, 5]), Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][4, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][4, 
+            2, 5])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][4, 4, 5])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][6, 4, 3]*\[ScriptCapitalR][6, 4, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][2, 4, 5]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][4, 4, 5]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][4, 6, 6]^2)/2 == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][4, 2, 5] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][4, 4, 5])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][6, 4, 6]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][2, 4, 5] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][4, 4, 5]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 4, 2]*\[ScriptCapitalR][5, 6, 3])/
+         2 == ((-1 - Sqrt[5])^2*\[ScriptCapitalR][5, 3, 6])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][5, 6, 6], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][6, 5, 
+           3]) == (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][3, 5, 6]) + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][6, 5, 6], 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][5, 4, 2]*
+         \[ScriptCapitalR][5, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            3, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][5, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 5, 2]*\[ScriptCapitalR][6, 5, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 5, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 5, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 5, 1]*\[ScriptCapitalR][5, 6, 3])/
+         2 == ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][5, 3, 6])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][5, 6, 6], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][5, 5, 1]*\[ScriptCapitalR][6, 5, 
+           3]) == ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][3, 5, 
+            6]) + (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 
+            4, 0])/\[ScriptCapitalR][6, 5, 6], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 5, 5]*
+         \[ScriptCapitalR][5, 6, 3] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            3, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][5, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 5, 5]*\[ScriptCapitalR][6, 5, 3]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 5, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 5, 6]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][5, 5, 1]*\[ScriptCapitalR][5, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            3, 6])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][5, 6, 6])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 5, 1]*\[ScriptCapitalR][6, 5, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 5, 6]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 5, 6]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][5, 5, 5]*\[ScriptCapitalR][5, 6, 6])/
+         2 == Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][5, 3, 6] + 
+         ((1 + Sqrt[5])^2*\[ScriptCapitalR][5, 6, 6])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][5, 5, 5]*\[ScriptCapitalR][6, 5, 
+           6]) == Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][3, 5, 
+           6] + (1 + Sqrt[5])^2/(4*\[ScriptCapitalR][6, 5, 6]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][5, 6, 3]^2)/2 == 
+        ((-1 - Sqrt[5])^2*\[ScriptCapitalR][5, 2, 4])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][5, 4, 4], 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][6, 5, 3]^2) == 
+        (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][2, 5, 4]) + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][4, 5, 4], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 6, 3]*
+         \[ScriptCapitalR][5, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            2, 4])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][5, 4, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][6, 5, 3]*\[ScriptCapitalR][6, 5, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][2, 5, 4]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][4, 5, 4]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 6, 6]^2)/2 == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][5, 2, 4] + 
+         ((1 + Sqrt[5])^2*\[ScriptCapitalR][5, 4, 4])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][6, 5, 6]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][2, 5, 4] + 
+         (1 + Sqrt[5])^2/(4*\[ScriptCapitalR][4, 5, 4]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 6, 3]^2)/2 == 
+        (-1 - Sqrt[5])^2/4 + Root[-1 + #1^2 + #1^4 & , 4, 0]^2*
+          \[ScriptCapitalR][5, 5, 5], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][6, 5, 3]^2) == 
+        (-1 - Sqrt[5])^2/4 + Root[-1 + #1^2 + #1^4 & , 4, 0]^2/
+          \[ScriptCapitalR][5, 5, 5], Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][5, 6, 3]*\[ScriptCapitalR][5, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            5, 5])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][6, 5, 3]*\[ScriptCapitalR][6, 5, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/2 + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 5, 5]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][5, 6, 3]*\[ScriptCapitalR][5, 6, 6] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][5, 
+            5, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][6, 5, 3]*\[ScriptCapitalR][6, 5, 6]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/2 + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][5, 5, 5]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][5, 6, 6]^2)/2 == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][5, 5, 5])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][6, 5, 6]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][5, 5, 5]), 
+       -((\[ScriptCapitalR][6, 3, 5]*\[ScriptCapitalR][6, 6, 4])/Sqrt[2]) == 
+        -1/2*\[ScriptCapitalR][6, 4, 6] + \[ScriptCapitalR][6, 5, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][6, 6, 
+            4])) == -1/2*1/\[ScriptCapitalR][4, 6, 6] + 
+         1/(2*\[ScriptCapitalR][5, 6, 6]), 
+       -((\[ScriptCapitalR][6, 3, 4]*\[ScriptCapitalR][6, 6, 5])/Sqrt[2]) == 
+        \[ScriptCapitalR][6, 4, 6]/2 - \[ScriptCapitalR][6, 5, 6]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][6, 6, 
+            5])) == 1/(2*\[ScriptCapitalR][4, 6, 6]) - 
+         1/(2*\[ScriptCapitalR][5, 6, 6]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 4, 3]*\[ScriptCapitalR][6, 6, 1])/
+         2 == ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][6, 3, 4])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 6, 4], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][6, 6, 
+           1]) == ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][3, 6, 
+            4]) + Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][6, 6, 
+           4], Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 4, 6]*
+         \[ScriptCapitalR][6, 6, 1] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][6, 
+            3, 4])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 6, 4])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][6, 6, 1]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][3, 6, 4]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 6, 4]), Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         \[ScriptCapitalR][6, 4, 3]*\[ScriptCapitalR][6, 6, 5] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][6, 
+            3, 4])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 6, 4])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][6, 6, 5]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][3, 6, 4]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 6, 4]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 6, 5])/
+         2 == Root[-1 + #1^2 + #1^4 & , 3, 0]^2*\[ScriptCapitalR][6, 3, 4] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5])*\[ScriptCapitalR][6, 6, 4])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][6, 6, 
+           5]) == Root[-1 + #1^2 + #1^4 & , 3, 0]^2/\[ScriptCapitalR][3, 6, 
+           4] + ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][6, 6, 
+            4]), Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][6, 4, 3]*
+         \[ScriptCapitalR][6, 6, 4] == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][6, 
+            3, 5])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*
+           \[ScriptCapitalR][6, 6, 5])/2, Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (\[ScriptCapitalR][4, 6, 3]*\[ScriptCapitalR][6, 6, 4]) == 
+        ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][3, 6, 5]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][6, 6, 5]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 6, 4])/
+         2 == Root[-1 + #1^2 + #1^4 & , 3, 0]^2*\[ScriptCapitalR][6, 3, 5] + 
+         ((-1 - Sqrt[5])^2*\[ScriptCapitalR][6, 6, 5])/4, 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][6, 6, 
+           4]) == Root[-1 + #1^2 + #1^4 & , 3, 0]^2/\[ScriptCapitalR][3, 6, 
+           5] + (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][6, 6, 5]), 
+       ((-1 - Sqrt[5])*\[ScriptCapitalR][6, 5, 3]*\[ScriptCapitalR][6, 6, 1])/
+         2 == ((-1 - Sqrt[5])^2*\[ScriptCapitalR][6, 3, 5])/4 + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 6, 5], 
+       (-1 - Sqrt[5])/(2*\[ScriptCapitalR][5, 6, 3]*\[ScriptCapitalR][6, 6, 
+           1]) == (-1 - Sqrt[5])^2/(4*\[ScriptCapitalR][3, 6, 5]) + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]^2/\[ScriptCapitalR][6, 6, 5], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 5, 6]*
+         \[ScriptCapitalR][6, 6, 1] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0]*\[ScriptCapitalR][6, 
+            3, 5])/2 + ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 6, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 6, 6]*\[ScriptCapitalR][6, 6, 1]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 3, 0])/
+          (2*\[ScriptCapitalR][3, 6, 5]) + 
+         ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 6, 5]), Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         \[ScriptCapitalR][6, 5, 3]*\[ScriptCapitalR][6, 6, 5] == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*\[ScriptCapitalR][6, 
+            3, 5])/2 + ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+           \[ScriptCapitalR][6, 6, 5])/2, Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (\[ScriptCapitalR][5, 6, 3]*\[ScriptCapitalR][6, 6, 5]) == 
+        ((-1 - Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][3, 6, 5]) + 
+         ((1 + Sqrt[5])*Root[-1 + #1^2 + #1^4 & , 4, 0])/
+          (2*\[ScriptCapitalR][6, 6, 5]), 
+       ((1 + Sqrt[5])*\[ScriptCapitalR][6, 5, 6]*\[ScriptCapitalR][6, 6, 5])/
+         2 == Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          \[ScriptCapitalR][6, 3, 5] + ((-1 - Sqrt[5])*(1 + Sqrt[5])*
+           \[ScriptCapitalR][6, 6, 5])/4, 
+       (1 + Sqrt[5])/(2*\[ScriptCapitalR][5, 6, 6]*\[ScriptCapitalR][6, 6, 
+           5]) == (Root[-1 + #1^2 + #1^4 & , 3, 0]*Root[-1 + #1^2 + #1^4 & , 
+            4, 0])/\[ScriptCapitalR][3, 6, 5] + 
+         ((-1 - Sqrt[5])*(1 + Sqrt[5]))/(4*\[ScriptCapitalR][6, 6, 5]), 
+       \[ScriptCapitalR][6, 6, 4]^2/Sqrt[2] == \[ScriptCapitalR][6, 4, 3]/2 - 
+         \[ScriptCapitalR][6, 5, 3]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][6, 6, 4]^2) == 
+        1/(2*\[ScriptCapitalR][4, 6, 3]) - 1/(2*\[ScriptCapitalR][5, 6, 3]), 
+       -((\[ScriptCapitalR][6, 6, 4]*\[ScriptCapitalR][6, 6, 5])/Sqrt[2]) == 
+        -1/2*\[ScriptCapitalR][6, 4, 3] - \[ScriptCapitalR][6, 5, 3]/2, 
+       -(1/(Sqrt[2]*\[ScriptCapitalR][6, 6, 4]*\[ScriptCapitalR][6, 6, 
+            5])) == -1/2*1/\[ScriptCapitalR][4, 6, 3] - 
+         1/(2*\[ScriptCapitalR][5, 6, 3]), 
+       (\[ScriptCapitalR][6, 6, 4]*\[ScriptCapitalR][6, 6, 5])/Sqrt[2] == 
+        \[ScriptCapitalR][6, 4, 3]/2 + \[ScriptCapitalR][6, 5, 3]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][6, 6, 4]*\[ScriptCapitalR][6, 6, 5]) == 
+        1/(2*\[ScriptCapitalR][4, 6, 3]) + 1/(2*\[ScriptCapitalR][5, 6, 3]), 
+       \[ScriptCapitalR][6, 6, 5]^2/Sqrt[2] == 
+        -1/2*\[ScriptCapitalR][6, 4, 3] + \[ScriptCapitalR][6, 5, 3]/2, 
+       1/(Sqrt[2]*\[ScriptCapitalR][6, 6, 5]^2) == 
+        -1/2*1/\[ScriptCapitalR][4, 6, 3] + 1/(2*\[ScriptCapitalR][5, 6, 3]), 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*\[ScriptCapitalR][6, 6, 1]^2 == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2 + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2*\[ScriptCapitalR][6, 2, 6] + 
+         Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 4, 6] + Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+           0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 5, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]/\[ScriptCapitalR][6, 6, 1]^2 == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2 + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2/\[ScriptCapitalR][2, 6, 6] + 
+         (Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 
+            4, 0])/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 
+            4, 0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*\[ScriptCapitalR][6, 6, 1]*
+         \[ScriptCapitalR][6, 6, 2] == Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2 + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[1 - 6*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 2, 6] + 
+         Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 4, 6] + 
+         Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 5, 6], Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]/
+         (\[ScriptCapitalR][6, 6, 1]*\[ScriptCapitalR][6, 6, 2]) == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2 + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[1 - 6*#1^2 + 4*#1^4 & , 4, 
+            0])/\[ScriptCapitalR][2, 6, 6] + 
+         Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]^2/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 
+            4, 0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 6, 1]*
+         \[ScriptCapitalR][6, 6, 4] == Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0] + Root[1 - 6*#1^2 + 4*#1^4 & , 
+           1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 2, 
+           6] + Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 4, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 5, 6], Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]/
+         (\[ScriptCapitalR][6, 6, 1]*\[ScriptCapitalR][6, 6, 4]) == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0] + (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+           Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0])/\[ScriptCapitalR][2, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+            0])/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+            0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 6, 1]*
+         \[ScriptCapitalR][6, 6, 5] == Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0] + Root[1 - 6*#1^2 + 4*#1^4 & , 
+           1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 2, 
+           6] + Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 4, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 5, 6], Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]/
+         (\[ScriptCapitalR][6, 6, 1]*\[ScriptCapitalR][6, 6, 5]) == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0] + (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+           Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0])/\[ScriptCapitalR][2, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+            0])/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+            0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*\[ScriptCapitalR][6, 6, 1]*
+         \[ScriptCapitalR][6, 6, 2] == Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2 + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[1 - 6*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 2, 6] + 
+         Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]^2*\[ScriptCapitalR][6, 4, 6] + 
+         Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 5, 6], Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]/
+         (\[ScriptCapitalR][6, 6, 1]*\[ScriptCapitalR][6, 6, 2]) == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2 + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[1 - 6*#1^2 + 4*#1^4 & , 4, 
+            0])/\[ScriptCapitalR][2, 6, 6] + 
+         Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]^2/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 
+            4, 0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 6, 2]^2 == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2 + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 2, 6] + 
+         Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 4, 6] + Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+           0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 5, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]/\[ScriptCapitalR][6, 6, 2]^2 == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2 + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]^2/\[ScriptCapitalR][2, 6, 6] + 
+         (Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 
+            4, 0])/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 
+            4, 0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 6, 2]*
+         \[ScriptCapitalR][6, 6, 4] == Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0] + Root[1 - 6*#1^2 + 4*#1^4 & , 
+           4, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 2, 
+           6] + Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 4, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 5, 6], Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]/
+         (\[ScriptCapitalR][6, 6, 2]*\[ScriptCapitalR][6, 6, 4]) == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0] + (Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*
+           Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0])/\[ScriptCapitalR][2, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+            0])/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+            0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 6, 2]*
+         \[ScriptCapitalR][6, 6, 5] == Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0] + Root[1 - 6*#1^2 + 4*#1^4 & , 
+           4, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 2, 
+           6] + Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 4, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 5, 6], Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]/
+         (\[ScriptCapitalR][6, 6, 2]*\[ScriptCapitalR][6, 6, 5]) == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0] + (Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*
+           Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0])/\[ScriptCapitalR][2, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+            0])/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+            0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 6, 1]*
+         \[ScriptCapitalR][6, 6, 4] == Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0] + Root[1 - 6*#1^2 + 4*#1^4 & , 
+           1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 2, 
+           6] + Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 4, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+           0]*\[ScriptCapitalR][6, 5, 6], Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]/
+         (\[ScriptCapitalR][6, 6, 1]*\[ScriptCapitalR][6, 6, 4]) == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+           0] + (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+           Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0])/\[ScriptCapitalR][2, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+            0])/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+            0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 6, 2]*
+         \[ScriptCapitalR][6, 6, 4] == Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0] + Root[1 - 6*#1^2 + 4*#1^4 & , 
+           4, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 2, 
+           6] + Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 4, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+           0]*\[ScriptCapitalR][6, 5, 6], Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]/
+         (\[ScriptCapitalR][6, 6, 2]*\[ScriptCapitalR][6, 6, 4]) == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+           0] + (Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*
+           Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0])/\[ScriptCapitalR][2, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+            0])/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+            0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 6, 4]^2 == 
+        Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0] + Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 2, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 4, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2*\[ScriptCapitalR][6, 5, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]/\[ScriptCapitalR][6, 6, 4]^2 == 
+        Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0] + (Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*
+           Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0])/\[ScriptCapitalR][2, 6, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]^2/\[ScriptCapitalR][4, 6, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2/\[ScriptCapitalR][5, 6, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*\[ScriptCapitalR][6, 6, 4]*
+         \[ScriptCapitalR][6, 6, 5] == Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0] + 
+         Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]^2*\[ScriptCapitalR][6, 2, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[1 - 6*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 4, 6] + Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^
+           2*\[ScriptCapitalR][6, 5, 6], Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]/
+         (\[ScriptCapitalR][6, 6, 4]*\[ScriptCapitalR][6, 6, 5]) == 
+        Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0] + Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]^2/\[ScriptCapitalR][2, 6, 
+           6] + (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+           Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0])/\[ScriptCapitalR][4, 6, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2/\[ScriptCapitalR][5, 6, 6], 
+       Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 6, 1]*
+         \[ScriptCapitalR][6, 6, 5] == Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0] + Root[1 - 6*#1^2 + 4*#1^4 & , 
+           1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 2, 
+           6] + Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 4, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+           0]*\[ScriptCapitalR][6, 5, 6], Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]/
+         (\[ScriptCapitalR][6, 6, 1]*\[ScriptCapitalR][6, 6, 5]) == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+           0] + (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+           Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0])/\[ScriptCapitalR][2, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+            0])/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+            0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 6, 2]*
+         \[ScriptCapitalR][6, 6, 5] == Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0] + Root[1 - 6*#1^2 + 4*#1^4 & , 
+           4, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*\[ScriptCapitalR][6, 2, 
+           6] + Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 4, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+           0]*\[ScriptCapitalR][6, 5, 6], Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]/
+         (\[ScriptCapitalR][6, 6, 2]*\[ScriptCapitalR][6, 6, 5]) == 
+        Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+           0] + (Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0]*
+           Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0])/\[ScriptCapitalR][2, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+            0])/\[ScriptCapitalR][4, 6, 6] + 
+         (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 
+            0])/\[ScriptCapitalR][5, 6, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*\[ScriptCapitalR][6, 6, 4]*
+         \[ScriptCapitalR][6, 6, 5] == Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0] + 
+         Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]^2*\[ScriptCapitalR][6, 2, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*Root[1 - 6*#1^2 + 4*#1^4 & , 4, 
+           0]*\[ScriptCapitalR][6, 4, 6] + Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^
+           2*\[ScriptCapitalR][6, 5, 6], Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]/
+         (\[ScriptCapitalR][6, 6, 4]*\[ScriptCapitalR][6, 6, 5]) == 
+        Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0] + Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]^2/\[ScriptCapitalR][2, 6, 
+           6] + (Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*
+           Root[1 - 6*#1^2 + 4*#1^4 & , 4, 0])/\[ScriptCapitalR][4, 6, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2/\[ScriptCapitalR][5, 6, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]*\[ScriptCapitalR][6, 6, 5]^2 == 
+        Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0] + Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*
+          Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0]*\[ScriptCapitalR][6, 2, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2*\[ScriptCapitalR][6, 4, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2*\[ScriptCapitalR][6, 5, 6], 
+       Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]/\[ScriptCapitalR][6, 6, 5]^2 == 
+        Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 
+           0] + (Root[-1 + 2*#1^2 + 4*#1^4 & , 3, 0]*
+           Root[-1 + 2*#1^2 + 4*#1^4 & , 4, 0])/\[ScriptCapitalR][2, 6, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2/\[ScriptCapitalR][4, 6, 6] + 
+         Root[1 - 6*#1^2 + 4*#1^4 & , 1, 0]^2/\[ScriptCapitalR][5, 6, 6]}, 
+      {\[ScriptCapitalR][2, 2, 1]^2 == 1, \[ScriptCapitalR][2, 2, 1]^(-2) == 
+        1, \[ScriptCapitalR][2, 2, 1]*\[ScriptCapitalR][2, 3, 3] == 
+        -\[ScriptCapitalR][2, 3, 3], 1/(\[ScriptCapitalR][2, 2, 1]*
+          \[ScriptCapitalR][3, 2, 3]) == -\[ScriptCapitalR][3, 2, 3]^(-1), 
+       \[ScriptCapitalR][2, 2, 1]*\[ScriptCapitalR][2, 4, 5] == 
+        \[ScriptCapitalR][2, 5, 4], 1/(\[ScriptCapitalR][2, 2, 1]*
+          \[ScriptCapitalR][4, 2, 5]) == \[ScriptCapitalR][5, 2, 4]^(-1), 
+       \[ScriptCapitalR][2, 2, 1]*\[ScriptCapitalR][2, 5, 4] == 
+        \[ScriptCapitalR][2, 4, 5], 1/(\[ScriptCapitalR][2, 2, 1]*
+          \[ScriptCapitalR][5, 2, 4]) == \[ScriptCapitalR][4, 2, 5]^(-1), 
+       \[ScriptCapitalR][2, 2, 1]*\[ScriptCapitalR][2, 6, 6] == 
+        -\[ScriptCapitalR][2, 6, 6], 1/(\[ScriptCapitalR][2, 2, 1]*
+          \[ScriptCapitalR][6, 2, 6]) == -\[ScriptCapitalR][6, 2, 6]^(-1), 
+       -\[ScriptCapitalR][3, 2, 3]^2 == 1, 
+       -\[ScriptCapitalR][2, 3, 3]^(-2) == 1, 
+       \[ScriptCapitalR][3, 2, 3]*\[ScriptCapitalR][3, 3, 2] == 
+        \[ScriptCapitalR][3, 3, 1], 1/(\[ScriptCapitalR][2, 3, 3]*
+          \[ScriptCapitalR][3, 3, 2]) == \[ScriptCapitalR][3, 3, 1]^(-1), 
+       \[ScriptCapitalR][3, 2, 3]*\[ScriptCapitalR][3, 3, 1] == 
+        -\[ScriptCapitalR][3, 3, 2], 1/(\[ScriptCapitalR][2, 3, 3]*
+          \[ScriptCapitalR][3, 3, 1]) == -\[ScriptCapitalR][3, 3, 2]^(-1), 
+       \[ScriptCapitalR][3, 2, 3]*\[ScriptCapitalR][3, 4, 6] == 
+        \[ScriptCapitalR][3, 5, 6], 1/(\[ScriptCapitalR][2, 3, 3]*
+          \[ScriptCapitalR][4, 3, 6]) == \[ScriptCapitalR][5, 3, 6]^(-1), 
+       -(\[ScriptCapitalR][3, 2, 3]*\[ScriptCapitalR][3, 5, 6]) == 
+        \[ScriptCapitalR][3, 4, 6], 
+       -(1/(\[ScriptCapitalR][2, 3, 3]*\[ScriptCapitalR][5, 3, 6])) == 
+        \[ScriptCapitalR][4, 3, 6]^(-1), \[ScriptCapitalR][3, 2, 3]*
+         \[ScriptCapitalR][3, 6, 5] == \[ScriptCapitalR][3, 6, 4], 
+       1/(\[ScriptCapitalR][2, 3, 3]*\[ScriptCapitalR][6, 3, 5]) == 
+        \[ScriptCapitalR][6, 3, 4]^(-1), \[ScriptCapitalR][3, 2, 3]*
+         \[ScriptCapitalR][3, 6, 4] == -\[ScriptCapitalR][3, 6, 5], 
+       1/(\[ScriptCapitalR][2, 3, 3]*\[ScriptCapitalR][6, 3, 4]) == 
+        -\[ScriptCapitalR][6, 3, 5]^(-1), \[ScriptCapitalR][4, 2, 5]^2 == 1, 
+       \[ScriptCapitalR][2, 4, 5]^(-2) == 1, 
+       \[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][4, 3, 6] == 
+        \[ScriptCapitalR][4, 3, 6], 1/(\[ScriptCapitalR][2, 4, 5]*
+          \[ScriptCapitalR][3, 4, 6]) == \[ScriptCapitalR][3, 4, 6]^(-1), 
+       \[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][4, 4, 1] == 
+        \[ScriptCapitalR][4, 5, 2], 1/(\[ScriptCapitalR][2, 4, 5]*
+          \[ScriptCapitalR][4, 4, 1]) == \[ScriptCapitalR][5, 4, 2]^(-1), 
+       \[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][4, 4, 5] == 
+        \[ScriptCapitalR][4, 5, 4], 1/(\[ScriptCapitalR][2, 4, 5]*
+          \[ScriptCapitalR][4, 4, 5]) == \[ScriptCapitalR][5, 4, 4]^(-1), 
+       \[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][4, 5, 2] == 
+        \[ScriptCapitalR][4, 4, 1], 1/(\[ScriptCapitalR][2, 4, 5]*
+          \[ScriptCapitalR][5, 4, 2]) == \[ScriptCapitalR][4, 4, 1]^(-1), 
+       \[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][4, 5, 4] == 
+        \[ScriptCapitalR][4, 4, 5], 1/(\[ScriptCapitalR][2, 4, 5]*
+          \[ScriptCapitalR][5, 4, 4]) == \[ScriptCapitalR][4, 4, 5]^(-1), 
+       \[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][4, 6, 3] == 
+        \[ScriptCapitalR][4, 6, 3], 1/(\[ScriptCapitalR][2, 4, 5]*
+          \[ScriptCapitalR][6, 4, 3]) == \[ScriptCapitalR][6, 4, 3]^(-1), 
+       \[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][4, 6, 6] == 
+        \[ScriptCapitalR][4, 6, 6], 1/(\[ScriptCapitalR][2, 4, 5]*
+          \[ScriptCapitalR][6, 4, 6]) == \[ScriptCapitalR][6, 4, 6]^(-1), 
+       \[ScriptCapitalR][5, 2, 4]^2 == 1, \[ScriptCapitalR][2, 5, 4]^(-2) == 
+        1, \[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][5, 3, 6] == 
+        -\[ScriptCapitalR][5, 3, 6], 1/(\[ScriptCapitalR][2, 5, 4]*
+          \[ScriptCapitalR][3, 5, 6]) == -\[ScriptCapitalR][3, 5, 6]^(-1), 
+       \[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][5, 4, 2] == 
+        \[ScriptCapitalR][5, 5, 1], 1/(\[ScriptCapitalR][2, 5, 4]*
+          \[ScriptCapitalR][4, 5, 2]) == \[ScriptCapitalR][5, 5, 1]^(-1), 
+       \[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][5, 4, 4] == 
+        \[ScriptCapitalR][5, 5, 5], 1/(\[ScriptCapitalR][2, 5, 4]*
+          \[ScriptCapitalR][4, 5, 4]) == \[ScriptCapitalR][5, 5, 5]^(-1), 
+       \[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][5, 5, 1] == 
+        \[ScriptCapitalR][5, 4, 2], 1/(\[ScriptCapitalR][2, 5, 4]*
+          \[ScriptCapitalR][5, 5, 1]) == \[ScriptCapitalR][4, 5, 2]^(-1), 
+       \[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][5, 5, 5] == 
+        \[ScriptCapitalR][5, 4, 4], 1/(\[ScriptCapitalR][2, 5, 4]*
+          \[ScriptCapitalR][5, 5, 5]) == \[ScriptCapitalR][4, 5, 4]^(-1), 
+       \[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][5, 6, 3] == 
+        -\[ScriptCapitalR][5, 6, 3], 1/(\[ScriptCapitalR][2, 5, 4]*
+          \[ScriptCapitalR][6, 5, 3]) == -\[ScriptCapitalR][6, 5, 3]^(-1), 
+       \[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][5, 6, 6] == 
+        -\[ScriptCapitalR][5, 6, 6], 1/(\[ScriptCapitalR][2, 5, 4]*
+          \[ScriptCapitalR][6, 5, 6]) == -\[ScriptCapitalR][6, 5, 6]^(-1), 
+       -\[ScriptCapitalR][6, 2, 6]^2 == 1, 
+       -\[ScriptCapitalR][2, 6, 6]^(-2) == 1, 
+       \[ScriptCapitalR][6, 2, 6]*\[ScriptCapitalR][6, 3, 5] == 
+        \[ScriptCapitalR][6, 3, 4], 1/(\[ScriptCapitalR][2, 6, 6]*
+          \[ScriptCapitalR][3, 6, 5]) == \[ScriptCapitalR][3, 6, 4]^(-1), 
+       \[ScriptCapitalR][6, 2, 6]*\[ScriptCapitalR][6, 3, 4] == 
+        -\[ScriptCapitalR][6, 3, 5], 1/(\[ScriptCapitalR][2, 6, 6]*
+          \[ScriptCapitalR][3, 6, 4]) == -\[ScriptCapitalR][3, 6, 5]^(-1), 
+       \[ScriptCapitalR][6, 2, 6]*\[ScriptCapitalR][6, 4, 3] == 
+        \[ScriptCapitalR][6, 5, 3], 1/(\[ScriptCapitalR][2, 6, 6]*
+          \[ScriptCapitalR][4, 6, 3]) == \[ScriptCapitalR][5, 6, 3]^(-1), 
+       -(\[ScriptCapitalR][6, 2, 6]*\[ScriptCapitalR][6, 4, 6]) == 
+        \[ScriptCapitalR][6, 5, 6], 
+       -(1/(\[ScriptCapitalR][2, 6, 6]*\[ScriptCapitalR][4, 6, 6])) == 
+        \[ScriptCapitalR][5, 6, 6]^(-1), 
+       -(\[ScriptCapitalR][6, 2, 6]*\[ScriptCapitalR][6, 5, 3]) == 
+        \[ScriptCapitalR][6, 4, 3], 
+       -(1/(\[ScriptCapitalR][2, 6, 6]*\[ScriptCapitalR][5, 6, 3])) == 
+        \[ScriptCapitalR][4, 6, 3]^(-1), \[ScriptCapitalR][6, 2, 6]*
+         \[ScriptCapitalR][6, 5, 6] == \[ScriptCapitalR][6, 4, 6], 
+       1/(\[ScriptCapitalR][2, 6, 6]*\[ScriptCapitalR][5, 6, 6]) == 
+        \[ScriptCapitalR][4, 6, 6]^(-1), \[ScriptCapitalR][6, 2, 6]*
+         \[ScriptCapitalR][6, 6, 2] == \[ScriptCapitalR][6, 6, 1], 
+       1/(\[ScriptCapitalR][2, 6, 6]*\[ScriptCapitalR][6, 6, 2]) == 
+        \[ScriptCapitalR][6, 6, 1]^(-1), \[ScriptCapitalR][6, 2, 6]*
+         \[ScriptCapitalR][6, 6, 1] == -\[ScriptCapitalR][6, 6, 2], 
+       1/(\[ScriptCapitalR][2, 6, 6]*\[ScriptCapitalR][6, 6, 1]) == 
+        -\[ScriptCapitalR][6, 6, 2]^(-1), \[ScriptCapitalR][6, 2, 6]*
+         \[ScriptCapitalR][6, 6, 5] == -\[ScriptCapitalR][6, 6, 4], 
+       1/(\[ScriptCapitalR][2, 6, 6]*\[ScriptCapitalR][6, 6, 5]) == 
+        -\[ScriptCapitalR][6, 6, 4]^(-1), \[ScriptCapitalR][6, 2, 6]*
+         \[ScriptCapitalR][6, 6, 4] == \[ScriptCapitalR][6, 6, 5], 
+       1/(\[ScriptCapitalR][2, 6, 6]*\[ScriptCapitalR][6, 6, 4]) == 
+        \[ScriptCapitalR][6, 6, 5]^(-1), \[ScriptCapitalR][2, 3, 3]^2 == 
+        \[ScriptCapitalR][2, 2, 1], \[ScriptCapitalR][3, 2, 3]^(-2) == 
+        \[ScriptCapitalR][2, 2, 1]^(-1), -\[ScriptCapitalR][2, 3, 3]^2 == 1, 
+       -\[ScriptCapitalR][3, 2, 3]^(-2) == 1, 
+       \[ScriptCapitalR][2, 3, 3]*\[ScriptCapitalR][2, 4, 5] == 
+        \[ScriptCapitalR][2, 6, 6], 1/(\[ScriptCapitalR][3, 2, 3]*
+          \[ScriptCapitalR][4, 2, 5]) == \[ScriptCapitalR][6, 2, 6]^(-1), 
+       \[ScriptCapitalR][2, 3, 3]*\[ScriptCapitalR][2, 5, 4] == 
+        -\[ScriptCapitalR][2, 6, 6], 1/(\[ScriptCapitalR][3, 2, 3]*
+          \[ScriptCapitalR][5, 2, 4]) == -\[ScriptCapitalR][6, 2, 6]^(-1), 
+       \[ScriptCapitalR][2, 3, 3]*\[ScriptCapitalR][2, 6, 6] == 
+        \[ScriptCapitalR][2, 5, 4], 1/(\[ScriptCapitalR][3, 2, 3]*
+          \[ScriptCapitalR][6, 2, 6]) == \[ScriptCapitalR][5, 2, 4]^(-1), 
+       -(\[ScriptCapitalR][2, 3, 3]*\[ScriptCapitalR][2, 6, 6]) == 
+        \[ScriptCapitalR][2, 4, 5], 
+       -(1/(\[ScriptCapitalR][3, 2, 3]*\[ScriptCapitalR][6, 2, 6])) == 
+        \[ScriptCapitalR][4, 2, 5]^(-1), \[ScriptCapitalR][3, 3, 1]*
+         \[ScriptCapitalR][3, 4, 6] == \[ScriptCapitalR][3, 6, 4], 
+       1/(\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][4, 3, 6]) == 
+        \[ScriptCapitalR][6, 3, 4]^(-1), \[ScriptCapitalR][3, 3, 2]*
+         \[ScriptCapitalR][3, 4, 6] == \[ScriptCapitalR][3, 6, 5], 
+       1/(\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][4, 3, 6]) == 
+        \[ScriptCapitalR][6, 3, 5]^(-1), \[ScriptCapitalR][3, 3, 2]*
+         \[ScriptCapitalR][3, 5, 6] == \[ScriptCapitalR][3, 6, 4], 
+       1/(\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][5, 3, 6]) == 
+        \[ScriptCapitalR][6, 3, 4]^(-1), \[ScriptCapitalR][3, 3, 1]*
+         \[ScriptCapitalR][3, 5, 6] == -\[ScriptCapitalR][3, 6, 5], 
+       1/(\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][5, 3, 6]) == 
+        -\[ScriptCapitalR][6, 3, 5]^(-1), \[ScriptCapitalR][4, 3, 6]^2 == -1, 
+       \[ScriptCapitalR][3, 4, 6]^(-2) == -1, \[ScriptCapitalR][4, 3, 6]^2 == 
+        -\[ScriptCapitalR][4, 2, 5], \[ScriptCapitalR][3, 4, 6]^(-2) == 
+        -\[ScriptCapitalR][2, 4, 5]^(-1), \[ScriptCapitalR][4, 3, 6]*
+         \[ScriptCapitalR][4, 4, 1] == \[ScriptCapitalR][4, 6, 3], 
+       1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][4, 4, 1]) == 
+        \[ScriptCapitalR][6, 4, 3]^(-1), \[ScriptCapitalR][4, 3, 6]*
+         \[ScriptCapitalR][4, 4, 5] == \[ScriptCapitalR][4, 6, 6], 
+       1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][4, 4, 5]) == 
+        \[ScriptCapitalR][6, 4, 6]^(-1), \[ScriptCapitalR][4, 3, 6]*
+         \[ScriptCapitalR][4, 5, 2] == \[ScriptCapitalR][4, 6, 3], 
+       1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][5, 4, 2]) == 
+        \[ScriptCapitalR][6, 4, 3]^(-1), \[ScriptCapitalR][4, 3, 6]*
+         \[ScriptCapitalR][4, 5, 4] == \[ScriptCapitalR][4, 6, 6], 
+       1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][5, 4, 4]) == 
+        \[ScriptCapitalR][6, 4, 6]^(-1), \[ScriptCapitalR][4, 3, 6]*
+         \[ScriptCapitalR][4, 6, 3] == -\[ScriptCapitalR][4, 4, 1], 
+       1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][6, 4, 3]) == 
+        -\[ScriptCapitalR][4, 4, 1]^(-1), \[ScriptCapitalR][4, 3, 6]*
+         \[ScriptCapitalR][4, 6, 3] == -\[ScriptCapitalR][4, 5, 2], 
+       1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][6, 4, 3]) == 
+        -\[ScriptCapitalR][5, 4, 2]^(-1), \[ScriptCapitalR][4, 3, 6]*
+         \[ScriptCapitalR][4, 6, 6] == -\[ScriptCapitalR][4, 5, 4], 
+       1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][6, 4, 6]) == 
+        -\[ScriptCapitalR][5, 4, 4]^(-1), \[ScriptCapitalR][4, 3, 6]*
+         \[ScriptCapitalR][4, 6, 6] == -\[ScriptCapitalR][4, 4, 5], 
+       1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][6, 4, 6]) == 
+        -\[ScriptCapitalR][4, 4, 5]^(-1), \[ScriptCapitalR][5, 3, 6]^2 == 
+        -\[ScriptCapitalR][5, 2, 4], \[ScriptCapitalR][3, 5, 6]^(-2) == 
+        -\[ScriptCapitalR][2, 5, 4]^(-1), -\[ScriptCapitalR][5, 3, 6]^2 == 
+        -1, -\[ScriptCapitalR][3, 5, 6]^(-2) == -1, 
+       \[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 4, 2] == 
+        \[ScriptCapitalR][5, 6, 3], 1/(\[ScriptCapitalR][3, 5, 6]*
+          \[ScriptCapitalR][4, 5, 2]) == \[ScriptCapitalR][6, 5, 3]^(-1), 
+       \[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 4, 4] == 
+        -\[ScriptCapitalR][5, 6, 6], 1/(\[ScriptCapitalR][3, 5, 6]*
+          \[ScriptCapitalR][4, 5, 4]) == -\[ScriptCapitalR][6, 5, 6]^(-1), 
+       \[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 5, 1] == 
+        -\[ScriptCapitalR][5, 6, 3], 1/(\[ScriptCapitalR][3, 5, 6]*
+          \[ScriptCapitalR][5, 5, 1]) == -\[ScriptCapitalR][6, 5, 3]^(-1), 
+       \[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 5, 5] == 
+        \[ScriptCapitalR][5, 6, 6], 1/(\[ScriptCapitalR][3, 5, 6]*
+          \[ScriptCapitalR][5, 5, 5]) == \[ScriptCapitalR][6, 5, 6]^(-1), 
+       \[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 6, 3] == 
+        -\[ScriptCapitalR][5, 5, 1], 1/(\[ScriptCapitalR][3, 5, 6]*
+          \[ScriptCapitalR][6, 5, 3]) == -\[ScriptCapitalR][5, 5, 1]^(-1), 
+       -(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 6, 3]) == 
+        -\[ScriptCapitalR][5, 4, 2], 
+       -(1/(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][6, 5, 3])) == 
+        -\[ScriptCapitalR][4, 5, 2]^(-1), \[ScriptCapitalR][5, 3, 6]*
+         \[ScriptCapitalR][5, 6, 6] == -\[ScriptCapitalR][5, 4, 4], 
+       1/(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][6, 5, 6]) == 
+        -\[ScriptCapitalR][4, 5, 4]^(-1), 
+       -(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 6, 6]) == 
+        -\[ScriptCapitalR][5, 5, 5], 
+       -(1/(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][6, 5, 6])) == 
+        -\[ScriptCapitalR][5, 5, 5]^(-1), \[ScriptCapitalR][6, 3, 4]*
+         \[ScriptCapitalR][6, 4, 3] == \[ScriptCapitalR][6, 6, 1], 
+       1/(\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][4, 6, 3]) == 
+        \[ScriptCapitalR][6, 6, 1]^(-1), \[ScriptCapitalR][6, 3, 5]*
+         \[ScriptCapitalR][6, 4, 3] == \[ScriptCapitalR][6, 6, 2], 
+       1/(\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][4, 6, 3]) == 
+        \[ScriptCapitalR][6, 6, 2]^(-1), \[ScriptCapitalR][6, 3, 5]*
+         \[ScriptCapitalR][6, 4, 6] == \[ScriptCapitalR][6, 6, 4], 
+       1/(\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][4, 6, 6]) == 
+        \[ScriptCapitalR][6, 6, 4]^(-1), \[ScriptCapitalR][6, 3, 4]*
+         \[ScriptCapitalR][6, 4, 6] == \[ScriptCapitalR][6, 6, 5], 
+       1/(\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][4, 6, 6]) == 
+        \[ScriptCapitalR][6, 6, 5]^(-1), \[ScriptCapitalR][6, 3, 5]*
+         \[ScriptCapitalR][6, 5, 3] == \[ScriptCapitalR][6, 6, 1], 
+       1/(\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][5, 6, 3]) == 
+        \[ScriptCapitalR][6, 6, 1]^(-1), \[ScriptCapitalR][6, 3, 4]*
+         \[ScriptCapitalR][6, 5, 3] == -\[ScriptCapitalR][6, 6, 2], 
+       1/(\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][5, 6, 3]) == 
+        -\[ScriptCapitalR][6, 6, 2]^(-1), \[ScriptCapitalR][6, 3, 4]*
+         \[ScriptCapitalR][6, 5, 6] == \[ScriptCapitalR][6, 6, 4], 
+       1/(\[ScriptCapitalR][3, 6, 4]*\[ScriptCapitalR][5, 6, 6]) == 
+        \[ScriptCapitalR][6, 6, 4]^(-1), \[ScriptCapitalR][6, 3, 5]*
+         \[ScriptCapitalR][6, 5, 6] == -\[ScriptCapitalR][6, 6, 5], 
+       1/(\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][5, 6, 6]) == 
+        -\[ScriptCapitalR][6, 6, 5]^(-1), \[ScriptCapitalR][2, 4, 5]^2 == 1, 
+       \[ScriptCapitalR][4, 2, 5]^(-2) == 1, \[ScriptCapitalR][2, 4, 5]^2 == 
+        -\[ScriptCapitalR][2, 5, 4], \[ScriptCapitalR][4, 2, 5]^(-2) == 
+        -\[ScriptCapitalR][5, 2, 4]^(-1), \[ScriptCapitalR][2, 4, 5]*
+         \[ScriptCapitalR][2, 5, 4] == \[ScriptCapitalR][2, 2, 1], 
+       1/(\[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][5, 2, 4]) == 
+        \[ScriptCapitalR][2, 2, 1]^(-1), \[ScriptCapitalR][2, 4, 5]*
+         \[ScriptCapitalR][2, 5, 4] == -\[ScriptCapitalR][2, 4, 5], 
+       1/(\[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][5, 2, 4]) == 
+        -\[ScriptCapitalR][4, 2, 5]^(-1), \[ScriptCapitalR][2, 4, 5]*
+         \[ScriptCapitalR][2, 6, 6] == \[ScriptCapitalR][2, 3, 3], 
+       1/(\[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][6, 2, 6]) == 
+        \[ScriptCapitalR][3, 2, 3]^(-1), 
+       -(\[ScriptCapitalR][2, 4, 5]*\[ScriptCapitalR][2, 6, 6]) == 
+        -\[ScriptCapitalR][2, 6, 6], 
+       -(1/(\[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][6, 2, 6])) == 
+        -\[ScriptCapitalR][6, 2, 6]^(-1), 
+       -(\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][3, 4, 6]) == 
+        -\[ScriptCapitalR][3, 6, 4], 
+       -(1/(\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][4, 3, 6])) == 
+        -\[ScriptCapitalR][6, 3, 4]^(-1), 
+       -(\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][3, 4, 6]) == 
+        -\[ScriptCapitalR][3, 6, 5], 
+       -(1/(\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][4, 3, 6])) == 
+        -\[ScriptCapitalR][6, 3, 5]^(-1), \[ScriptCapitalR][3, 4, 6]^2 == -1, 
+       \[ScriptCapitalR][4, 3, 6]^(-2) == -1, \[ScriptCapitalR][3, 4, 6]^2 == 
+        \[ScriptCapitalR][3, 5, 6], \[ScriptCapitalR][4, 3, 6]^(-2) == 
+        \[ScriptCapitalR][5, 3, 6]^(-1), \[ScriptCapitalR][3, 4, 6]*
+         \[ScriptCapitalR][3, 5, 6] == -\[ScriptCapitalR][3, 2, 3], 
+       1/(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][5, 3, 6]) == 
+        -\[ScriptCapitalR][2, 3, 3]^(-1), \[ScriptCapitalR][3, 4, 6]*
+         \[ScriptCapitalR][3, 5, 6] == -\[ScriptCapitalR][3, 4, 6], 
+       1/(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][5, 3, 6]) == 
+        -\[ScriptCapitalR][4, 3, 6]^(-1), 
+       -(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][3, 6, 4]) == 
+        \[ScriptCapitalR][3, 3, 1], 
+       -(1/(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][6, 3, 4])) == 
+        \[ScriptCapitalR][3, 3, 1]^(-1), 
+       -(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][3, 6, 5]) == 
+        \[ScriptCapitalR][3, 3, 2], 
+       -(1/(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][6, 3, 5])) == 
+        \[ScriptCapitalR][3, 3, 2]^(-1), 
+       -(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][3, 6, 5]) == 
+        -\[ScriptCapitalR][3, 6, 4], 
+       -(1/(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][6, 3, 5])) == 
+        -\[ScriptCapitalR][6, 3, 4]^(-1), 
+       -(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][3, 6, 4]) == 
+        \[ScriptCapitalR][3, 6, 5], 
+       -(1/(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][6, 3, 4])) == 
+        \[ScriptCapitalR][6, 3, 5]^(-1), 
+       -(\[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][4, 4, 5]) == 
+        -\[ScriptCapitalR][4, 5, 4], 
+       -(1/(\[ScriptCapitalR][2, 4, 5]*\[ScriptCapitalR][4, 4, 5])) == 
+        -\[ScriptCapitalR][5, 4, 4]^(-1), 
+       -(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][4, 4, 1]) == 
+        -\[ScriptCapitalR][4, 6, 3], 
+       -(1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][4, 4, 1])) == 
+        -\[ScriptCapitalR][6, 4, 3]^(-1), -\[ScriptCapitalR][4, 4, 5]^2 == 
+        \[ScriptCapitalR][4, 5, 2], -\[ScriptCapitalR][4, 4, 5]^(-2) == 
+        \[ScriptCapitalR][5, 4, 2]^(-1), \[ScriptCapitalR][4, 4, 5]*
+         \[ScriptCapitalR][4, 5, 4] == -\[ScriptCapitalR][4, 4, 1], 
+       1/(\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][5, 4, 4]) == 
+        -\[ScriptCapitalR][4, 4, 1]^(-1), 
+       -(\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][4, 6, 6]) == 
+        \[ScriptCapitalR][4, 6, 3], 
+       -(1/(\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][6, 4, 6])) == 
+        \[ScriptCapitalR][6, 4, 3]^(-1), 
+       -(\[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][5, 4, 4]) == 
+        -\[ScriptCapitalR][5, 5, 5], 
+       -(1/(\[ScriptCapitalR][2, 5, 4]*\[ScriptCapitalR][4, 5, 4])) == 
+        -\[ScriptCapitalR][5, 5, 5]^(-1), 
+       -(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 4, 2]) == 
+        -\[ScriptCapitalR][5, 6, 3], 
+       -(1/(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][4, 5, 2])) == 
+        -\[ScriptCapitalR][6, 5, 3]^(-1), 
+       -(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 4, 4]) == 
+        \[ScriptCapitalR][5, 6, 6], 
+       -(1/(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][4, 5, 4])) == 
+        \[ScriptCapitalR][6, 5, 6]^(-1), -\[ScriptCapitalR][5, 4, 4]^2 == 
+        -\[ScriptCapitalR][5, 5, 1], -\[ScriptCapitalR][4, 5, 4]^(-2) == 
+        -\[ScriptCapitalR][5, 5, 1]^(-1), \[ScriptCapitalR][5, 4, 4]*
+         \[ScriptCapitalR][5, 5, 5] == \[ScriptCapitalR][5, 4, 2], 
+       1/(\[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][5, 5, 5]) == 
+        \[ScriptCapitalR][4, 5, 2]^(-1), 
+       -(\[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][5, 6, 6]) == 
+        -\[ScriptCapitalR][5, 6, 3], 
+       -(1/(\[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][6, 5, 6])) == 
+        -\[ScriptCapitalR][6, 5, 3]^(-1), 
+       -(\[ScriptCapitalR][6, 3, 5]*\[ScriptCapitalR][6, 4, 6]) == 
+        -\[ScriptCapitalR][6, 6, 4], 
+       -(1/(\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][4, 6, 6])) == 
+        -\[ScriptCapitalR][6, 6, 4]^(-1), -\[ScriptCapitalR][6, 4, 6]^2 == 
+        \[ScriptCapitalR][6, 5, 3], -\[ScriptCapitalR][4, 6, 6]^(-2) == 
+        \[ScriptCapitalR][5, 6, 3]^(-1), \[ScriptCapitalR][6, 4, 6]*
+         \[ScriptCapitalR][6, 5, 6] == -\[ScriptCapitalR][6, 4, 3], 
+       1/(\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][5, 6, 6]) == 
+        -\[ScriptCapitalR][4, 6, 3]^(-1), \[ScriptCapitalR][6, 4, 6]*
+         \[ScriptCapitalR][6, 6, 4] == -\[ScriptCapitalR][6, 6, 1], 
+       1/(\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][6, 6, 4]) == 
+        -\[ScriptCapitalR][6, 6, 1]^(-1), 
+       -(\[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 6, 5]) == 
+        -\[ScriptCapitalR][6, 6, 2], 
+       -(1/(\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][6, 6, 5])) == 
+        -\[ScriptCapitalR][6, 6, 2]^(-1), \[ScriptCapitalR][2, 5, 4]^2 == 1, 
+       \[ScriptCapitalR][5, 2, 4]^(-2) == 1, \[ScriptCapitalR][2, 5, 4]^2 == 
+        -\[ScriptCapitalR][2, 5, 4], \[ScriptCapitalR][5, 2, 4]^(-2) == 
+        -\[ScriptCapitalR][5, 2, 4]^(-1), \[ScriptCapitalR][2, 5, 4]*
+         \[ScriptCapitalR][2, 6, 6] == -\[ScriptCapitalR][2, 3, 3], 
+       1/(\[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][6, 2, 6]) == 
+        -\[ScriptCapitalR][3, 2, 3]^(-1), 
+       -(\[ScriptCapitalR][2, 5, 4]*\[ScriptCapitalR][2, 6, 6]) == 
+        \[ScriptCapitalR][2, 6, 6], 
+       -(1/(\[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][6, 2, 6])) == 
+        \[ScriptCapitalR][6, 2, 6]^(-1), 
+       -(\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][3, 5, 6]) == 
+        -\[ScriptCapitalR][3, 6, 4], 
+       -(1/(\[ScriptCapitalR][3, 3, 2]*\[ScriptCapitalR][5, 3, 6])) == 
+        -\[ScriptCapitalR][6, 3, 4]^(-1), 
+       -(\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][3, 5, 6]) == 
+        \[ScriptCapitalR][3, 6, 5], 
+       -(1/(\[ScriptCapitalR][3, 3, 1]*\[ScriptCapitalR][5, 3, 6])) == 
+        \[ScriptCapitalR][6, 3, 5]^(-1), 
+       -(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][3, 5, 6]) == 
+        \[ScriptCapitalR][3, 4, 6], 
+       -(1/(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][5, 3, 6])) == 
+        \[ScriptCapitalR][4, 3, 6]^(-1), -\[ScriptCapitalR][3, 5, 6]^2 == -1, 
+       -\[ScriptCapitalR][5, 3, 6]^(-2) == -1, 
+       \[ScriptCapitalR][3, 5, 6]^2 == -\[ScriptCapitalR][3, 5, 6], 
+       \[ScriptCapitalR][5, 3, 6]^(-2) == -\[ScriptCapitalR][5, 3, 6]^(-1), 
+       -(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][3, 6, 5]) == 
+        \[ScriptCapitalR][3, 3, 1], 
+       -(1/(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][6, 3, 5])) == 
+        \[ScriptCapitalR][3, 3, 1]^(-1), 
+       -(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][3, 6, 4]) == 
+        -\[ScriptCapitalR][3, 3, 2], 
+       -(1/(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][6, 3, 4])) == 
+        -\[ScriptCapitalR][3, 3, 2]^(-1), 
+       -(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][3, 6, 4]) == 
+        \[ScriptCapitalR][3, 6, 4], 
+       -(1/(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][6, 3, 4])) == 
+        \[ScriptCapitalR][6, 3, 4]^(-1), 
+       -(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][3, 6, 5]) == 
+        \[ScriptCapitalR][3, 6, 5], 
+       -(1/(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][6, 3, 5])) == 
+        \[ScriptCapitalR][6, 3, 5]^(-1), 
+       -(\[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][4, 5, 4]) == 
+        -\[ScriptCapitalR][4, 4, 5], 
+       -(1/(\[ScriptCapitalR][2, 4, 5]*\[ScriptCapitalR][5, 4, 4])) == 
+        -\[ScriptCapitalR][4, 4, 5]^(-1), 
+       -(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][4, 5, 2]) == 
+        -\[ScriptCapitalR][4, 6, 3], 
+       -(1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][5, 4, 2])) == 
+        -\[ScriptCapitalR][6, 4, 3]^(-1), 
+       -(\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][4, 5, 4]) == 
+        \[ScriptCapitalR][4, 4, 1], 
+       -(1/(\[ScriptCapitalR][4, 4, 5]*\[ScriptCapitalR][5, 4, 4])) == 
+        \[ScriptCapitalR][4, 4, 1]^(-1), \[ScriptCapitalR][4, 5, 4]^2 == 
+        -\[ScriptCapitalR][4, 5, 2], \[ScriptCapitalR][5, 4, 4]^(-2) == 
+        -\[ScriptCapitalR][5, 4, 2]^(-1), 
+       -(\[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][4, 6, 6]) == 
+        \[ScriptCapitalR][4, 6, 3], 
+       -(1/(\[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][6, 4, 6])) == 
+        \[ScriptCapitalR][6, 4, 3]^(-1), 
+       -(\[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][5, 5, 5]) == 
+        -\[ScriptCapitalR][5, 4, 4], 
+       -(1/(\[ScriptCapitalR][2, 5, 4]*\[ScriptCapitalR][5, 5, 5])) == 
+        -\[ScriptCapitalR][4, 5, 4]^(-1), 
+       -(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 5, 1]) == 
+        \[ScriptCapitalR][5, 6, 3], 
+       -(1/(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][5, 5, 1])) == 
+        \[ScriptCapitalR][6, 5, 3]^(-1), 
+       -(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 5, 5]) == 
+        -\[ScriptCapitalR][5, 6, 6], 
+       -(1/(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][5, 5, 5])) == 
+        -\[ScriptCapitalR][6, 5, 6]^(-1), 
+       -(\[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][5, 5, 5]) == 
+        -\[ScriptCapitalR][5, 4, 2], 
+       -(1/(\[ScriptCapitalR][4, 5, 4]*\[ScriptCapitalR][5, 5, 5])) == 
+        -\[ScriptCapitalR][4, 5, 2]^(-1), \[ScriptCapitalR][5, 5, 5]^2 == 
+        \[ScriptCapitalR][5, 5, 1], \[ScriptCapitalR][5, 5, 5]^(-2) == 
+        \[ScriptCapitalR][5, 5, 1]^(-1), 
+       -(\[ScriptCapitalR][5, 5, 5]*\[ScriptCapitalR][5, 6, 6]) == 
+        \[ScriptCapitalR][5, 6, 3], 
+       -(1/(\[ScriptCapitalR][5, 5, 5]*\[ScriptCapitalR][6, 5, 6])) == 
+        \[ScriptCapitalR][6, 5, 3]^(-1), 
+       -(\[ScriptCapitalR][6, 3, 5]*\[ScriptCapitalR][6, 5, 6]) == 
+        \[ScriptCapitalR][6, 6, 5], 
+       -(1/(\[ScriptCapitalR][3, 6, 5]*\[ScriptCapitalR][5, 6, 6])) == 
+        \[ScriptCapitalR][6, 6, 5]^(-1), 
+       -(\[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 5, 6]) == 
+        \[ScriptCapitalR][6, 4, 3], 
+       -(1/(\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][5, 6, 6])) == 
+        \[ScriptCapitalR][4, 6, 3]^(-1), -\[ScriptCapitalR][6, 5, 6]^2 == 
+        -\[ScriptCapitalR][6, 5, 3], -\[ScriptCapitalR][5, 6, 6]^(-2) == 
+        -\[ScriptCapitalR][5, 6, 3]^(-1), 
+       -(\[ScriptCapitalR][6, 5, 6]*\[ScriptCapitalR][6, 6, 5]) == 
+        \[ScriptCapitalR][6, 6, 1], 
+       -(1/(\[ScriptCapitalR][5, 6, 6]*\[ScriptCapitalR][6, 6, 5])) == 
+        \[ScriptCapitalR][6, 6, 1]^(-1), \[ScriptCapitalR][6, 5, 6]*
+         \[ScriptCapitalR][6, 6, 4] == -\[ScriptCapitalR][6, 6, 2], 
+       1/(\[ScriptCapitalR][5, 6, 6]*\[ScriptCapitalR][6, 6, 4]) == 
+        -\[ScriptCapitalR][6, 6, 2]^(-1), \[ScriptCapitalR][2, 4, 5]*
+         \[ScriptCapitalR][2, 6, 6] == \[ScriptCapitalR][2, 6, 6], 
+       1/(\[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][6, 2, 6]) == 
+        \[ScriptCapitalR][6, 2, 6]^(-1), \[ScriptCapitalR][2, 5, 4]*
+         \[ScriptCapitalR][2, 6, 6] == -\[ScriptCapitalR][2, 6, 6], 
+       1/(\[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][6, 2, 6]) == 
+        -\[ScriptCapitalR][6, 2, 6]^(-1), \[ScriptCapitalR][2, 6, 6]^2 == 
+        \[ScriptCapitalR][2, 2, 1], \[ScriptCapitalR][6, 2, 6]^(-2) == 
+        \[ScriptCapitalR][2, 2, 1]^(-1), -\[ScriptCapitalR][2, 6, 6]^2 == 1, 
+       -\[ScriptCapitalR][6, 2, 6]^(-2) == 1, 
+       -\[ScriptCapitalR][2, 6, 6]^2 == -\[ScriptCapitalR][2, 5, 4], 
+       -\[ScriptCapitalR][6, 2, 6]^(-2) == -\[ScriptCapitalR][5, 2, 4]^(-1), 
+       \[ScriptCapitalR][2, 6, 6]^2 == -\[ScriptCapitalR][2, 4, 5], 
+       \[ScriptCapitalR][6, 2, 6]^(-2) == -\[ScriptCapitalR][4, 2, 5]^(-1), 
+       \[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][3, 6, 4] == 
+        -\[ScriptCapitalR][3, 3, 1], 1/(\[ScriptCapitalR][4, 3, 6]*
+          \[ScriptCapitalR][6, 3, 4]) == -\[ScriptCapitalR][3, 3, 1]^(-1), 
+       \[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][3, 6, 5] == 
+        -\[ScriptCapitalR][3, 3, 2], 1/(\[ScriptCapitalR][4, 3, 6]*
+          \[ScriptCapitalR][6, 3, 5]) == -\[ScriptCapitalR][3, 3, 2]^(-1), 
+       \[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][3, 6, 5] == 
+        \[ScriptCapitalR][3, 6, 4], 1/(\[ScriptCapitalR][4, 3, 6]*
+          \[ScriptCapitalR][6, 3, 5]) == \[ScriptCapitalR][6, 3, 4]^(-1), 
+       \[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][3, 6, 4] == 
+        -\[ScriptCapitalR][3, 6, 5], 1/(\[ScriptCapitalR][4, 3, 6]*
+          \[ScriptCapitalR][6, 3, 4]) == -\[ScriptCapitalR][6, 3, 5]^(-1), 
+       \[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][3, 6, 5] == 
+        -\[ScriptCapitalR][3, 3, 1], 1/(\[ScriptCapitalR][5, 3, 6]*
+          \[ScriptCapitalR][6, 3, 5]) == -\[ScriptCapitalR][3, 3, 1]^(-1), 
+       \[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][3, 6, 4] == 
+        \[ScriptCapitalR][3, 3, 2], 1/(\[ScriptCapitalR][5, 3, 6]*
+          \[ScriptCapitalR][6, 3, 4]) == \[ScriptCapitalR][3, 3, 2]^(-1), 
+       \[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][3, 6, 4] == 
+        -\[ScriptCapitalR][3, 6, 4], 1/(\[ScriptCapitalR][5, 3, 6]*
+          \[ScriptCapitalR][6, 3, 4]) == -\[ScriptCapitalR][6, 3, 4]^(-1), 
+       \[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][3, 6, 5] == 
+        -\[ScriptCapitalR][3, 6, 5], 1/(\[ScriptCapitalR][5, 3, 6]*
+          \[ScriptCapitalR][6, 3, 5]) == -\[ScriptCapitalR][6, 3, 5]^(-1), 
+       -(\[ScriptCapitalR][4, 2, 5]*\[ScriptCapitalR][4, 6, 6]) == 
+        -\[ScriptCapitalR][4, 6, 6], 
+       -(1/(\[ScriptCapitalR][2, 4, 5]*\[ScriptCapitalR][6, 4, 6])) == 
+        -\[ScriptCapitalR][6, 4, 6]^(-1), 
+       -(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][4, 6, 3]) == 
+        \[ScriptCapitalR][4, 4, 1], 
+       -(1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][6, 4, 3])) == 
+        \[ScriptCapitalR][4, 4, 1]^(-1), 
+       -(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][4, 6, 3]) == 
+        \[ScriptCapitalR][4, 5, 2], 
+       -(1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][6, 4, 3])) == 
+        \[ScriptCapitalR][5, 4, 2]^(-1), 
+       -(\[ScriptCapitalR][4, 3, 6]*\[ScriptCapitalR][4, 6, 6]) == 
+        \[ScriptCapitalR][4, 4, 5], 
+       -(1/(\[ScriptCapitalR][3, 4, 6]*\[ScriptCapitalR][6, 4, 6])) == 
+        \[ScriptCapitalR][4, 4, 5]^(-1), \[ScriptCapitalR][4, 5, 4]*
+         \[ScriptCapitalR][4, 6, 6] == -\[ScriptCapitalR][4, 6, 3], 
+       1/(\[ScriptCapitalR][5, 4, 4]*\[ScriptCapitalR][6, 4, 6]) == 
+        -\[ScriptCapitalR][6, 4, 3]^(-1), -\[ScriptCapitalR][4, 6, 6]^2 == 
+        -\[ScriptCapitalR][4, 4, 1], -\[ScriptCapitalR][6, 4, 6]^(-2) == 
+        -\[ScriptCapitalR][4, 4, 1]^(-1), \[ScriptCapitalR][4, 6, 6]^2 == 
+        \[ScriptCapitalR][4, 5, 2], \[ScriptCapitalR][6, 4, 6]^(-2) == 
+        \[ScriptCapitalR][5, 4, 2]^(-1), 
+       -(\[ScriptCapitalR][5, 2, 4]*\[ScriptCapitalR][5, 6, 6]) == 
+        \[ScriptCapitalR][5, 6, 6], 
+       -(1/(\[ScriptCapitalR][2, 5, 4]*\[ScriptCapitalR][6, 5, 6])) == 
+        \[ScriptCapitalR][6, 5, 6]^(-1), 
+       -(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 6, 3]) == 
+        \[ScriptCapitalR][5, 5, 1], 
+       -(1/(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][6, 5, 3])) == 
+        \[ScriptCapitalR][5, 5, 1]^(-1), \[ScriptCapitalR][5, 3, 6]*
+         \[ScriptCapitalR][5, 6, 3] == \[ScriptCapitalR][5, 4, 2], 
+       1/(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][6, 5, 3]) == 
+        \[ScriptCapitalR][4, 5, 2]^(-1), 
+       -(\[ScriptCapitalR][5, 3, 6]*\[ScriptCapitalR][5, 6, 6]) == 
+        \[ScriptCapitalR][5, 4, 4], 
+       -(1/(\[ScriptCapitalR][3, 5, 6]*\[ScriptCapitalR][6, 5, 6])) == 
+        \[ScriptCapitalR][4, 5, 4]^(-1), \[ScriptCapitalR][5, 5, 5]*
+         \[ScriptCapitalR][5, 6, 6] == -\[ScriptCapitalR][5, 6, 3], 
+       1/(\[ScriptCapitalR][5, 5, 5]*\[ScriptCapitalR][6, 5, 6]) == 
+        -\[ScriptCapitalR][6, 5, 3]^(-1), -\[ScriptCapitalR][5, 6, 6]^2 == 
+        -\[ScriptCapitalR][5, 5, 1], -\[ScriptCapitalR][6, 5, 6]^(-2) == 
+        -\[ScriptCapitalR][5, 5, 1]^(-1), -\[ScriptCapitalR][5, 6, 6]^2 == 
+        \[ScriptCapitalR][5, 4, 2], -\[ScriptCapitalR][6, 5, 6]^(-2) == 
+        \[ScriptCapitalR][4, 5, 2]^(-1), 
+       -(\[ScriptCapitalR][6, 2, 6]*\[ScriptCapitalR][6, 6, 5]) == 
+        \[ScriptCapitalR][6, 6, 4], 
+       -(1/(\[ScriptCapitalR][2, 6, 6]*\[ScriptCapitalR][6, 6, 5])) == 
+        \[ScriptCapitalR][6, 6, 4]^(-1), 
+       -(\[ScriptCapitalR][6, 2, 6]*\[ScriptCapitalR][6, 6, 4]) == 
+        -\[ScriptCapitalR][6, 6, 5], 
+       -(1/(\[ScriptCapitalR][2, 6, 6]*\[ScriptCapitalR][6, 6, 4])) == 
+        -\[ScriptCapitalR][6, 6, 5]^(-1), 
+       -(\[ScriptCapitalR][6, 4, 6]*\[ScriptCapitalR][6, 6, 4]) == 
+        \[ScriptCapitalR][6, 6, 1], 
+       -(1/(\[ScriptCapitalR][4, 6, 6]*\[ScriptCapitalR][6, 6, 4])) == 
+        \[ScriptCapitalR][6, 6, 1]^(-1), \[ScriptCapitalR][6, 5, 6]*
+         \[ScriptCapitalR][6, 6, 5] == -\[ScriptCapitalR][6, 6, 1], 
+       1/(\[ScriptCapitalR][5, 6, 6]*\[ScriptCapitalR][6, 6, 5]) == 
+        -\[ScriptCapitalR][6, 6, 1]^(-1)}, {\[ScriptCapitalR][2, 2, 1], 
+       \[ScriptCapitalR][2, 3, 3], \[ScriptCapitalR][2, 4, 5], 
+       \[ScriptCapitalR][2, 5, 4], \[ScriptCapitalR][2, 6, 6], 
+       \[ScriptCapitalR][3, 2, 3], \[ScriptCapitalR][3, 3, 1], 
+       \[ScriptCapitalR][3, 3, 2], \[ScriptCapitalR][3, 4, 6], 
+       \[ScriptCapitalR][3, 5, 6], \[ScriptCapitalR][3, 6, 4], 
+       \[ScriptCapitalR][3, 6, 5], \[ScriptCapitalR][4, 2, 5], 
+       \[ScriptCapitalR][4, 3, 6], \[ScriptCapitalR][4, 4, 1], 
+       \[ScriptCapitalR][4, 4, 5], \[ScriptCapitalR][4, 5, 2], 
+       \[ScriptCapitalR][4, 5, 4], \[ScriptCapitalR][4, 6, 3], 
+       \[ScriptCapitalR][4, 6, 6], \[ScriptCapitalR][5, 2, 4], 
+       \[ScriptCapitalR][5, 3, 6], \[ScriptCapitalR][5, 4, 2], 
+       \[ScriptCapitalR][5, 4, 4], \[ScriptCapitalR][5, 5, 1], 
+       \[ScriptCapitalR][5, 5, 5], \[ScriptCapitalR][5, 6, 3], 
+       \[ScriptCapitalR][5, 6, 6], \[ScriptCapitalR][6, 2, 6], 
+       \[ScriptCapitalR][6, 3, 4], \[ScriptCapitalR][6, 3, 5], 
+       \[ScriptCapitalR][6, 4, 3], \[ScriptCapitalR][6, 4, 6], 
+       \[ScriptCapitalR][6, 5, 3], \[ScriptCapitalR][6, 5, 6], 
+       \[ScriptCapitalR][6, 6, 1], \[ScriptCapitalR][6, 6, 2], 
+       \[ScriptCapitalR][6, 6, 4], \[ScriptCapitalR][6, 6, 5]}, 
+      Anyonica`PolyhedralSystems`PackagePrivate`z, {"NonSingular" -> True, 
+       "Symmetries" -> <|"Transforms" -> {\[ScriptCapitalR][2, 2, 1] -> 
+            \[ScriptCapitalR][2, 2, 1], \[ScriptCapitalR][2, 3, 3] -> 
+            \[ScriptCapitalR][2, 3, 3], \[ScriptCapitalR][2, 4, 5] -> 
+            \[ScriptCapitalR][2, 4, 5], \[ScriptCapitalR][2, 5, 4] -> 
+            \[ScriptCapitalR][2, 5, 4], \[ScriptCapitalR][2, 6, 6] -> 
+            \[ScriptCapitalR][2, 6, 6], \[ScriptCapitalR][3, 2, 3] -> 
+            \[ScriptCapitalR][3, 2, 3], \[ScriptCapitalR][3, 3, 1] -> 
+            \[ScriptCapitalR][3, 3, 1], \[ScriptCapitalR][3, 3, 2] -> 
+            \[ScriptCapitalR][3, 3, 2], \[ScriptCapitalR][3, 4, 6] -> 
+            \[ScriptCapitalR][3, 4, 6], \[ScriptCapitalR][3, 5, 6] -> 
+            \[ScriptCapitalR][3, 5, 6], \[ScriptCapitalR][3, 6, 4] -> 
+            \[ScriptCapitalR][3, 6, 4], \[ScriptCapitalR][3, 6, 5] -> 
+            \[ScriptCapitalR][3, 6, 5], \[ScriptCapitalR][4, 2, 5] -> 
+            \[ScriptCapitalR][4, 2, 5], \[ScriptCapitalR][4, 3, 6] -> 
+            \[ScriptCapitalR][4, 3, 6], \[ScriptCapitalR][4, 4, 1] -> 
+            \[ScriptCapitalR][4, 4, 1], \[ScriptCapitalR][4, 4, 5] -> 
+            \[ScriptCapitalR][4, 4, 5], \[ScriptCapitalR][4, 5, 2] -> 
+            \[ScriptCapitalR][4, 5, 2], \[ScriptCapitalR][4, 5, 4] -> 
+            \[ScriptCapitalR][4, 5, 4], \[ScriptCapitalR][4, 6, 3] -> 
+            \[ScriptCapitalR][4, 6, 3], \[ScriptCapitalR][4, 6, 6] -> 
+            \[ScriptCapitalR][4, 6, 6], \[ScriptCapitalR][5, 2, 4] -> 
+            \[ScriptCapitalR][5, 2, 4], \[ScriptCapitalR][5, 3, 6] -> 
+            \[ScriptCapitalR][5, 3, 6], \[ScriptCapitalR][5, 4, 2] -> 
+            \[ScriptCapitalR][5, 4, 2], \[ScriptCapitalR][5, 4, 4] -> 
+            \[ScriptCapitalR][5, 4, 4], \[ScriptCapitalR][5, 5, 1] -> 
+            \[ScriptCapitalR][5, 5, 1], \[ScriptCapitalR][5, 5, 5] -> 
+            \[ScriptCapitalR][5, 5, 5], \[ScriptCapitalR][5, 6, 3] -> 
+            \[ScriptCapitalR][5, 6, 3], \[ScriptCapitalR][5, 6, 6] -> 
+            \[ScriptCapitalR][5, 6, 6], \[ScriptCapitalR][6, 2, 6] -> 
+            \[ScriptCapitalR][6, 2, 6], \[ScriptCapitalR][6, 3, 4] -> 
+            \[ScriptCapitalR][6, 3, 4], \[ScriptCapitalR][6, 3, 5] -> 
+            \[ScriptCapitalR][6, 3, 5], \[ScriptCapitalR][6, 4, 3] -> 
+            \[ScriptCapitalR][6, 4, 3], \[ScriptCapitalR][6, 4, 6] -> 
+            \[ScriptCapitalR][6, 4, 6], \[ScriptCapitalR][6, 5, 3] -> 
+            \[ScriptCapitalR][6, 5, 3], \[ScriptCapitalR][6, 5, 6] -> 
+            \[ScriptCapitalR][6, 5, 6], \[ScriptCapitalR][6, 6, 1] -> 
+            \[ScriptCapitalR][6, 6, 1], \[ScriptCapitalR][6, 6, 2] -> 
+            \[ScriptCapitalR][6, 6, 2], \[ScriptCapitalR][6, 6, 4] -> 
+            \[ScriptCapitalR][6, 6, 4], \[ScriptCapitalR][6, 6, 5] -> 
+            \[ScriptCapitalR][6, 6, 5]}, "Symbols" -> {g}|>, 
+       "SimplifyIntermediateResultsBy" -> RootReduce, 
+       "PreEqualCheck" -> RootReduce}}, SelectWithContents -> True, 
+     Selectable -> False]], "Input"]}]
