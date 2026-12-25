@@ -1,0 +1,37 @@
+# Copy to negishi.conf (same folder as negishi_search.sh) and edit.
+# Anything left out keeps the default written at the top of negishi_search.sh.
+# "./negishi_search.sh start" prints what these settings take from the account before it submits.
+
+ACCOUNT=""                          # the account name the command "slist" shows. Required
+SSH_KEY="$HOME/.ssh/fusion_deploy_key"   # the deploy key (private half) for the GitHub repository
+
+# ---- how much of the account the search may use
+QOS=normal                          # normal:  ordinary jobs. Their cores are taken out of the account's
+                                    #          cores while they run. A ring is never cut off by the end of a job
+                                    # standby: idle cores only, nothing is taken out of the account, but a
+                                    #          job ends after 4 hours and the 1 TB nodes are not used
+MAX_CORES=64                        # most cores the search has in jobs on the regular nodes at any time.
+                                    # Set this to the share of the account that you may use (see slist)
+LEVELS="16x8 64x2 128x1"            # job sizes as CORESxJOBS, smallest first. A job gets about 2 GB per core,
+                                    # so these are 32, 128 and 256 GB. Every ring starts in the smallest
+                                    # size; a ring that runs out of memory goes to the next one.
+                                    # No size may be larger than MAX_CORES
+HIGHMEM=yes                         # yes: a ring that runs out of memory in the largest size above goes to
+                                    # a 1 TB node (one job of 128 cores, 24 hours at most). While that job
+                                    # runs, nobody else in the account can use the 1 TB nodes. no: never
+
+# ---- per ring
+MAX_RING_SECONDS=21600              # 6 hours per ring in each job size
+# LONG_RINGS="7_1_4_7=72000"        # rings with a time of their own, as CODE=SECONDS, separated by spaces.
+                                    # 7_1_4_7 took 16.1 hours on the office machine
+MEMORY_PERCENT=90                   # share of the job's memory that MemoryConstrained allows
+MAX_ATTEMPTS=2                      # crashes per ring before it is marked failed
+
+# ---- Anyonica: the commit of the develop branch that was checked on 2026-12-24
+ANYONICA_DIR="$HOME/Anyonica"       # "./negishi_search.sh anyonica" fetches it into this folder (about
+                                    # 750 MB). In the home folder, because scratch deletes unused files
+ANYONICA_COMMIT=d327caabb5e5cf6ea969c70839ab4d9c9ae9ffad
+ANYONICA_VERSION=0.9.29.0           # no ring is started unless Anyonica reports this version
+
+# MATHEMATICA_MODULE="mathematica/14.1"   # left out: the default version of "module load mathematica"
+# BASEDIR="$RCAC_SCRATCH/FusionCatSearch" # left out: the folder this file is in

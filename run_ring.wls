@@ -84,10 +84,6 @@ freshDirectory[ dir_ ] :=
 		dir
 	);
 
-(* DeleteEquivalentSolutions aborts if the solutions have zeros at different positions *)
-uniqueSolutions[ soln_, r_ ] :=
-	Join @@ ( DeleteEquivalentSolutions[ #, r ]& /@ GatherBy[ soln, Position[ _ -> 0 ] ] );
-
 computeRing[ code_, dir_ ] :=
 	Module[ { r, file, t0, t1, t2, t3, t4, rawSol, pentSol, hexSol, pivSol, fullSol },
 		r    = FRBC @ code;
@@ -110,20 +106,24 @@ computeRing[ code_, dir_ ] :=
 				)
 			];
 
-		(* Stage 1: fusion categories *)
+		(* Stage 1: fusion categories.
+		   From Anyonica 0.9.29.0 on, DeleteEquivalentSolutions itself deals with solutions whose
+		   zeros are at different positions, and also compares solutions whose zero patterns are
+		   mapped to each other by an automorphism of the ring. Do not run this with an older
+		   Anyonica: there it aborts on such solutions *)
 		stage[ "stage 1: unique pentagon solutions" ];
 		{ t1, pentSol } =
 			checkpoint[
 				file @ "unique_pentagon_solutions.wxf",
 				AbsoluteTiming @
 				SimplifyValues[RootReduce][
-					ToUnitaryGauge[ r, # ]& /@ uniqueSolutions[ rawSol, r ]
+					ToUnitaryGauge[ r, # ]& /@ DeleteEquivalentSolutions[ rawSol, r ]
 				]
 			];
 
 		(* Stage 2: braided fusion categories. hexSol[[i]] are the braidings of pentSol[[i]] *)
 		stage[ "stage 2: hexagon solutions" ];
-		{ t2, hexSol } =
+		{ t2, hexSol0 } =
 			checkpoint[
 				file @ "unique_hexagon_solutions.wxf",
 				(
@@ -149,6 +149,13 @@ computeRing[ code_, dir_ ] :=
 					]
 				)
 			];
+
+    hexSol =
+      Table[
+        If[ FilterRRules[hs] === { }, { pentSol[[i]] }, hexSol0[[i]] ]
+        ,
+        {i, Length @ hexSol0}
+      ];
 
 		(* Stage 3: pivotal fusion categories. pivSol[[i]] are the pivotal structures of pentSol[[i]] *)
 		stage[ "stage 3: pivotal structures" ];
