@@ -1,0 +1,237 @@
+Notebook[
+ {Cell[BoxData[RowBox[
+     {"{", RowBox[{RowBox[{"{", RowBox[{InterpretationBox[
+             RowBox[{TagBox["SparseArray", "SummaryHead"], "[", 
+               DynamicModuleBox[{Typeset`open$$ = False, 
+                 Typeset`embedState$$ = "Ready"}, TemplateBox[
+                 {PaneSelectorBox[{False -> GridBox[{{PaneBox[ButtonBox[
+                          DynamicBox[FEPrivate`FrontEndResource["FEBitmaps", 
+                          "SummaryBoxOpener"]], ButtonFunction :> 
+                          (Typeset`open$$ = True), Appearance -> None, 
+                          BaseStyle -> {}, Evaluator -> Automatic, Method -> 
+                          "Preemptive"], Alignment -> {Center, Center}, 
+                         ImageSize -> Dynamic[{Automatic, 3.5*(CurrentValue[
+                          "FontCapHeight"]/AbsoluteCurrentValue[
+                          Magnification])}]], GraphicsBox[RasterBox[
+                          {{{0.235431, 0.32765, 0.833291}, {0.235431, 
+                          0.32765, 0.833291}, {0.235431, 0.32765, 0.833291}, 
+                          {0.2650188809523809, 0.5385256428571428, 
+                          0.9214924642857142}, {0.47472128571428546, 
+                          0.7650919999999999, 0.9831473928571428}, 
+                          {0.24282797023809521, 0.3803689107142856, 
+                          0.8553413660714285}, {0.26873724107142855, 
+                          0.20135488035714283, 0.7238161875}, {0.235431, 
+                          0.32765, 0.833291}}, {{0.235431, 0.32765, 
+                          0.833291}, {0.235431, 0.32765, 0.833291}, 
+                          {0.24653308035714286, 0.2855516267857143, 
+                          0.7967993958333333}, {0.29094140178571426, 
+                          0.11715813392857141, 0.6508329791666667}, {0.16791, 
+                          0., 0.301671}, {0.2576351607142857, 
+                          0.2434532535714285, 0.7603077916666666}, 
+                          {0.2724158511904762, 0.5912445535714285, 
+                          0.9435428303571428}, {0.235431, 0.32765, 
+                          0.833291}}, {{0.235431, 0.32765, 0.833291}, 
+                          {0.235431, 0.32765, 0.833291}, {0.235431, 0.32765, 
+                          0.833291}, {0.26873724107142855, 
+                          0.20135488035714283, 0.7238161875}, 
+                          {0.2729797142857142, 0.046295009523809515, 
+                          0.5304534761904762}, {0.24653308035714286, 
+                          0.2855516267857143, 0.7967993958333333}, 
+                          {0.2502249404761904, 0.4330878214285712, 
+                          0.877391732142857}, {0.24282797023809521, 
+                          0.3803689107142856, 0.8553413660714285}}, 
+                          {{0.235431, 0.32765, 0.833291}, {0.235431, 0.32765, 
+                          0.833291}, {0.235431, 0.32765, 0.833291}, 
+                          {0.27983932142857143, 0.1592565071428571, 
+                          0.6873245833333333}, {0.2204448571428571, 
+                          0.023147504761904757, 0.4160622380952381}, 
+                          {0.24653308035714286, 0.2855516267857143, 
+                          0.7967993958333333}, {0.2576219107142857, 
+                          0.4858067321428571, 0.8994420982142857}, {0.235431, 
+                          0.32765, 0.833291}}, {{0.24653308035714286, 
+                          0.2855516267857143, 0.7967993958333333}, {0.235431, 
+                          0.32765, 0.833291}, {0.235431, 0.32765, 0.833291}, 
+                          {0.2576351607142857, 0.2434532535714285, 
+                          0.7603077916666666}, {0.29473242857142856, 
+                          0.05587952321428571, 0.5778185982142857}, 
+                          {0.24653308035714286, 0.2855516267857143, 
+                          0.7967993958333333}, {0.2502249404761904, 
+                          0.4330878214285712, 0.877391732142857}, {0.235431, 
+                          0.32765, 0.833291}}}, {{0, 0}, {8, 5}}, {0, 1}], 
+                         AspectRatio -> 1, Axes -> False, Frame -> False, 
+                         FrameLabel -> {None, None}, FrameStyle -> Directive[
+                          Opacity[0.5], Thickness[Tiny], RGBColor[0.368417, 
+                          0.506779, 0.709798]], FrameTicks -> {{None, None}, 
+                          {None, None}}, GridLinesStyle -> Directive[
+                          GrayLevel[0.5, 0.4]], ImageSize -> Dynamic[
+                          {Automatic, 3.5*(CurrentValue["FontCapHeight"]/
+                          AbsoluteCurrentValue[Magnification])}], Method -> 
+                          {"GridLinesInFront" -> True, "AxisPadding" -> 
+                          Scaled[0.02], "DefaultBoundaryStyle" -> Automatic, 
+                          "DefaultGraphicsInteraction" -> {"Version" -> 1.2, 
+                          "TrackMousePosition" -> {True, False}, "Effects" -> 
+                          {"Highlight" -> {"ratio" -> 2}, "HighlightPoint" -> 
+                          {"ratio" -> 2}, "Droplines" -> 
+                          {"freeformCursorMode" -> True, "placement" -> 
+                          {"x" -> "All", "y" -> "None"}}}}, 
+                          "DefaultPlotStyle" -> Automatic, "DomainPadding" -> 
+                          Scaled[0.02], "RangePadding" -> Scaled[0.05]}], 
+                        GridBox[{{RowBox[{TagBox["\"Specified elements: \"", 
+                          "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                          TagBox["23", "SummaryItem"]}]}, {RowBox[{TagBox[
+                          "\"Dimensions: \"", "SummaryItemAnnotation"], 
+                          "\[InvisibleSpace]", TagBox[RowBox[{"{", RowBox[
+                          {"5", ",", "8"}], "}"}], "SummaryItem"]}]}}, 
+                         GridBoxAlignment -> {"Columns" -> {{Left}}, 
+                          "Rows" -> {{Automatic}}}, AutoDelete -> False, 
+                         GridBoxItemSize -> {"Columns" -> {{Automatic}}, 
+                          "Rows" -> {{Automatic}}}, GridBoxSpacings -> 
+                          {"Columns" -> {{2}}, "Rows" -> {{Automatic}}}, 
+                         BaseStyle -> {ShowStringCharacters -> False, 
+                          NumberMarks -> False, PrintPrecision -> 3, 
+                          ShowSyntaxStyles -> False}]}}, GridBoxAlignment -> 
+                       {"Columns" -> {{Left}}, "Rows" -> {{Top}}}, 
+                      AutoDelete -> False, GridBoxItemSize -> {"Columns" -> 
+                         {{Automatic}}, "Rows" -> {{Automatic}}}, 
+                      BaselinePosition -> {1, 1}], True -> GridBox[
+                      {{PaneBox[ButtonBox[DynamicBox[
+                          FEPrivate`FrontEndResource["FEBitmaps", 
+                          "SummaryBoxCloser"]], ButtonFunction :> 
+                          (Typeset`open$$ = False), Appearance -> None, 
+                          BaseStyle -> {}, Evaluator -> Automatic, Method -> 
+                          "Preemptive"], Alignment -> {Center, Center}, 
+                         ImageSize -> Dynamic[{Automatic, 3.5*(CurrentValue[
+                          "FontCapHeight"]/AbsoluteCurrentValue[
+                          Magnification])}]], GraphicsBox[RasterBox[
+                          {{{0.235431, 0.32765, 0.833291}, {0.235431, 
+                          0.32765, 0.833291}, {0.235431, 0.32765, 0.833291}, 
+                          {0.2650188809523809, 0.5385256428571428, 
+                          0.9214924642857142}, {0.47472128571428546, 
+                          0.7650919999999999, 0.9831473928571428}, 
+                          {0.24282797023809521, 0.3803689107142856, 
+                          0.8553413660714285}, {0.26873724107142855, 
+                          0.20135488035714283, 0.7238161875}, {0.235431, 
+                          0.32765, 0.833291}}, {{0.235431, 0.32765, 
+                          0.833291}, {0.235431, 0.32765, 0.833291}, 
+                          {0.24653308035714286, 0.2855516267857143, 
+                          0.7967993958333333}, {0.29094140178571426, 
+                          0.11715813392857141, 0.6508329791666667}, {0.16791, 
+                          0., 0.301671}, {0.2576351607142857, 
+                          0.2434532535714285, 0.7603077916666666}, 
+                          {0.2724158511904762, 0.5912445535714285, 
+                          0.9435428303571428}, {0.235431, 0.32765, 
+                          0.833291}}, {{0.235431, 0.32765, 0.833291}, 
+                          {0.235431, 0.32765, 0.833291}, {0.235431, 0.32765, 
+                          0.833291}, {0.26873724107142855, 
+                          0.20135488035714283, 0.7238161875}, 
+                          {0.2729797142857142, 0.046295009523809515, 
+                          0.5304534761904762}, {0.24653308035714286, 
+                          0.2855516267857143, 0.7967993958333333}, 
+                          {0.2502249404761904, 0.4330878214285712, 
+                          0.877391732142857}, {0.24282797023809521, 
+                          0.3803689107142856, 0.8553413660714285}}, 
+                          {{0.235431, 0.32765, 0.833291}, {0.235431, 0.32765, 
+                          0.833291}, {0.235431, 0.32765, 0.833291}, 
+                          {0.27983932142857143, 0.1592565071428571, 
+                          0.6873245833333333}, {0.2204448571428571, 
+                          0.023147504761904757, 0.4160622380952381}, 
+                          {0.24653308035714286, 0.2855516267857143, 
+                          0.7967993958333333}, {0.2576219107142857, 
+                          0.4858067321428571, 0.8994420982142857}, {0.235431, 
+                          0.32765, 0.833291}}, {{0.24653308035714286, 
+                          0.2855516267857143, 0.7967993958333333}, {0.235431, 
+                          0.32765, 0.833291}, {0.235431, 0.32765, 0.833291}, 
+                          {0.2576351607142857, 0.2434532535714285, 
+                          0.7603077916666666}, {0.29473242857142856, 
+                          0.05587952321428571, 0.5778185982142857}, 
+                          {0.24653308035714286, 0.2855516267857143, 
+                          0.7967993958333333}, {0.2502249404761904, 
+                          0.4330878214285712, 0.877391732142857}, {0.235431, 
+                          0.32765, 0.833291}}}, {{0, 0}, {8, 5}}, {0, 1}], 
+                         AspectRatio -> 1, Axes -> False, Frame -> False, 
+                         FrameLabel -> {None, None}, FrameStyle -> Directive[
+                          Opacity[0.5], Thickness[Tiny], RGBColor[0.368417, 
+                          0.506779, 0.709798]], FrameTicks -> {{None, None}, 
+                          {None, None}}, GridLinesStyle -> Directive[
+                          GrayLevel[0.5, 0.4]], ImageSize -> Dynamic[
+                          {Automatic, 3.5*(CurrentValue["FontCapHeight"]/
+                          AbsoluteCurrentValue[Magnification])}], Method -> 
+                          {"GridLinesInFront" -> True, "AxisPadding" -> 
+                          Scaled[0.02], "DefaultBoundaryStyle" -> Automatic, 
+                          "DefaultGraphicsInteraction" -> {"Version" -> 1.2, 
+                          "TrackMousePosition" -> {True, False}, "Effects" -> 
+                          {"Highlight" -> {"ratio" -> 2}, "HighlightPoint" -> 
+                          {"ratio" -> 2}, "Droplines" -> 
+                          {"freeformCursorMode" -> True, "placement" -> 
+                          {"x" -> "All", "y" -> "None"}}}}, 
+                          "DefaultPlotStyle" -> Automatic, "DomainPadding" -> 
+                          Scaled[0.02], "RangePadding" -> Scaled[0.05]}], 
+                        GridBox[{{RowBox[{TagBox["\"Specified elements: \"", 
+                          "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                          TagBox["23", "SummaryItem"]}]}, {RowBox[{TagBox[
+                          "\"Dimensions: \"", "SummaryItemAnnotation"], 
+                          "\[InvisibleSpace]", TagBox[RowBox[{"{", RowBox[
+                          {"5", ",", "8"}], "}"}], "SummaryItem"]}]}, 
+                          {RowBox[{TagBox["\"Default: \"", 
+                          "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                          TagBox["0", "SummaryItem"]}]}, {RowBox[{TagBox[
+                          "\"Density: \"", "SummaryItemAnnotation"], 
+                          "\[InvisibleSpace]", TagBox["0.575`", 
+                          "SummaryItem"]}]}, {RowBox[{TagBox["\"Elements:\"", 
+                          "SummaryItemAnnotation"], "\[InvisibleSpace]", 
+                          TagBox["\"\"", "SummaryItem"]}]}, {TagBox[TagBox[
+                          GridBox[{{RowBox[{RowBox[{"{", RowBox[{"1", ",", 
+                          "1"}], "}"}], "\[Rule]", StyleBox[PaneBox[RowBox[
+                          {"-", "1"}], ContentPadding -> False, 
+                          FrameMargins -> 0, StripOnInput -> True, 
+                          BaselinePosition -> Baseline, ImageSize -> 
+                          {{1, 300}, Automatic}], LineBreakWithin -> 
+                          False]}]}, {RowBox[{RowBox[{"{", RowBox[{"1", ",", 
+                          "4"}], "}"}], "\[Rule]", StyleBox[PaneBox[RowBox[
+                          {"-", "2"}], ContentPadding -> False, 
+                          FrameMargins -> 0, StripOnInput -> True, 
+                          BaselinePosition -> Baseline, ImageSize -> 
+                          {{1, 300}, Automatic}], LineBreakWithin -> 
+                          False]}]}, {RowBox[{RowBox[{"{", RowBox[{"1", ",", 
+                          "5"}], "}"}], "\[Rule]", StyleBox[PaneBox[RowBox[
+                          {"-", "9"}], ContentPadding -> False, 
+                          FrameMargins -> 0, StripOnInput -> True, 
+                          BaselinePosition -> Baseline, ImageSize -> 
+                          {{1, 300}, Automatic}], LineBreakWithin -> 
+                          False]}]}, {RowBox[{RowBox[{"{", RowBox[{"1", ",", 
+                          "6"}], "}"}], "\[Rule]", StyleBox[PaneBox[RowBox[
+                          {"-", "1"}], ContentPadding -> False, 
+                          FrameMargins -> 0, StripOnInput -> True, 
+                          BaselinePosition -> Baseline, ImageSize -> 
+                          {{1, 300}, Automatic}], LineBreakWithin -> 
+                          False]}]}, {ItemBox["\"\[VerticalEllipsis]\"", 
+                          Alignment -> Center, StripOnInput -> False]}}, 
+                          GridBoxAlignment -> {"Columns" -> {{Left}}}, 
+                          DefaultBaseStyle -> "Column", GridBoxItemSize -> 
+                          {"Columns" -> {{Automatic}}, "Rows" -> 
+                          {{Automatic}}}], "Column"], "SummaryItem"]}}, 
+                         GridBoxAlignment -> {"Columns" -> {{Left}}, 
+                          "Rows" -> {{Automatic}}}, AutoDelete -> False, 
+                         GridBoxItemSize -> {"Columns" -> {{Automatic}}, 
+                          "Rows" -> {{Automatic}}}, GridBoxSpacings -> 
+                          {"Columns" -> {{2}}, "Rows" -> {{Automatic}}}, 
+                         BaseStyle -> {ShowStringCharacters -> False, 
+                          NumberMarks -> False, PrintPrecision -> 3, 
+                          ShowSyntaxStyles -> False}]}}, GridBoxAlignment -> 
+                       {"Columns" -> {{Left}}, "Rows" -> {{Top}}}, 
+                      AutoDelete -> False, GridBoxItemSize -> {"Columns" -> 
+                         {{Automatic}}, "Rows" -> {{Automatic}}}, 
+                      BaselinePosition -> {1, 1}]}, Dynamic[Typeset`open$$], 
+                   ImageSize -> Automatic]}, "SummaryPanel"], 
+                DynamicModuleValues :> {}], "]"}], SparseArray[Automatic, {5, 
+              8}, 0, {1, {{0, 5, 9, 14, 19, 23}, {{1}, {4}, {5}, {6}, {7}, 
+                {4}, {5}, {6}, {7}, {4}, {5}, {6}, {7}, {8}, {3}, {4}, {5}, 
+                {6}, {7}, {4}, {5}, {6}, {7}}}, {-1, -2, -9, -1, 2, -4, -16, 
+               -1, 3, -3, -10, -1, 2, 1, -1, -5, -22, -2, 5, 4, 16, 1, -3}}], 
+             Selectable -> False, Editable -> False, SelectWithContents -> 
+              True], ",", RowBox[{"{", RowBox[{"1", ",", RowBox[{"-", "1"}], 
+                ",", "1", ",", "1", ",", RowBox[{"-", "1"}]}], "}"}]}], 
+          "}"}], ",", "z39", ",", RowBox[
+         {"{", RowBox[{RowBox[{"\"OrthogonalTo\"", "\[Rule]", "None"}], ",", 
+            RowBox[{"\"SimplifyIntermediateResultsBy\"", "\[Rule]", 
+              "RootReduce"}]}], "}"}]}], "}"}]], "Input"]}]
