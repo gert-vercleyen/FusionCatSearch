@@ -1,0 +1,1332 @@
+Notebook[{Cell["Log created at Fri 25 Dec 2026 16:43:37", "Chapter"], 
+  Cell[CellGroupData[
+    {Cell[TextData[
+       {StyleBox["Start 212\nSolveMultiplicityFreeHexagonEquations[ ", 
+         "Input"], StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+             {"./Data/SMFHEArguments_212.nb", None}, 
+             "./Data/SMFHEArguments_212.nb"}, "HyperlinkDefault"]], "Input"], 
+         "Input"], StyleBox[", ", "Input"], {StyleBox["Knowns -> ", "Input"], 
+         StyleBox[Cell[BoxData[TemplateBox[{"Knowns", 
+              {"./Data/SMFHEArguments_212.nb", None}, 
+              "./Data/SMFHEArguments_212.nb"}, "HyperlinkDefault"]], 
+           "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+      CellTags -> {"$212", "Start"}], 
+     Cell[CellGroupData[
+       {Cell[TextData[{StyleBox[
+            "Start 213\nMultiplicityFreeHexagonGroebnerSystems[ ", "Input"], 
+           StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+                {"./Data/Arguments_213.nb", None}, 
+                "./Data/Arguments_213.nb"}, "HyperlinkDefault"]], "Input"], 
+            "Input"], StyleBox[", ", "Input"], StyleBox[
+            Cell[BoxData[TemplateBox[{"Var", {"./Data/Arguments_213.nb", 
+                 None}, "./Data/Arguments_213.nb"}, "HyperlinkDefault"]], 
+             "Input"], "Input"], StyleBox[", ", "Input"], 
+           {StyleBox["Knowns -> ", "Input"], StyleBox[
+             Cell[BoxData[TemplateBox[{"Knowns", {"./Data/Arguments_213.nb", 
+                  None}, "./Data/Arguments_213.nb"}, "HyperlinkDefault"]], 
+              "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+         CellTags -> {"$213", "Start"}], Cell[CellGroupData[
+          {Cell[TextData[{StyleBox["Start 214\nPrepareHexagonSolverInput[ ", 
+               "Input"], StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+                   {"./Data/Ring_214.nb", None}, "./Data/Ring_214.nb"}, 
+                  "HyperlinkDefault"]], "Input"], "Input"], StyleBox[", ", 
+               "Input"], {StyleBox["Knowns -> ", "Input"], StyleBox[
+                Cell[BoxData[TemplateBox[{"Knowns", {"./Data/Ring_214.nb", 
+                     None}, "./Data/Ring_214.nb"}, "HyperlinkDefault"]], 
+                 "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+            CellTags -> {"$214", "Start"}], Cell[TextData[
+             {StyleBox["Assuming that some ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"value(s)", {"./Data/Knowns_214.nb", 
+                    None}, "./Data/Knowns_214.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[" are known.", "Input"]}], 
+            "Text", CellTags -> {"$214", "Info"}], 
+           Cell[CellGroupData[{Cell[TextData[{StyleBox[
+                  "Start 215\nRestrictMultiplicativeSymmetries[ ", "Input"], 
+                 StyleBox[Cell[BoxData[TemplateBox[{"Symmetries", 
+                      {"./Data/RMSArguments_215.nb", None}, 
+                      "./Data/RMSArguments_215.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Vars", 
+                      {"./Data/RMSArguments_215.nb", None}, 
+                      "./Data/RMSArguments_215.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Symbol", 
+                      {"./Data/RMSArguments_215.nb", None}, 
+                      "./Data/RMSArguments_215.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[" ]", "Input"]}], "Text", 
+               CellTags -> {"$215", "Start"}], Cell[TextData[
+                {StyleBox[Cell[BoxData[TemplateBox[{"Substituting", 
+                      {"./Data/Substitution_216.nb", None}, 
+                      "./Data/Substitution_216.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+               "Text", CellTags -> {"$216", "Info"}], Cell[CellGroupData[
+                {Cell[TextData[{StyleBox["Start 217\nSolveModZSpace[ ", 
+                     "Input"], StyleBox[Cell[BoxData[TemplateBox[{"System", 
+                         {"./Data/System_217.nb", None}, 
+                         "./Data/System_217.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" ]", "Input"]}], "Text", 
+                  CellTags -> {"$217", "Start"}], Cell[TextData[
+                   {StyleBox["Computed ", "Input"], StyleBox[Cell[BoxData[
+                       TemplateBox[{"Smith Decomposition", 
+                         {"./Data/SmithDecomposition_217.nb", None}, 
+                         "./Data/SmithDecomposition_217.nb"}, 
+                        "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                     ".", "Input"]}], "Text", CellTags -> {"$217", "Info"}], 
+                 Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                         {"./Data/Results_217.nb", None}, 
+                         "./Data/Results_217.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[
+                     "\nElapsed time: 0.095467\n", "Input"], StyleBox[
+                     "End 217", "Input"]}], "Text", CellTags -> {"$217", 
+                    "End"}]}, Open]], Cell[TextData[{StyleBox[
+                  Cell[BoxData[TemplateBox[{"Results", 
+                      {"./Data/Results_215.nb", None}, 
+                      "./Data/Results_215.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox["\nElapsed time: 0.510036\n", 
+                  "Input"], StyleBox["End 215", "Input"]}], "Text", 
+               CellTags -> {"$215", "End"}]}, Open]], 
+           Cell[TextData[{StyleBox["Generated reduced set of ", "Input"], 
+              StyleBox[Cell[BoxData[TemplateBox[{"symmetries", 
+                   {"./Data/Symmetries_214.nb", None}, 
+                   "./Data/Symmetries_214.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[
+               " using the assumption that the known values are fixed.", 
+               "Input"]}], "Text", CellTags -> {"$214", "Info"}], 
+           Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                   {"./Data/Results_214.nb", None}, "./Data/Results_214.nb"}, 
+                  "HyperlinkDefault"]], "Input"], "Input"], 
+              StyleBox["\nElapsed time: 0.706586\n", "Input"], 
+              StyleBox["End 214", "Input"]}], "Text", CellTags -> 
+             {"$214", "End"}]}, Open]], Cell[CellGroupData[
+          {Cell[TextData[{StyleBox["Start 218\nReduceByBinomials[ ", 
+               "Input"], StyleBox[Cell[BoxData[TemplateBox[{"SumEquations", 
+                   {"./Data/Arguments_218.nb", None}, 
+                   "./Data/Arguments_218.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"BinomialEquations", 
+                   {"./Data/Arguments_218.nb", None}, 
+                   "./Data/Arguments_218.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"Variables", {"./Data/Arguments_218.nb", 
+                    None}, "./Data/Arguments_218.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"Symbol", {"./Data/Arguments_218.nb", 
+                    None}, "./Data/Arguments_218.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], 
+              {StyleBox["NonSingular -> ", "Input"], StyleBox["True", 
+                "Input"]}, StyleBox[", ", "Input"], {StyleBox[
+                "Symmetries -> ", "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                   {"Symmetries", {"./Data/Arguments_218.nb", None}, 
+                    "./Data/Arguments_218.nb"}, "HyperlinkDefault"]], 
+                 "Input"], "Input"]}, StyleBox[", ", "Input"], 
+              {StyleBox["SimplifyIntermediateResultsBy -> ", "Input"], 
+               StyleBox["RootReduce", "Input"]}, StyleBox[", ", "Input"], 
+              {StyleBox["PreEqualCheck -> ", "Input"], StyleBox["RootReduce", 
+                "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+            CellTags -> {"$218", "Start"}], Cell["Started reducing system of \
+30 equations containing sums by using 212 binomial equations. Total number of \
+variables: 29.", "Text", CellTags -> {"$218", "Info"}], 
+           Cell[CellGroupData[{Cell[TextData[{StyleBox[
+                  "Start 219\nSolveAndUpdate[ ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"BinEqns", 
+                      {"./Data/Arguments_219.nb", None}, 
+                      "./Data/Arguments_219.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"NonBinEqns", 
+                      {"./Data/Arguments_219.nb", None}, 
+                      "./Data/Arguments_219.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Variables", 
+                      {"./Data/Arguments_219.nb", None}, 
+                      "./Data/Arguments_219.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Symbol", 
+                      {"./Data/Arguments_219.nb", None}, 
+                      "./Data/Arguments_219.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], 
+                 {StyleBox["NonSingular -> ", "Input"], StyleBox["True", 
+                   "Input"]}, StyleBox[", ", "Input"], {StyleBox[
+                   "Symmetries -> ", "Input"], StyleBox[Cell[BoxData[
+                     TemplateBox[{"Symmetries", {"./Data/Arguments_219.nb", 
+                        None}, "./Data/Arguments_219.nb"}, 
+                      "HyperlinkDefault"]], "Input"], "Input"]}, 
+                 StyleBox[", ", "Input"], {StyleBox[
+                   "SimplifyIntermediateResultsBy -> ", "Input"], 
+                  StyleBox["RootReduce", "Input"]}, StyleBox[", ", "Input"], 
+                 {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                   "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+               "Text", CellTags -> {"$219", "Start"}], Cell[CellGroupData[
+                {Cell[TextData[{StyleBox[
+                     "Start 222\nSolveNonSingularBinomialSystem[ ", "Input"], 
+                    StyleBox[Cell[BoxData[TemplateBox[{"Equations", 
+                         {"./Data/Arguments_222.nb", None}, 
+                         "./Data/Arguments_222.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                     Cell[BoxData[TemplateBox[{"Variables", 
+                         {"./Data/Arguments_222.nb", None}, 
+                         "./Data/Arguments_222.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                     Cell[BoxData[TemplateBox[{"Param", 
+                         {"./Data/Arguments_222.nb", None}, 
+                         "./Data/Arguments_222.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], 
+                    {StyleBox["Symmetries -> ", "Input"], StyleBox[
+                      Cell[BoxData[TemplateBox[{"Symmetries", 
+                          {"./Data/Arguments_222.nb", None}, 
+                          "./Data/Arguments_222.nb"}, "HyperlinkDefault"]], 
+                       "Input"], "Input"]}, StyleBox[", ", "Input"], 
+                    {StyleBox["SimplifyIntermediateResultsBy -> ", "Input"], 
+                     StyleBox["RootReduce", "Input"]}, StyleBox[", ", 
+                     "Input"], {StyleBox["PreEqualCheck -> ", "Input"], 
+                     StyleBox["RootReduce", "Input"]}, StyleBox[" ]", 
+                     "Input"]}], "Text", CellTags -> {"$222", "Start"}], 
+                 Cell[
+                  "Started solving 212 binomial equations in 29 variables.", 
+                  "Text", CellTags -> {"$222", "Info"}], Cell[TextData[
+                   {StyleBox[Cell[BoxData[TemplateBox[{"Substituting", 
+                         {"./Data/Substitution_223.nb", None}, 
+                         "./Data/Substitution_223.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+                  "Text", CellTags -> {"$223", "Info"}], Cell[CellGroupData[
+                   {Cell[TextData[{StyleBox["Start 224\nConsistentQ[ ", 
+                        "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                          {"Equations", {"./Data/CQArguments_224.nb", None}, 
+                          "./Data/CQArguments_224.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       StyleBox[Cell[BoxData[TemplateBox[{"Test", 
+                          {"./Data/CQArguments_224.nb", None}, 
+                          "./Data/CQArguments_224.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                         "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                     "Text", CellTags -> {"$224", "Start"}], Cell[TextData[
+                      {StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_224.nb", None}, 
+                          "./Data/Results_224.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[
+                        "\nElapsed time: 0.005131\n", "Input"], StyleBox[
+                        "End 224", "Input"]}], "Text", CellTags -> {"$224", 
+                       "End"}]}, Open]], Cell[TextData[{StyleBox[Cell[
+                      BoxData[TemplateBox[{"Substituting", 
+                         {"./Data/Substitution_225.nb", None}, 
+                         "./Data/Substitution_225.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+                  "Text", CellTags -> {"$225", "Info"}], Cell[CellGroupData[
+                   {Cell[TextData[{StyleBox["Start 226\nSolveSemiLinModZ[ ", 
+                        "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                          {"System", {"./Data/Arguments_226.nb", None}, 
+                          "./Data/Arguments_226.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       StyleBox[Cell[BoxData[TemplateBox[{"Param", 
+                          {"./Data/Arguments_226.nb", None}, 
+                          "./Data/Arguments_226.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       {StyleBox["OrthogonalTo -> ", "Input"], StyleBox[
+                         "None", "Input"]}, StyleBox[", ", "Input"], 
+                       {StyleBox["SimplifyIntermediateResultsBy -> ", 
+                         "Input"], StyleBox["RootReduce", "Input"]}, 
+                       StyleBox[", ", "Input"], {StyleBox[
+                         "PreEqualCheck -> ", "Input"], StyleBox[
+                         "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                     "Text", CellTags -> {"$226", "Start"}], Cell[TextData[
+                      {StyleBox["Computed ", "Input"], StyleBox[Cell[BoxData[
+                          TemplateBox[{"Smith Decomposition", 
+                          {"./Data/SmithDecomposition_226.nb", None}, 
+                          "./Data/SmithDecomposition_226.nb"}, 
+                          "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                        ".", "Input"]}], "Text", CellTags -> {"$226", 
+                       "Info"}], Cell[CellGroupData[{Cell[TextData[
+                         {StyleBox["Start 227\nConsistentQ[ ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"RHS", 
+                          {"./Data/CQArguments_227.nb", None}, 
+                          "./Data/CQArguments_227.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"Rank", 
+                          {"./Data/CQArguments_227.nb", None}, 
+                          "./Data/CQArguments_227.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"Test", 
+                          {"./Data/CQArguments_227.nb", None}, 
+                          "./Data/CQArguments_227.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                          "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                        "Text", CellTags -> {"$227", "Start"}], Cell[TextData[
+                         {StyleBox["Warning! ", "Input"], StyleBox[Cell[
+                          BoxData[TemplateBox[{"RHS vector", 
+                          {"./Data/RHSVector_227.nb", None}, 
+                          "./Data/RHSVector_227.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[" contains an entry (= \
+Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0]/Root[1 + #1 + #1^2 + #1^3 + #1^4 & \
+, 2, 0]^2) at position greater than the rank (=28) for which TrueQ[#1 == 1] & \
+ does not return True. Assuming system has no solutions. This could be \
+because Mathematica doesn't simplify some expressions by default. In this \
+case use the options \"SimplifyBy\" and/or \"IntegerCheck\" to resolve the \
+issue.", "Input"]}], "Text", CellTags -> {"$227", "Warning"}, Background -> 
+                         RGBColor[1, 0.85, 0.85]], Cell[TextData[{StyleBox[
+                          Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_227.nb", None}, 
+                          "./Data/Results_227.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[
+                          "\nElapsed time: 0.001688\n", "Input"], StyleBox[
+                          "End 227", "Input"]}], "Text", CellTags -> {"$227", 
+                          "End"}]}, Open]], Cell[TextData[{StyleBox[
+                        Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_226.nb", None}, 
+                          "./Data/Results_226.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[
+                        "\nElapsed time: 0.515806\n", "Input"], StyleBox[
+                        "End 226", "Input"]}], "Text", CellTags -> {"$226", 
+                       "End"}]}, Open]], Cell["No solutions to the logarithm \
+of the binomial equations.", "Text", CellTags -> {"$222", "Info"}], 
+                 Cell["0 solution(s) found.", "Text", CellTags -> {"$222", 
+                    "Info"}], Cell[TextData[{StyleBox[Cell[BoxData[
+                       TemplateBox[{"Results", {"./Data/Results_222.nb", 
+                          None}, "./Data/Results_222.nb"}, 
+                        "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                     "\nElapsed time: 1.136562\n", "Input"], StyleBox[
+                     "End 222", "Input"]}], "Text", CellTags -> {"$222", 
+                    "End"}]}, Open]], Cell[TextData[{StyleBox["Updated the ", 
+                  "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                     {"non-binomial equations", {"./Data/NewSumEqns_219.nb", 
+                       None}, "./Data/NewSumEqns_219.nb"}, 
+                     "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                  " and the ", "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                     {"constraints", {"./Data/NewConstraints_219.nb", None}, 
+                      "./Data/NewConstraints_219.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"]}], "Text", CellTags -> {"$219", 
+                 "Info"}], Cell[TextData[{StyleBox["There are 0 ", "Input"], 
+                 StyleBox[Cell[BoxData[TemplateBox[{"Solution(s)", 
+                      {"./Data/Solutions_219.nb", None}, 
+                      "./Data/Solutions_219.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[
+                  " to the binomial equations. 0 ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Solution(s)", 
+                      {"./Data/RemainingSolutions_219.nb", None}, 
+                      "./Data/RemainingSolutions_219.nb"}, 
+                     "HyperlinkDefault"]], "Input"], "Input"], StyleBox[" of \
+these are compatible with the equations containing sums.", "Input"]}], 
+               "Text", CellTags -> {"$219", "Info"}], Cell[TextData[
+                {StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                      {"./Data/Results_219.nb", None}, 
+                      "./Data/Results_219.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox["\nElapsed time: 1.229939\n", 
+                  "Input"], StyleBox["End 219", "Input"]}], "Text", 
+               CellTags -> {"$219", "End"}]}, Open]], 
+           Cell["0 solution(s) found.", "Text", CellTags -> 
+             {"$218", "Info"}], Cell[TextData[{StyleBox[Cell[BoxData[
+                 TemplateBox[{"Results", {"./Data/Results_218.nb", None}, 
+                   "./Data/Results_218.nb"}, "HyperlinkDefault"]], "Input"], 
+               "Input"], StyleBox["\nElapsed time: 1.41686\n", "Input"], 
+              StyleBox["End 218", "Input"]}], "Text", CellTags -> 
+             {"$218", "End"}]}, Open]], 
+        Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                {"./Data/Results_213.nb", None}, "./Data/Results_213.nb"}, 
+               "HyperlinkDefault"]], "Input"], "Input"], 
+           StyleBox["\nElapsed time: 2.853142\n", "Input"], 
+           StyleBox["End 213", "Input"]}], "Text", CellTags -> 
+          {"$213", "End"}]}, Open]], 
+     Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+             {"./Data/Results_212.nb", None}, "./Data/Results_212.nb"}, 
+            "HyperlinkDefault"]], "Input"], "Input"], 
+        StyleBox["\nElapsed time: 2.978276\n", "Input"], 
+        StyleBox["End 212", "Input"]}], "Text", 
+      CellTags -> {"$212", "End"}]}, Open]], 
+  Cell[CellGroupData[
+    {Cell[TextData[
+       {StyleBox["Start 228\nSolveMultiplicityFreeHexagonEquations[ ", 
+         "Input"], StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+             {"./Data/SMFHEArguments_228.nb", None}, 
+             "./Data/SMFHEArguments_228.nb"}, "HyperlinkDefault"]], "Input"], 
+         "Input"], StyleBox[", ", "Input"], {StyleBox["Knowns -> ", "Input"], 
+         StyleBox[Cell[BoxData[TemplateBox[{"Knowns", 
+              {"./Data/SMFHEArguments_228.nb", None}, 
+              "./Data/SMFHEArguments_228.nb"}, "HyperlinkDefault"]], 
+           "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+      CellTags -> {"$228", "Start"}], 
+     Cell[CellGroupData[
+       {Cell[TextData[{StyleBox[
+            "Start 229\nMultiplicityFreeHexagonGroebnerSystems[ ", "Input"], 
+           StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+                {"./Data/Arguments_229.nb", None}, 
+                "./Data/Arguments_229.nb"}, "HyperlinkDefault"]], "Input"], 
+            "Input"], StyleBox[", ", "Input"], StyleBox[
+            Cell[BoxData[TemplateBox[{"Var", {"./Data/Arguments_229.nb", 
+                 None}, "./Data/Arguments_229.nb"}, "HyperlinkDefault"]], 
+             "Input"], "Input"], StyleBox[", ", "Input"], 
+           {StyleBox["Knowns -> ", "Input"], StyleBox[
+             Cell[BoxData[TemplateBox[{"Knowns", {"./Data/Arguments_229.nb", 
+                  None}, "./Data/Arguments_229.nb"}, "HyperlinkDefault"]], 
+              "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+         CellTags -> {"$229", "Start"}], Cell[CellGroupData[
+          {Cell[TextData[{StyleBox["Start 230\nPrepareHexagonSolverInput[ ", 
+               "Input"], StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+                   {"./Data/Ring_230.nb", None}, "./Data/Ring_230.nb"}, 
+                  "HyperlinkDefault"]], "Input"], "Input"], StyleBox[", ", 
+               "Input"], {StyleBox["Knowns -> ", "Input"], StyleBox[
+                Cell[BoxData[TemplateBox[{"Knowns", {"./Data/Ring_230.nb", 
+                     None}, "./Data/Ring_230.nb"}, "HyperlinkDefault"]], 
+                 "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+            CellTags -> {"$230", "Start"}], Cell[TextData[
+             {StyleBox["Assuming that some ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"value(s)", {"./Data/Knowns_230.nb", 
+                    None}, "./Data/Knowns_230.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[" are known.", "Input"]}], 
+            "Text", CellTags -> {"$230", "Info"}], 
+           Cell[CellGroupData[{Cell[TextData[{StyleBox[
+                  "Start 231\nRestrictMultiplicativeSymmetries[ ", "Input"], 
+                 StyleBox[Cell[BoxData[TemplateBox[{"Symmetries", 
+                      {"./Data/RMSArguments_231.nb", None}, 
+                      "./Data/RMSArguments_231.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Vars", 
+                      {"./Data/RMSArguments_231.nb", None}, 
+                      "./Data/RMSArguments_231.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Symbol", 
+                      {"./Data/RMSArguments_231.nb", None}, 
+                      "./Data/RMSArguments_231.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[" ]", "Input"]}], "Text", 
+               CellTags -> {"$231", "Start"}], Cell[TextData[
+                {StyleBox[Cell[BoxData[TemplateBox[{"Substituting", 
+                      {"./Data/Substitution_232.nb", None}, 
+                      "./Data/Substitution_232.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+               "Text", CellTags -> {"$232", "Info"}], Cell[CellGroupData[
+                {Cell[TextData[{StyleBox["Start 233\nSolveModZSpace[ ", 
+                     "Input"], StyleBox[Cell[BoxData[TemplateBox[{"System", 
+                         {"./Data/System_233.nb", None}, 
+                         "./Data/System_233.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" ]", "Input"]}], "Text", 
+                  CellTags -> {"$233", "Start"}], Cell[TextData[
+                   {StyleBox["Computed ", "Input"], StyleBox[Cell[BoxData[
+                       TemplateBox[{"Smith Decomposition", 
+                         {"./Data/SmithDecomposition_233.nb", None}, 
+                         "./Data/SmithDecomposition_233.nb"}, 
+                        "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                     ".", "Input"]}], "Text", CellTags -> {"$233", "Info"}], 
+                 Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                         {"./Data/Results_233.nb", None}, 
+                         "./Data/Results_233.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[
+                     "\nElapsed time: 0.08673\n", "Input"], StyleBox[
+                     "End 233", "Input"]}], "Text", CellTags -> {"$233", 
+                    "End"}]}, Open]], Cell[TextData[{StyleBox[
+                  Cell[BoxData[TemplateBox[{"Results", 
+                      {"./Data/Results_231.nb", None}, 
+                      "./Data/Results_231.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox["\nElapsed time: 0.501138\n", 
+                  "Input"], StyleBox["End 231", "Input"]}], "Text", 
+               CellTags -> {"$231", "End"}]}, Open]], 
+           Cell[TextData[{StyleBox["Generated reduced set of ", "Input"], 
+              StyleBox[Cell[BoxData[TemplateBox[{"symmetries", 
+                   {"./Data/Symmetries_230.nb", None}, 
+                   "./Data/Symmetries_230.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[
+               " using the assumption that the known values are fixed.", 
+               "Input"]}], "Text", CellTags -> {"$230", "Info"}], 
+           Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                   {"./Data/Results_230.nb", None}, "./Data/Results_230.nb"}, 
+                  "HyperlinkDefault"]], "Input"], "Input"], 
+              StyleBox["\nElapsed time: 0.696899\n", "Input"], 
+              StyleBox["End 230", "Input"]}], "Text", CellTags -> 
+             {"$230", "End"}]}, Open]], Cell[CellGroupData[
+          {Cell[TextData[{StyleBox["Start 234\nReduceByBinomials[ ", 
+               "Input"], StyleBox[Cell[BoxData[TemplateBox[{"SumEquations", 
+                   {"./Data/Arguments_234.nb", None}, 
+                   "./Data/Arguments_234.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"BinomialEquations", 
+                   {"./Data/Arguments_234.nb", None}, 
+                   "./Data/Arguments_234.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"Variables", {"./Data/Arguments_234.nb", 
+                    None}, "./Data/Arguments_234.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"Symbol", {"./Data/Arguments_234.nb", 
+                    None}, "./Data/Arguments_234.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], 
+              {StyleBox["NonSingular -> ", "Input"], StyleBox["True", 
+                "Input"]}, StyleBox[", ", "Input"], {StyleBox[
+                "Symmetries -> ", "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                   {"Symmetries", {"./Data/Arguments_234.nb", None}, 
+                    "./Data/Arguments_234.nb"}, "HyperlinkDefault"]], 
+                 "Input"], "Input"]}, StyleBox[", ", "Input"], 
+              {StyleBox["SimplifyIntermediateResultsBy -> ", "Input"], 
+               StyleBox["RootReduce", "Input"]}, StyleBox[", ", "Input"], 
+              {StyleBox["PreEqualCheck -> ", "Input"], StyleBox["RootReduce", 
+                "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+            CellTags -> {"$234", "Start"}], Cell["Started reducing system of \
+30 equations containing sums by using 212 binomial equations. Total number of \
+variables: 29.", "Text", CellTags -> {"$234", "Info"}], 
+           Cell[CellGroupData[{Cell[TextData[{StyleBox[
+                  "Start 235\nSolveAndUpdate[ ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"BinEqns", 
+                      {"./Data/Arguments_235.nb", None}, 
+                      "./Data/Arguments_235.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"NonBinEqns", 
+                      {"./Data/Arguments_235.nb", None}, 
+                      "./Data/Arguments_235.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Variables", 
+                      {"./Data/Arguments_235.nb", None}, 
+                      "./Data/Arguments_235.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Symbol", 
+                      {"./Data/Arguments_235.nb", None}, 
+                      "./Data/Arguments_235.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], 
+                 {StyleBox["NonSingular -> ", "Input"], StyleBox["True", 
+                   "Input"]}, StyleBox[", ", "Input"], {StyleBox[
+                   "Symmetries -> ", "Input"], StyleBox[Cell[BoxData[
+                     TemplateBox[{"Symmetries", {"./Data/Arguments_235.nb", 
+                        None}, "./Data/Arguments_235.nb"}, 
+                      "HyperlinkDefault"]], "Input"], "Input"]}, 
+                 StyleBox[", ", "Input"], {StyleBox[
+                   "SimplifyIntermediateResultsBy -> ", "Input"], 
+                  StyleBox["RootReduce", "Input"]}, StyleBox[", ", "Input"], 
+                 {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                   "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+               "Text", CellTags -> {"$235", "Start"}], Cell[CellGroupData[
+                {Cell[TextData[{StyleBox[
+                     "Start 238\nSolveNonSingularBinomialSystem[ ", "Input"], 
+                    StyleBox[Cell[BoxData[TemplateBox[{"Equations", 
+                         {"./Data/Arguments_238.nb", None}, 
+                         "./Data/Arguments_238.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                     Cell[BoxData[TemplateBox[{"Variables", 
+                         {"./Data/Arguments_238.nb", None}, 
+                         "./Data/Arguments_238.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                     Cell[BoxData[TemplateBox[{"Param", 
+                         {"./Data/Arguments_238.nb", None}, 
+                         "./Data/Arguments_238.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], 
+                    {StyleBox["Symmetries -> ", "Input"], StyleBox[
+                      Cell[BoxData[TemplateBox[{"Symmetries", 
+                          {"./Data/Arguments_238.nb", None}, 
+                          "./Data/Arguments_238.nb"}, "HyperlinkDefault"]], 
+                       "Input"], "Input"]}, StyleBox[", ", "Input"], 
+                    {StyleBox["SimplifyIntermediateResultsBy -> ", "Input"], 
+                     StyleBox["RootReduce", "Input"]}, StyleBox[", ", 
+                     "Input"], {StyleBox["PreEqualCheck -> ", "Input"], 
+                     StyleBox["RootReduce", "Input"]}, StyleBox[" ]", 
+                     "Input"]}], "Text", CellTags -> {"$238", "Start"}], 
+                 Cell[
+                  "Started solving 212 binomial equations in 29 variables.", 
+                  "Text", CellTags -> {"$238", "Info"}], Cell[TextData[
+                   {StyleBox[Cell[BoxData[TemplateBox[{"Substituting", 
+                         {"./Data/Substitution_239.nb", None}, 
+                         "./Data/Substitution_239.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+                  "Text", CellTags -> {"$239", "Info"}], Cell[CellGroupData[
+                   {Cell[TextData[{StyleBox["Start 240\nConsistentQ[ ", 
+                        "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                          {"Equations", {"./Data/CQArguments_240.nb", None}, 
+                          "./Data/CQArguments_240.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       StyleBox[Cell[BoxData[TemplateBox[{"Test", 
+                          {"./Data/CQArguments_240.nb", None}, 
+                          "./Data/CQArguments_240.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                         "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                     "Text", CellTags -> {"$240", "Start"}], Cell[TextData[
+                      {StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_240.nb", None}, 
+                          "./Data/Results_240.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[
+                        "\nElapsed time: 0.004975\n", "Input"], StyleBox[
+                        "End 240", "Input"]}], "Text", CellTags -> {"$240", 
+                       "End"}]}, Open]], Cell[TextData[{StyleBox[Cell[
+                      BoxData[TemplateBox[{"Substituting", 
+                         {"./Data/Substitution_241.nb", None}, 
+                         "./Data/Substitution_241.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+                  "Text", CellTags -> {"$241", "Info"}], Cell[CellGroupData[
+                   {Cell[TextData[{StyleBox["Start 242\nSolveSemiLinModZ[ ", 
+                        "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                          {"System", {"./Data/Arguments_242.nb", None}, 
+                          "./Data/Arguments_242.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       StyleBox[Cell[BoxData[TemplateBox[{"Param", 
+                          {"./Data/Arguments_242.nb", None}, 
+                          "./Data/Arguments_242.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       {StyleBox["OrthogonalTo -> ", "Input"], StyleBox[
+                         "None", "Input"]}, StyleBox[", ", "Input"], 
+                       {StyleBox["SimplifyIntermediateResultsBy -> ", 
+                         "Input"], StyleBox["RootReduce", "Input"]}, 
+                       StyleBox[", ", "Input"], {StyleBox[
+                         "PreEqualCheck -> ", "Input"], StyleBox[
+                         "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                     "Text", CellTags -> {"$242", "Start"}], Cell[TextData[
+                      {StyleBox["Computed ", "Input"], StyleBox[Cell[BoxData[
+                          TemplateBox[{"Smith Decomposition", 
+                          {"./Data/SmithDecomposition_242.nb", None}, 
+                          "./Data/SmithDecomposition_242.nb"}, 
+                          "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                        ".", "Input"]}], "Text", CellTags -> {"$242", 
+                       "Info"}], Cell[CellGroupData[{Cell[TextData[
+                         {StyleBox["Start 243\nConsistentQ[ ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"RHS", 
+                          {"./Data/CQArguments_243.nb", None}, 
+                          "./Data/CQArguments_243.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"Rank", 
+                          {"./Data/CQArguments_243.nb", None}, 
+                          "./Data/CQArguments_243.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"Test", 
+                          {"./Data/CQArguments_243.nb", None}, 
+                          "./Data/CQArguments_243.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                          "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                        "Text", CellTags -> {"$243", "Start"}], Cell[TextData[
+                         {StyleBox["Warning! ", "Input"], StyleBox[Cell[
+                          BoxData[TemplateBox[{"RHS vector", 
+                          {"./Data/RHSVector_243.nb", None}, 
+                          "./Data/RHSVector_243.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[" contains an entry (= \
+Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0]/Root[1 + #1 + #1^2 + #1^3 + #1^4 & \
+, 2, 0]^2) at position greater than the rank (=28) for which TrueQ[#1 == 1] & \
+ does not return True. Assuming system has no solutions. This could be \
+because Mathematica doesn't simplify some expressions by default. In this \
+case use the options \"SimplifyBy\" and/or \"IntegerCheck\" to resolve the \
+issue.", "Input"]}], "Text", CellTags -> {"$243", "Warning"}, Background -> 
+                         RGBColor[1, 0.85, 0.85]], Cell[TextData[{StyleBox[
+                          Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_243.nb", None}, 
+                          "./Data/Results_243.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[
+                          "\nElapsed time: 0.001637\n", "Input"], StyleBox[
+                          "End 243", "Input"]}], "Text", CellTags -> {"$243", 
+                          "End"}]}, Open]], Cell[TextData[{StyleBox[
+                        Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_242.nb", None}, 
+                          "./Data/Results_242.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[
+                        "\nElapsed time: 0.512857\n", "Input"], StyleBox[
+                        "End 242", "Input"]}], "Text", CellTags -> {"$242", 
+                       "End"}]}, Open]], Cell["No solutions to the logarithm \
+of the binomial equations.", "Text", CellTags -> {"$238", "Info"}], 
+                 Cell["0 solution(s) found.", "Text", CellTags -> {"$238", 
+                    "Info"}], Cell[TextData[{StyleBox[Cell[BoxData[
+                       TemplateBox[{"Results", {"./Data/Results_238.nb", 
+                          None}, "./Data/Results_238.nb"}, 
+                        "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                     "\nElapsed time: 1.141318\n", "Input"], StyleBox[
+                     "End 238", "Input"]}], "Text", CellTags -> {"$238", 
+                    "End"}]}, Open]], Cell[TextData[{StyleBox["Updated the ", 
+                  "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                     {"non-binomial equations", {"./Data/NewSumEqns_235.nb", 
+                       None}, "./Data/NewSumEqns_235.nb"}, 
+                     "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                  " and the ", "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                     {"constraints", {"./Data/NewConstraints_235.nb", None}, 
+                      "./Data/NewConstraints_235.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"]}], "Text", CellTags -> {"$235", 
+                 "Info"}], Cell[TextData[{StyleBox["There are 0 ", "Input"], 
+                 StyleBox[Cell[BoxData[TemplateBox[{"Solution(s)", 
+                      {"./Data/Solutions_235.nb", None}, 
+                      "./Data/Solutions_235.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[
+                  " to the binomial equations. 0 ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Solution(s)", 
+                      {"./Data/RemainingSolutions_235.nb", None}, 
+                      "./Data/RemainingSolutions_235.nb"}, 
+                     "HyperlinkDefault"]], "Input"], "Input"], StyleBox[" of \
+these are compatible with the equations containing sums.", "Input"]}], 
+               "Text", CellTags -> {"$235", "Info"}], Cell[TextData[
+                {StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                      {"./Data/Results_235.nb", None}, 
+                      "./Data/Results_235.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox["\nElapsed time: 1.239076\n", 
+                  "Input"], StyleBox["End 235", "Input"]}], "Text", 
+               CellTags -> {"$235", "End"}]}, Open]], 
+           Cell["0 solution(s) found.", "Text", CellTags -> 
+             {"$234", "Info"}], Cell[TextData[{StyleBox[Cell[BoxData[
+                 TemplateBox[{"Results", {"./Data/Results_234.nb", None}, 
+                   "./Data/Results_234.nb"}, "HyperlinkDefault"]], "Input"], 
+               "Input"], StyleBox["\nElapsed time: 1.425336\n", "Input"], 
+              StyleBox["End 234", "Input"]}], "Text", CellTags -> 
+             {"$234", "End"}]}, Open]], 
+        Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                {"./Data/Results_229.nb", None}, "./Data/Results_229.nb"}, 
+               "HyperlinkDefault"]], "Input"], "Input"], 
+           StyleBox["\nElapsed time: 2.877401\n", "Input"], 
+           StyleBox["End 229", "Input"]}], "Text", CellTags -> 
+          {"$229", "End"}]}, Open]], 
+     Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+             {"./Data/Results_228.nb", None}, "./Data/Results_228.nb"}, 
+            "HyperlinkDefault"]], "Input"], "Input"], 
+        StyleBox["\nElapsed time: 3.012607\n", "Input"], 
+        StyleBox["End 228", "Input"]}], "Text", 
+      CellTags -> {"$228", "End"}]}, Open]], 
+  Cell[CellGroupData[
+    {Cell[TextData[
+       {StyleBox["Start 244\nSolveMultiplicityFreeHexagonEquations[ ", 
+         "Input"], StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+             {"./Data/SMFHEArguments_244.nb", None}, 
+             "./Data/SMFHEArguments_244.nb"}, "HyperlinkDefault"]], "Input"], 
+         "Input"], StyleBox[", ", "Input"], {StyleBox["Knowns -> ", "Input"], 
+         StyleBox[Cell[BoxData[TemplateBox[{"Knowns", 
+              {"./Data/SMFHEArguments_244.nb", None}, 
+              "./Data/SMFHEArguments_244.nb"}, "HyperlinkDefault"]], 
+           "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+      CellTags -> {"$244", "Start"}], 
+     Cell[CellGroupData[
+       {Cell[TextData[{StyleBox[
+            "Start 245\nMultiplicityFreeHexagonGroebnerSystems[ ", "Input"], 
+           StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+                {"./Data/Arguments_245.nb", None}, 
+                "./Data/Arguments_245.nb"}, "HyperlinkDefault"]], "Input"], 
+            "Input"], StyleBox[", ", "Input"], StyleBox[
+            Cell[BoxData[TemplateBox[{"Var", {"./Data/Arguments_245.nb", 
+                 None}, "./Data/Arguments_245.nb"}, "HyperlinkDefault"]], 
+             "Input"], "Input"], StyleBox[", ", "Input"], 
+           {StyleBox["Knowns -> ", "Input"], StyleBox[
+             Cell[BoxData[TemplateBox[{"Knowns", {"./Data/Arguments_245.nb", 
+                  None}, "./Data/Arguments_245.nb"}, "HyperlinkDefault"]], 
+              "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+         CellTags -> {"$245", "Start"}], Cell[CellGroupData[
+          {Cell[TextData[{StyleBox["Start 246\nPrepareHexagonSolverInput[ ", 
+               "Input"], StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+                   {"./Data/Ring_246.nb", None}, "./Data/Ring_246.nb"}, 
+                  "HyperlinkDefault"]], "Input"], "Input"], StyleBox[", ", 
+               "Input"], {StyleBox["Knowns -> ", "Input"], StyleBox[
+                Cell[BoxData[TemplateBox[{"Knowns", {"./Data/Ring_246.nb", 
+                     None}, "./Data/Ring_246.nb"}, "HyperlinkDefault"]], 
+                 "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+            CellTags -> {"$246", "Start"}], Cell[TextData[
+             {StyleBox["Assuming that some ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"value(s)", {"./Data/Knowns_246.nb", 
+                    None}, "./Data/Knowns_246.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[" are known.", "Input"]}], 
+            "Text", CellTags -> {"$246", "Info"}], 
+           Cell[CellGroupData[{Cell[TextData[{StyleBox[
+                  "Start 247\nRestrictMultiplicativeSymmetries[ ", "Input"], 
+                 StyleBox[Cell[BoxData[TemplateBox[{"Symmetries", 
+                      {"./Data/RMSArguments_247.nb", None}, 
+                      "./Data/RMSArguments_247.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Vars", 
+                      {"./Data/RMSArguments_247.nb", None}, 
+                      "./Data/RMSArguments_247.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Symbol", 
+                      {"./Data/RMSArguments_247.nb", None}, 
+                      "./Data/RMSArguments_247.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[" ]", "Input"]}], "Text", 
+               CellTags -> {"$247", "Start"}], Cell[TextData[
+                {StyleBox[Cell[BoxData[TemplateBox[{"Substituting", 
+                      {"./Data/Substitution_248.nb", None}, 
+                      "./Data/Substitution_248.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+               "Text", CellTags -> {"$248", "Info"}], Cell[CellGroupData[
+                {Cell[TextData[{StyleBox["Start 249\nSolveModZSpace[ ", 
+                     "Input"], StyleBox[Cell[BoxData[TemplateBox[{"System", 
+                         {"./Data/System_249.nb", None}, 
+                         "./Data/System_249.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" ]", "Input"]}], "Text", 
+                  CellTags -> {"$249", "Start"}], Cell[TextData[
+                   {StyleBox["Computed ", "Input"], StyleBox[Cell[BoxData[
+                       TemplateBox[{"Smith Decomposition", 
+                         {"./Data/SmithDecomposition_249.nb", None}, 
+                         "./Data/SmithDecomposition_249.nb"}, 
+                        "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                     ".", "Input"]}], "Text", CellTags -> {"$249", "Info"}], 
+                 Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                         {"./Data/Results_249.nb", None}, 
+                         "./Data/Results_249.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[
+                     "\nElapsed time: 0.085641\n", "Input"], StyleBox[
+                     "End 249", "Input"]}], "Text", CellTags -> {"$249", 
+                    "End"}]}, Open]], Cell[TextData[{StyleBox[
+                  Cell[BoxData[TemplateBox[{"Results", 
+                      {"./Data/Results_247.nb", None}, 
+                      "./Data/Results_247.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox["\nElapsed time: 0.503813\n", 
+                  "Input"], StyleBox["End 247", "Input"]}], "Text", 
+               CellTags -> {"$247", "End"}]}, Open]], 
+           Cell[TextData[{StyleBox["Generated reduced set of ", "Input"], 
+              StyleBox[Cell[BoxData[TemplateBox[{"symmetries", 
+                   {"./Data/Symmetries_246.nb", None}, 
+                   "./Data/Symmetries_246.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[
+               " using the assumption that the known values are fixed.", 
+               "Input"]}], "Text", CellTags -> {"$246", "Info"}], 
+           Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                   {"./Data/Results_246.nb", None}, "./Data/Results_246.nb"}, 
+                  "HyperlinkDefault"]], "Input"], "Input"], 
+              StyleBox["\nElapsed time: 0.696427\n", "Input"], 
+              StyleBox["End 246", "Input"]}], "Text", CellTags -> 
+             {"$246", "End"}]}, Open]], Cell[CellGroupData[
+          {Cell[TextData[{StyleBox["Start 250\nReduceByBinomials[ ", 
+               "Input"], StyleBox[Cell[BoxData[TemplateBox[{"SumEquations", 
+                   {"./Data/Arguments_250.nb", None}, 
+                   "./Data/Arguments_250.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"BinomialEquations", 
+                   {"./Data/Arguments_250.nb", None}, 
+                   "./Data/Arguments_250.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"Variables", {"./Data/Arguments_250.nb", 
+                    None}, "./Data/Arguments_250.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"Symbol", {"./Data/Arguments_250.nb", 
+                    None}, "./Data/Arguments_250.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], 
+              {StyleBox["NonSingular -> ", "Input"], StyleBox["True", 
+                "Input"]}, StyleBox[", ", "Input"], {StyleBox[
+                "Symmetries -> ", "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                   {"Symmetries", {"./Data/Arguments_250.nb", None}, 
+                    "./Data/Arguments_250.nb"}, "HyperlinkDefault"]], 
+                 "Input"], "Input"]}, StyleBox[", ", "Input"], 
+              {StyleBox["SimplifyIntermediateResultsBy -> ", "Input"], 
+               StyleBox["RootReduce", "Input"]}, StyleBox[", ", "Input"], 
+              {StyleBox["PreEqualCheck -> ", "Input"], StyleBox["RootReduce", 
+                "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+            CellTags -> {"$250", "Start"}], Cell["Started reducing system of \
+30 equations containing sums by using 212 binomial equations. Total number of \
+variables: 29.", "Text", CellTags -> {"$250", "Info"}], 
+           Cell[CellGroupData[{Cell[TextData[{StyleBox[
+                  "Start 251\nSolveAndUpdate[ ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"BinEqns", 
+                      {"./Data/Arguments_251.nb", None}, 
+                      "./Data/Arguments_251.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"NonBinEqns", 
+                      {"./Data/Arguments_251.nb", None}, 
+                      "./Data/Arguments_251.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Variables", 
+                      {"./Data/Arguments_251.nb", None}, 
+                      "./Data/Arguments_251.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Symbol", 
+                      {"./Data/Arguments_251.nb", None}, 
+                      "./Data/Arguments_251.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], 
+                 {StyleBox["NonSingular -> ", "Input"], StyleBox["True", 
+                   "Input"]}, StyleBox[", ", "Input"], {StyleBox[
+                   "Symmetries -> ", "Input"], StyleBox[Cell[BoxData[
+                     TemplateBox[{"Symmetries", {"./Data/Arguments_251.nb", 
+                        None}, "./Data/Arguments_251.nb"}, 
+                      "HyperlinkDefault"]], "Input"], "Input"]}, 
+                 StyleBox[", ", "Input"], {StyleBox[
+                   "SimplifyIntermediateResultsBy -> ", "Input"], 
+                  StyleBox["RootReduce", "Input"]}, StyleBox[", ", "Input"], 
+                 {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                   "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+               "Text", CellTags -> {"$251", "Start"}], Cell[CellGroupData[
+                {Cell[TextData[{StyleBox[
+                     "Start 254\nSolveNonSingularBinomialSystem[ ", "Input"], 
+                    StyleBox[Cell[BoxData[TemplateBox[{"Equations", 
+                         {"./Data/Arguments_254.nb", None}, 
+                         "./Data/Arguments_254.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                     Cell[BoxData[TemplateBox[{"Variables", 
+                         {"./Data/Arguments_254.nb", None}, 
+                         "./Data/Arguments_254.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                     Cell[BoxData[TemplateBox[{"Param", 
+                         {"./Data/Arguments_254.nb", None}, 
+                         "./Data/Arguments_254.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], 
+                    {StyleBox["Symmetries -> ", "Input"], StyleBox[
+                      Cell[BoxData[TemplateBox[{"Symmetries", 
+                          {"./Data/Arguments_254.nb", None}, 
+                          "./Data/Arguments_254.nb"}, "HyperlinkDefault"]], 
+                       "Input"], "Input"]}, StyleBox[", ", "Input"], 
+                    {StyleBox["SimplifyIntermediateResultsBy -> ", "Input"], 
+                     StyleBox["RootReduce", "Input"]}, StyleBox[", ", 
+                     "Input"], {StyleBox["PreEqualCheck -> ", "Input"], 
+                     StyleBox["RootReduce", "Input"]}, StyleBox[" ]", 
+                     "Input"]}], "Text", CellTags -> {"$254", "Start"}], 
+                 Cell[
+                  "Started solving 212 binomial equations in 29 variables.", 
+                  "Text", CellTags -> {"$254", "Info"}], Cell[TextData[
+                   {StyleBox[Cell[BoxData[TemplateBox[{"Substituting", 
+                         {"./Data/Substitution_255.nb", None}, 
+                         "./Data/Substitution_255.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+                  "Text", CellTags -> {"$255", "Info"}], Cell[CellGroupData[
+                   {Cell[TextData[{StyleBox["Start 256\nConsistentQ[ ", 
+                        "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                          {"Equations", {"./Data/CQArguments_256.nb", None}, 
+                          "./Data/CQArguments_256.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       StyleBox[Cell[BoxData[TemplateBox[{"Test", 
+                          {"./Data/CQArguments_256.nb", None}, 
+                          "./Data/CQArguments_256.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                         "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                     "Text", CellTags -> {"$256", "Start"}], Cell[TextData[
+                      {StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_256.nb", None}, 
+                          "./Data/Results_256.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[
+                        "\nElapsed time: 0.005071\n", "Input"], StyleBox[
+                        "End 256", "Input"]}], "Text", CellTags -> {"$256", 
+                       "End"}]}, Open]], Cell[TextData[{StyleBox[Cell[
+                      BoxData[TemplateBox[{"Substituting", 
+                         {"./Data/Substitution_257.nb", None}, 
+                         "./Data/Substitution_257.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+                  "Text", CellTags -> {"$257", "Info"}], Cell[CellGroupData[
+                   {Cell[TextData[{StyleBox["Start 258\nSolveSemiLinModZ[ ", 
+                        "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                          {"System", {"./Data/Arguments_258.nb", None}, 
+                          "./Data/Arguments_258.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       StyleBox[Cell[BoxData[TemplateBox[{"Param", 
+                          {"./Data/Arguments_258.nb", None}, 
+                          "./Data/Arguments_258.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       {StyleBox["OrthogonalTo -> ", "Input"], StyleBox[
+                         "None", "Input"]}, StyleBox[", ", "Input"], 
+                       {StyleBox["SimplifyIntermediateResultsBy -> ", 
+                         "Input"], StyleBox["RootReduce", "Input"]}, 
+                       StyleBox[", ", "Input"], {StyleBox[
+                         "PreEqualCheck -> ", "Input"], StyleBox[
+                         "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                     "Text", CellTags -> {"$258", "Start"}], Cell[TextData[
+                      {StyleBox["Computed ", "Input"], StyleBox[Cell[BoxData[
+                          TemplateBox[{"Smith Decomposition", 
+                          {"./Data/SmithDecomposition_258.nb", None}, 
+                          "./Data/SmithDecomposition_258.nb"}, 
+                          "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                        ".", "Input"]}], "Text", CellTags -> {"$258", 
+                       "Info"}], Cell[CellGroupData[{Cell[TextData[
+                         {StyleBox["Start 259\nConsistentQ[ ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"RHS", 
+                          {"./Data/CQArguments_259.nb", None}, 
+                          "./Data/CQArguments_259.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"Rank", 
+                          {"./Data/CQArguments_259.nb", None}, 
+                          "./Data/CQArguments_259.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"Test", 
+                          {"./Data/CQArguments_259.nb", None}, 
+                          "./Data/CQArguments_259.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                          "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                        "Text", CellTags -> {"$259", "Start"}], Cell[TextData[
+                         {StyleBox["Warning! ", "Input"], StyleBox[Cell[
+                          BoxData[TemplateBox[{"RHS vector", 
+                          {"./Data/RHSVector_259.nb", None}, 
+                          "./Data/RHSVector_259.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[" contains an entry (= \
+Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0]/Root[1 + #1 + #1^2 + #1^3 + #1^4 & \
+, 3, 0]^2) at position greater than the rank (=28) for which TrueQ[#1 == 1] & \
+ does not return True. Assuming system has no solutions. This could be \
+because Mathematica doesn't simplify some expressions by default. In this \
+case use the options \"SimplifyBy\" and/or \"IntegerCheck\" to resolve the \
+issue.", "Input"]}], "Text", CellTags -> {"$259", "Warning"}, Background -> 
+                         RGBColor[1, 0.85, 0.85]], Cell[TextData[{StyleBox[
+                          Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_259.nb", None}, 
+                          "./Data/Results_259.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[
+                          "\nElapsed time: 0.001714\n", "Input"], StyleBox[
+                          "End 259", "Input"]}], "Text", CellTags -> {"$259", 
+                          "End"}]}, Open]], Cell[TextData[{StyleBox[
+                        Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_258.nb", None}, 
+                          "./Data/Results_258.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[
+                        "\nElapsed time: 0.525403\n", "Input"], StyleBox[
+                        "End 258", "Input"]}], "Text", CellTags -> {"$258", 
+                       "End"}]}, Open]], Cell["No solutions to the logarithm \
+of the binomial equations.", "Text", CellTags -> {"$254", "Info"}], 
+                 Cell["0 solution(s) found.", "Text", CellTags -> {"$254", 
+                    "Info"}], Cell[TextData[{StyleBox[Cell[BoxData[
+                       TemplateBox[{"Results", {"./Data/Results_254.nb", 
+                          None}, "./Data/Results_254.nb"}, 
+                        "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                     "\nElapsed time: 1.162633\n", "Input"], StyleBox[
+                     "End 254", "Input"]}], "Text", CellTags -> {"$254", 
+                    "End"}]}, Open]], Cell[TextData[{StyleBox["Updated the ", 
+                  "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                     {"non-binomial equations", {"./Data/NewSumEqns_251.nb", 
+                       None}, "./Data/NewSumEqns_251.nb"}, 
+                     "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                  " and the ", "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                     {"constraints", {"./Data/NewConstraints_251.nb", None}, 
+                      "./Data/NewConstraints_251.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"]}], "Text", CellTags -> {"$251", 
+                 "Info"}], Cell[TextData[{StyleBox["There are 0 ", "Input"], 
+                 StyleBox[Cell[BoxData[TemplateBox[{"Solution(s)", 
+                      {"./Data/Solutions_251.nb", None}, 
+                      "./Data/Solutions_251.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[
+                  " to the binomial equations. 0 ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Solution(s)", 
+                      {"./Data/RemainingSolutions_251.nb", None}, 
+                      "./Data/RemainingSolutions_251.nb"}, 
+                     "HyperlinkDefault"]], "Input"], "Input"], StyleBox[" of \
+these are compatible with the equations containing sums.", "Input"]}], 
+               "Text", CellTags -> {"$251", "Info"}], Cell[TextData[
+                {StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                      {"./Data/Results_251.nb", None}, 
+                      "./Data/Results_251.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox["\nElapsed time: 1.248357\n", 
+                  "Input"], StyleBox["End 251", "Input"]}], "Text", 
+               CellTags -> {"$251", "End"}]}, Open]], 
+           Cell["0 solution(s) found.", "Text", CellTags -> 
+             {"$250", "Info"}], Cell[TextData[{StyleBox[Cell[BoxData[
+                 TemplateBox[{"Results", {"./Data/Results_250.nb", None}, 
+                   "./Data/Results_250.nb"}, "HyperlinkDefault"]], "Input"], 
+               "Input"], StyleBox["\nElapsed time: 1.43391\n", "Input"], 
+              StyleBox["End 250", "Input"]}], "Text", CellTags -> 
+             {"$250", "End"}]}, Open]], 
+        Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                {"./Data/Results_245.nb", None}, "./Data/Results_245.nb"}, 
+               "HyperlinkDefault"]], "Input"], "Input"], 
+           StyleBox["\nElapsed time: 2.922911\n", "Input"], 
+           StyleBox["End 245", "Input"]}], "Text", CellTags -> 
+          {"$245", "End"}]}, Open]], 
+     Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+             {"./Data/Results_244.nb", None}, "./Data/Results_244.nb"}, 
+            "HyperlinkDefault"]], "Input"], "Input"], 
+        StyleBox["\nElapsed time: 3.040033\n", "Input"], 
+        StyleBox["End 244", "Input"]}], "Text", 
+      CellTags -> {"$244", "End"}]}, Open]], 
+  Cell[CellGroupData[
+    {Cell[TextData[
+       {StyleBox["Start 260\nSolveMultiplicityFreeHexagonEquations[ ", 
+         "Input"], StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+             {"./Data/SMFHEArguments_260.nb", None}, 
+             "./Data/SMFHEArguments_260.nb"}, "HyperlinkDefault"]], "Input"], 
+         "Input"], StyleBox[", ", "Input"], {StyleBox["Knowns -> ", "Input"], 
+         StyleBox[Cell[BoxData[TemplateBox[{"Knowns", 
+              {"./Data/SMFHEArguments_260.nb", None}, 
+              "./Data/SMFHEArguments_260.nb"}, "HyperlinkDefault"]], 
+           "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+      CellTags -> {"$260", "Start"}], 
+     Cell[CellGroupData[
+       {Cell[TextData[{StyleBox[
+            "Start 261\nMultiplicityFreeHexagonGroebnerSystems[ ", "Input"], 
+           StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+                {"./Data/Arguments_261.nb", None}, 
+                "./Data/Arguments_261.nb"}, "HyperlinkDefault"]], "Input"], 
+            "Input"], StyleBox[", ", "Input"], StyleBox[
+            Cell[BoxData[TemplateBox[{"Var", {"./Data/Arguments_261.nb", 
+                 None}, "./Data/Arguments_261.nb"}, "HyperlinkDefault"]], 
+             "Input"], "Input"], StyleBox[", ", "Input"], 
+           {StyleBox["Knowns -> ", "Input"], StyleBox[
+             Cell[BoxData[TemplateBox[{"Knowns", {"./Data/Arguments_261.nb", 
+                  None}, "./Data/Arguments_261.nb"}, "HyperlinkDefault"]], 
+              "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+         CellTags -> {"$261", "Start"}], Cell[CellGroupData[
+          {Cell[TextData[{StyleBox["Start 262\nPrepareHexagonSolverInput[ ", 
+               "Input"], StyleBox[Cell[BoxData[TemplateBox[{"Ring", 
+                   {"./Data/Ring_262.nb", None}, "./Data/Ring_262.nb"}, 
+                  "HyperlinkDefault"]], "Input"], "Input"], StyleBox[", ", 
+               "Input"], {StyleBox["Knowns -> ", "Input"], StyleBox[
+                Cell[BoxData[TemplateBox[{"Knowns", {"./Data/Ring_262.nb", 
+                     None}, "./Data/Ring_262.nb"}, "HyperlinkDefault"]], 
+                 "Input"], "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+            CellTags -> {"$262", "Start"}], Cell[TextData[
+             {StyleBox["Assuming that some ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"value(s)", {"./Data/Knowns_262.nb", 
+                    None}, "./Data/Knowns_262.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[" are known.", "Input"]}], 
+            "Text", CellTags -> {"$262", "Info"}], 
+           Cell[CellGroupData[{Cell[TextData[{StyleBox[
+                  "Start 263\nRestrictMultiplicativeSymmetries[ ", "Input"], 
+                 StyleBox[Cell[BoxData[TemplateBox[{"Symmetries", 
+                      {"./Data/RMSArguments_263.nb", None}, 
+                      "./Data/RMSArguments_263.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Vars", 
+                      {"./Data/RMSArguments_263.nb", None}, 
+                      "./Data/RMSArguments_263.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Symbol", 
+                      {"./Data/RMSArguments_263.nb", None}, 
+                      "./Data/RMSArguments_263.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[" ]", "Input"]}], "Text", 
+               CellTags -> {"$263", "Start"}], Cell[TextData[
+                {StyleBox[Cell[BoxData[TemplateBox[{"Substituting", 
+                      {"./Data/Substitution_264.nb", None}, 
+                      "./Data/Substitution_264.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+               "Text", CellTags -> {"$264", "Info"}], Cell[CellGroupData[
+                {Cell[TextData[{StyleBox["Start 265\nSolveModZSpace[ ", 
+                     "Input"], StyleBox[Cell[BoxData[TemplateBox[{"System", 
+                         {"./Data/System_265.nb", None}, 
+                         "./Data/System_265.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" ]", "Input"]}], "Text", 
+                  CellTags -> {"$265", "Start"}], Cell[TextData[
+                   {StyleBox["Computed ", "Input"], StyleBox[Cell[BoxData[
+                       TemplateBox[{"Smith Decomposition", 
+                         {"./Data/SmithDecomposition_265.nb", None}, 
+                         "./Data/SmithDecomposition_265.nb"}, 
+                        "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                     ".", "Input"]}], "Text", CellTags -> {"$265", "Info"}], 
+                 Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                         {"./Data/Results_265.nb", None}, 
+                         "./Data/Results_265.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[
+                     "\nElapsed time: 0.094839\n", "Input"], StyleBox[
+                     "End 265", "Input"]}], "Text", CellTags -> {"$265", 
+                    "End"}]}, Open]], Cell[TextData[{StyleBox[
+                  Cell[BoxData[TemplateBox[{"Results", 
+                      {"./Data/Results_263.nb", None}, 
+                      "./Data/Results_263.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox["\nElapsed time: 0.517024\n", 
+                  "Input"], StyleBox["End 263", "Input"]}], "Text", 
+               CellTags -> {"$263", "End"}]}, Open]], 
+           Cell[TextData[{StyleBox["Generated reduced set of ", "Input"], 
+              StyleBox[Cell[BoxData[TemplateBox[{"symmetries", 
+                   {"./Data/Symmetries_262.nb", None}, 
+                   "./Data/Symmetries_262.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[
+               " using the assumption that the known values are fixed.", 
+               "Input"]}], "Text", CellTags -> {"$262", "Info"}], 
+           Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                   {"./Data/Results_262.nb", None}, "./Data/Results_262.nb"}, 
+                  "HyperlinkDefault"]], "Input"], "Input"], 
+              StyleBox["\nElapsed time: 0.740642\n", "Input"], 
+              StyleBox["End 262", "Input"]}], "Text", CellTags -> 
+             {"$262", "End"}]}, Open]], Cell[CellGroupData[
+          {Cell[TextData[{StyleBox["Start 266\nReduceByBinomials[ ", 
+               "Input"], StyleBox[Cell[BoxData[TemplateBox[{"SumEquations", 
+                   {"./Data/Arguments_266.nb", None}, 
+                   "./Data/Arguments_266.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"BinomialEquations", 
+                   {"./Data/Arguments_266.nb", None}, 
+                   "./Data/Arguments_266.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"Variables", {"./Data/Arguments_266.nb", 
+                    None}, "./Data/Arguments_266.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[Cell[
+                BoxData[TemplateBox[{"Symbol", {"./Data/Arguments_266.nb", 
+                    None}, "./Data/Arguments_266.nb"}, "HyperlinkDefault"]], 
+                "Input"], "Input"], StyleBox[", ", "Input"], 
+              {StyleBox["NonSingular -> ", "Input"], StyleBox["True", 
+                "Input"]}, StyleBox[", ", "Input"], {StyleBox[
+                "Symmetries -> ", "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                   {"Symmetries", {"./Data/Arguments_266.nb", None}, 
+                    "./Data/Arguments_266.nb"}, "HyperlinkDefault"]], 
+                 "Input"], "Input"]}, StyleBox[", ", "Input"], 
+              {StyleBox["SimplifyIntermediateResultsBy -> ", "Input"], 
+               StyleBox["RootReduce", "Input"]}, StyleBox[", ", "Input"], 
+              {StyleBox["PreEqualCheck -> ", "Input"], StyleBox["RootReduce", 
+                "Input"]}, StyleBox[" ]", "Input"]}], "Text", 
+            CellTags -> {"$266", "Start"}], Cell["Started reducing system of \
+30 equations containing sums by using 212 binomial equations. Total number of \
+variables: 29.", "Text", CellTags -> {"$266", "Info"}], 
+           Cell[CellGroupData[{Cell[TextData[{StyleBox[
+                  "Start 267\nSolveAndUpdate[ ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"BinEqns", 
+                      {"./Data/Arguments_267.nb", None}, 
+                      "./Data/Arguments_267.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"NonBinEqns", 
+                      {"./Data/Arguments_267.nb", None}, 
+                      "./Data/Arguments_267.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Variables", 
+                      {"./Data/Arguments_267.nb", None}, 
+                      "./Data/Arguments_267.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Symbol", 
+                      {"./Data/Arguments_267.nb", None}, 
+                      "./Data/Arguments_267.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[", ", "Input"], 
+                 {StyleBox["NonSingular -> ", "Input"], StyleBox["True", 
+                   "Input"]}, StyleBox[", ", "Input"], {StyleBox[
+                   "Symmetries -> ", "Input"], StyleBox[Cell[BoxData[
+                     TemplateBox[{"Symmetries", {"./Data/Arguments_267.nb", 
+                        None}, "./Data/Arguments_267.nb"}, 
+                      "HyperlinkDefault"]], "Input"], "Input"]}, 
+                 StyleBox[", ", "Input"], {StyleBox[
+                   "SimplifyIntermediateResultsBy -> ", "Input"], 
+                  StyleBox["RootReduce", "Input"]}, StyleBox[", ", "Input"], 
+                 {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                   "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+               "Text", CellTags -> {"$267", "Start"}], Cell[CellGroupData[
+                {Cell[TextData[{StyleBox[
+                     "Start 270\nSolveNonSingularBinomialSystem[ ", "Input"], 
+                    StyleBox[Cell[BoxData[TemplateBox[{"Equations", 
+                         {"./Data/Arguments_270.nb", None}, 
+                         "./Data/Arguments_270.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                     Cell[BoxData[TemplateBox[{"Variables", 
+                         {"./Data/Arguments_270.nb", None}, 
+                         "./Data/Arguments_270.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], StyleBox[
+                     Cell[BoxData[TemplateBox[{"Param", 
+                         {"./Data/Arguments_270.nb", None}, 
+                         "./Data/Arguments_270.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[", ", "Input"], 
+                    {StyleBox["Symmetries -> ", "Input"], StyleBox[
+                      Cell[BoxData[TemplateBox[{"Symmetries", 
+                          {"./Data/Arguments_270.nb", None}, 
+                          "./Data/Arguments_270.nb"}, "HyperlinkDefault"]], 
+                       "Input"], "Input"]}, StyleBox[", ", "Input"], 
+                    {StyleBox["SimplifyIntermediateResultsBy -> ", "Input"], 
+                     StyleBox["RootReduce", "Input"]}, StyleBox[", ", 
+                     "Input"], {StyleBox["PreEqualCheck -> ", "Input"], 
+                     StyleBox["RootReduce", "Input"]}, StyleBox[" ]", 
+                     "Input"]}], "Text", CellTags -> {"$270", "Start"}], 
+                 Cell[
+                  "Started solving 212 binomial equations in 29 variables.", 
+                  "Text", CellTags -> {"$270", "Info"}], Cell[TextData[
+                   {StyleBox[Cell[BoxData[TemplateBox[{"Substituting", 
+                         {"./Data/Substitution_271.nb", None}, 
+                         "./Data/Substitution_271.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+                  "Text", CellTags -> {"$271", "Info"}], Cell[CellGroupData[
+                   {Cell[TextData[{StyleBox["Start 272\nConsistentQ[ ", 
+                        "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                          {"Equations", {"./Data/CQArguments_272.nb", None}, 
+                          "./Data/CQArguments_272.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       StyleBox[Cell[BoxData[TemplateBox[{"Test", 
+                          {"./Data/CQArguments_272.nb", None}, 
+                          "./Data/CQArguments_272.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                         "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                     "Text", CellTags -> {"$272", "Start"}], Cell[TextData[
+                      {StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_272.nb", None}, 
+                          "./Data/Results_272.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[
+                        "\nElapsed time: 0.004976\n", "Input"], StyleBox[
+                        "End 272", "Input"]}], "Text", CellTags -> {"$272", 
+                       "End"}]}, Open]], Cell[TextData[{StyleBox[Cell[
+                      BoxData[TemplateBox[{"Substituting", 
+                         {"./Data/Substitution_273.nb", None}, 
+                         "./Data/Substitution_273.nb"}, "HyperlinkDefault"]], 
+                      "Input"], "Input"], StyleBox[" variables.", "Input"]}], 
+                  "Text", CellTags -> {"$273", "Info"}], Cell[CellGroupData[
+                   {Cell[TextData[{StyleBox["Start 274\nSolveSemiLinModZ[ ", 
+                        "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                          {"System", {"./Data/Arguments_274.nb", None}, 
+                          "./Data/Arguments_274.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       StyleBox[Cell[BoxData[TemplateBox[{"Param", 
+                          {"./Data/Arguments_274.nb", None}, 
+                          "./Data/Arguments_274.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[", ", "Input"], 
+                       {StyleBox["OrthogonalTo -> ", "Input"], StyleBox[
+                         "None", "Input"]}, StyleBox[", ", "Input"], 
+                       {StyleBox["SimplifyIntermediateResultsBy -> ", 
+                         "Input"], StyleBox["RootReduce", "Input"]}, 
+                       StyleBox[", ", "Input"], {StyleBox[
+                         "PreEqualCheck -> ", "Input"], StyleBox[
+                         "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                     "Text", CellTags -> {"$274", "Start"}], Cell[TextData[
+                      {StyleBox["Computed ", "Input"], StyleBox[Cell[BoxData[
+                          TemplateBox[{"Smith Decomposition", 
+                          {"./Data/SmithDecomposition_274.nb", None}, 
+                          "./Data/SmithDecomposition_274.nb"}, 
+                          "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                        ".", "Input"]}], "Text", CellTags -> {"$274", 
+                       "Info"}], Cell[CellGroupData[{Cell[TextData[
+                         {StyleBox["Start 275\nConsistentQ[ ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"RHS", 
+                          {"./Data/CQArguments_275.nb", None}, 
+                          "./Data/CQArguments_275.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"Rank", 
+                          {"./Data/CQArguments_275.nb", None}, 
+                          "./Data/CQArguments_275.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          StyleBox[Cell[BoxData[TemplateBox[{"Test", 
+                          {"./Data/CQArguments_275.nb", None}, 
+                          "./Data/CQArguments_275.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[", ", "Input"], 
+                          {StyleBox["PreEqualCheck -> ", "Input"], StyleBox[
+                          "RootReduce", "Input"]}, StyleBox[" ]", "Input"]}], 
+                        "Text", CellTags -> {"$275", "Start"}], Cell[TextData[
+                         {StyleBox["Warning! ", "Input"], StyleBox[Cell[
+                          BoxData[TemplateBox[{"RHS vector", 
+                          {"./Data/RHSVector_275.nb", None}, 
+                          "./Data/RHSVector_275.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[" contains an entry (= \
+Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0]/Root[1 + #1 + #1^2 + #1^3 + #1^4 & \
+, 3, 0]^2) at position greater than the rank (=28) for which TrueQ[#1 == 1] & \
+ does not return True. Assuming system has no solutions. This could be \
+because Mathematica doesn't simplify some expressions by default. In this \
+case use the options \"SimplifyBy\" and/or \"IntegerCheck\" to resolve the \
+issue.", "Input"]}], "Text", CellTags -> {"$275", "Warning"}, Background -> 
+                         RGBColor[1, 0.85, 0.85]], Cell[TextData[{StyleBox[
+                          Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_275.nb", None}, 
+                          "./Data/Results_275.nb"}, "HyperlinkDefault"]], 
+                          "Input"], "Input"], StyleBox[
+                          "\nElapsed time: 0.001657\n", "Input"], StyleBox[
+                          "End 275", "Input"]}], "Text", CellTags -> {"$275", 
+                          "End"}]}, Open]], Cell[TextData[{StyleBox[
+                        Cell[BoxData[TemplateBox[{"Results", 
+                          {"./Data/Results_274.nb", None}, 
+                          "./Data/Results_274.nb"}, "HyperlinkDefault"]], 
+                         "Input"], "Input"], StyleBox[
+                        "\nElapsed time: 0.532511\n", "Input"], StyleBox[
+                        "End 274", "Input"]}], "Text", CellTags -> {"$274", 
+                       "End"}]}, Open]], Cell["No solutions to the logarithm \
+of the binomial equations.", "Text", CellTags -> {"$270", "Info"}], 
+                 Cell["0 solution(s) found.", "Text", CellTags -> {"$270", 
+                    "Info"}], Cell[TextData[{StyleBox[Cell[BoxData[
+                       TemplateBox[{"Results", {"./Data/Results_270.nb", 
+                          None}, "./Data/Results_270.nb"}, 
+                        "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                     "\nElapsed time: 1.157959\n", "Input"], StyleBox[
+                     "End 270", "Input"]}], "Text", CellTags -> {"$270", 
+                    "End"}]}, Open]], Cell[TextData[{StyleBox["Updated the ", 
+                  "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                     {"non-binomial equations", {"./Data/NewSumEqns_267.nb", 
+                       None}, "./Data/NewSumEqns_267.nb"}, 
+                     "HyperlinkDefault"]], "Input"], "Input"], StyleBox[
+                  " and the ", "Input"], StyleBox[Cell[BoxData[TemplateBox[
+                     {"constraints", {"./Data/NewConstraints_267.nb", None}, 
+                      "./Data/NewConstraints_267.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"]}], "Text", CellTags -> {"$267", 
+                 "Info"}], Cell[TextData[{StyleBox["There are 0 ", "Input"], 
+                 StyleBox[Cell[BoxData[TemplateBox[{"Solution(s)", 
+                      {"./Data/Solutions_267.nb", None}, 
+                      "./Data/Solutions_267.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox[
+                  " to the binomial equations. 0 ", "Input"], StyleBox[
+                  Cell[BoxData[TemplateBox[{"Solution(s)", 
+                      {"./Data/RemainingSolutions_267.nb", None}, 
+                      "./Data/RemainingSolutions_267.nb"}, 
+                     "HyperlinkDefault"]], "Input"], "Input"], StyleBox[" of \
+these are compatible with the equations containing sums.", "Input"]}], 
+               "Text", CellTags -> {"$267", "Info"}], Cell[TextData[
+                {StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                      {"./Data/Results_267.nb", None}, 
+                      "./Data/Results_267.nb"}, "HyperlinkDefault"]], 
+                   "Input"], "Input"], StyleBox["\nElapsed time: 1.248033\n", 
+                  "Input"], StyleBox["End 267", "Input"]}], "Text", 
+               CellTags -> {"$267", "End"}]}, Open]], 
+           Cell["0 solution(s) found.", "Text", CellTags -> 
+             {"$266", "Info"}], Cell[TextData[{StyleBox[Cell[BoxData[
+                 TemplateBox[{"Results", {"./Data/Results_266.nb", None}, 
+                   "./Data/Results_266.nb"}, "HyperlinkDefault"]], "Input"], 
+               "Input"], StyleBox["\nElapsed time: 1.420224\n", "Input"], 
+              StyleBox["End 266", "Input"]}], "Text", CellTags -> 
+             {"$266", "End"}]}, Open]], 
+        Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+                {"./Data/Results_261.nb", None}, "./Data/Results_261.nb"}, 
+               "HyperlinkDefault"]], "Input"], "Input"], 
+           StyleBox["\nElapsed time: 2.9228\n", "Input"], StyleBox["End 261", 
+            "Input"]}], "Text", CellTags -> {"$261", "End"}]}, Open]], 
+     Cell[TextData[{StyleBox[Cell[BoxData[TemplateBox[{"Results", 
+             {"./Data/Results_260.nb", None}, "./Data/Results_260.nb"}, 
+            "HyperlinkDefault"]], "Input"], "Input"], 
+        StyleBox["\nElapsed time: 3.031306\n", "Input"], 
+        StyleBox["End 260", "Input"]}], "Text", 
+      CellTags -> {"$260", "End"}]}, Open]]}, CellGrouping -> Manual]

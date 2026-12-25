@@ -1,0 +1,27 @@
+Notebook[
+ {Cell[BoxData[RowBox[
+     {"{", RowBox[{RowBox[{"{", TemplateBox[<|"icon" -> "Root", 
+            "small" -> RowBox[{InterpretationBox[StyleBox[TemplateBox[
+                  {"\"0.0618\"", DynamicBox[FEPrivate`FrontEndResource[
+                     "FEExpressions", "NumericalApproximationElider"]]}, 
+                  "RowDefault"], ShowStringCharacters -> False], 
+                0.06180339887498948608923754477473266888`15.595087132109033, 
+                Editable -> False], "+", RowBox[{InterpretationBox[
+                  StyleBox[TemplateBox[{"\"0.190\"", DynamicBox[
+                      FEPrivate`FrontEndResource["FEExpressions", 
+                       "NumericalApproximationElider"]]}, "RowDefault"], 
+                   ShowStringCharacters -> False], 
+                  0.19021130325903071178750280978420050815`16.083311093568007\
+, Editable -> False], " ", "\[ImaginaryI]"}]}], "approx" -> 
+             0.061803398874989486 + 0.1902113032590307*I, 
+            "interp" -> InterpretationBox["", Root[1 + 5*#1 + 25*#1^2 + 
+                 125*#1^3 + 625*#1^4 & , 4, 0]], "head" -> "Root", 
+            "big" -> RowBox[{RowBox[{"1", "+", RowBox[{"5", " ", "#1"}], "+", 
+                 RowBox[{"25", " ", SuperscriptBox["#1", "2"]}], "+", 
+                 RowBox[{"125", " ", SuperscriptBox["#1", "3"]}], "+", 
+                 RowBox[{"625", " ", SuperscriptBox["#1", "4"]}]}], "&"}], 
+            "degree" -> "4", "shortDegree" -> "4", "number" -> 4|>, 
+           "NumericalApproximationInterp", InterpretationFunction -> 
+            (#interp & )], "}"}], ",", "1", ",", 
+        RowBox[{RowBox[{"TrueQ", "[", RowBox[{"#1", "\[Equal]", "1"}], "]"}], 
+          "&"}], ",", RowBox[{"{", "}"}]}], "}"}]], "Input"]}]
