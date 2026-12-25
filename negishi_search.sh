@@ -17,6 +17,7 @@
 #   ./negishi_search.sh retry CODE...         give failed rings (e.g. 7_1_0_18) another go
 #   ./negishi_search.sh redo CODE... | --all  compute finished rings again from the first stage,
 #                                             with the Anyonica of the settings (old results kept)
+#   ./negishi_search.sh compare [CODE...]     counts from before a redo next to the new ones
 #   ./negishi_search.sh anyonica              put the Anyonica folder at the commit of the settings
 #   ./negishi_search.sh stop [--after-ring]   cancel the jobs, or let them finish their ring
 #
@@ -24,7 +25,7 @@
 # the cores they ask for are taken out of the account's cores until the job ends. The
 # search never has more than MAX_CORES cores in running jobs on the regular nodes (partition
 # cpu), and at most one job on the 1 TB nodes (partition highmem). Waiting jobs count too,
-# except the ones that wait for a job that is about to end and take over its cores.
+# except the ones that wait for other jobs of the search to end and then take over their cores.
 # With QOS=standby the jobs on the regular nodes use idle cores instead: they are not
 # taken out of the account, but such a job ends after 4 hours.
 # Jobs only ever go to cpu/normal, cpu/standby or highmem/normal. The script
@@ -114,8 +115,8 @@ load_config() {
 
 	: "${ACCOUNT:=}"                      # your Slurm account, from the command: slist
 	: "${QOS:=normal}"                    # normal: cores of the account. standby: idle cores, 4 hours per job
-	: "${MAX_CORES:=128}"                 # cores in jobs on the regular nodes at the same time, at most
-	: "${LEVELS:=16x8 64x2 128x1}"        # sizes of job on the regular nodes: CORESxJOBS, smallest first
+	: "${MAX_CORES:=64}"                  # cores in jobs on the regular nodes at the same time, at most
+	: "${LEVELS:=16x4 64x1}"              # sizes of job on the regular nodes: CORESxJOBS, smallest first
 	: "${HIGHMEM:=}"                      # yes: rings that need more go to the 1 TB nodes. Empty: yes with QOS=normal
 	: "${HIGHMEM_CORES:=$NODE_CORES}"     # 128 cores is the whole node, about 1 TB
 	: "${BASEDIR:=$SCRIPT_DIR}"           # the clone of the results repository
@@ -607,7 +608,7 @@ count_need() {
 # A calling job that is about to end (SUBMIT_AFTER) does not count. Sets TOPPED to the number submitted.
 TOPPED=0
 top_up() {  # which generation streak begin
-	local which=$1 gen=$2 streak=$3 begin=$4 jobs id name cores part k want used=0
+	local which=$1 gen=$2 streak=$3 begin=$4 jobs id name cores part k want used=0 behind="" keep
 	local -a have=()
 	TOPPED=0
 	if ! submit_lock 300; then
@@ -621,9 +622,10 @@ top_up() {  # which generation streak begin
 	fi
 	while IFS='|' read -r id name cores part _; do
 		[[ -n $id ]] || continue
-		[[ -n $SUBMIT_AFTER && $id == "$SUBMIT_AFTER" ]] && continue
 		k=${name##*-L}
 		is_int "$k" || continue
+		[[ $part == cpu ]] && behind="$behind:$id"
+		[[ -n $SUBMIT_AFTER && $id == "$SUBMIT_AFTER" ]] && continue
 		have[k]=$(( ${have[k]:-0} + 1 ))
 		if [[ $part == cpu ]]; then is_int "$cores" || cores=$NODE_CORES; used=$(( used + cores )); fi
 	done <<< "$jobs"
@@ -646,10 +648,36 @@ top_up() {  # which generation streak begin
 				return 1
 			fi
 			log "submitted job $SUBMITTED_ID: $(level_text "$k")${begin:+, to start $begin}"
-			[[ ${L_PART[k]} == cpu ]] && used=$(( used + L_CORES[k] ))
+			if [[ ${L_PART[k]} == cpu ]]; then used=$(( used + L_CORES[k] )); behind="$behind:$SUBMITTED_ID"; fi
+			have[k]=$(( ${have[k]:-0} + 1 ))
 			want=$(( want - 1 ))
 			TOPPED=$(( TOPPED + 1 ))
 		done
+	done
+	# A size that rings wait for, that has no job at all and that did not fit in MAX_CORES: one
+	# job of it is queued behind every job of the search that is alive now, so it starts when
+	# their cores are free again and never runs next to them. Without this such rings could
+	# wait for ever: when the last jobs end at the same moment, each sees the others' cores as taken.
+	for (( k = 1; k <= NLEVELS; k++ )); do
+		case $which in
+			others) (( k == MY_LEVEL )) && continue ;;
+			own)    (( k == MY_LEVEL )) || continue ;;
+		esac
+		[[ ${L_PART[k]} == cpu && -n $behind ]] || continue
+		(( NEED[k] > 0 && ${have[k]:-0} == 0 )) || continue
+		keep=$SUBMIT_AFTER
+		SUBMIT_AFTER=${behind#:}
+		if ! submit_worker "$k" "$gen" "$streak" "$begin"; then
+			SUBMIT_AFTER=$keep
+			submit_unlock
+			log "could not submit a job of $(level_text "$k"); run 'negishi_search.sh start' to go on"
+			return 1
+		fi
+		SUBMIT_AFTER=$keep
+		log "submitted job $SUBMITTED_ID: $(level_text "$k"). It waits until the jobs that hold the cores now have ended (${behind#:})"
+		used=$(( used + L_CORES[k] )); behind="$behind:$SUBMITTED_ID"
+		have[k]=1
+		TOPPED=$(( TOPPED + 1 ))
 	done
 	submit_unlock
 	return 0
@@ -997,19 +1025,28 @@ anyonica_ok() {
 
 # With ANYONICA_DIR or ANYONICA_VERSION set, Mathematica runs this file instead of
 # run_ring.wls. It makes sure of the Anyonica that is loaded, then runs run_ring.wls.
-uses_wrapper() { [[ -n $ANYONICA_DIR || -n $ANYONICA_VERSION ]]; }
-
 write_pinned_wls() {
 	local tmp="$PINNED_WLS.$OWNER.tmp"
 	cat > "$tmp" <<'WLS' || return 1
 (* Written by negishi_search.sh, do not edit: it is written again by every job.
-   Loads Anyonica from one folder only, checks its version, then runs run_ring.wls with
-   the same arguments. Exit code 10 means: not the Anyonica the settings ask for. *)
+   Loads Anyonica from one folder only (if the settings name one), checks its version, then
+   runs run_ring.wls.
+   The ring's code, the results folder and the memory limit come in environment variables.
+   run_ring.wls reads its arguments from $ScriptCommandLine, and that is empty when the kernel
+   is started as "wolfram -script" (Negishi has no wolframscript). So it is set here.
+   Exit code 10 means: not the Anyonica the settings ask for, or the arguments did not arrive. *)
 fcsDir     = Environment[ "FCS_ANYONICA_DIR" ];
 fcsVersion = Environment[ "FCS_ANYONICA_VERSION" ];
 fcsWorker  = Environment[ "FCS_WORKER" ];
+fcsCode    = Environment[ "FCS_CODE" ];
+fcsBase    = Environment[ "FCS_BASEDIR" ];
+fcsMem     = Environment[ "FCS_MAXMEM" ];
 fcsStop[ msg__ ] := ( Print[ "ANYONICA_CHECK_FAILED ", msg ]; Exit[ 10 ] );
 If[ !StringQ @ fcsWorker || !FileExistsQ @ fcsWorker, fcsStop[ "run_ring.wls not found: ", fcsWorker ] ];
+If[ !StringQ @ fcsCode || fcsCode === "" || !StringQ @ fcsBase || fcsBase === "",
+	fcsStop[ "the job did not pass the ring's code and the results folder (FCS_CODE, FCS_BASEDIR)" ]
+];
+fcsArgs = If[ StringQ @ fcsMem && fcsMem =!= "", { fcsCode, fcsBase, fcsMem }, { fcsCode, fcsBase } ];
 If[ StringQ @ fcsDir && fcsDir =!= "",
 	If[ !DirectoryQ @ fcsDir, fcsStop[ "no folder ", fcsDir ] ];
 	PacletDirectoryLoad[ fcsDir ];
@@ -1029,7 +1066,12 @@ If[ StringQ @ fcsVersion && fcsVersion =!= "",
 	If[ fcsHave =!= fcsVersion, fcsStop[ "Anyonica is version ", fcsHave, ", the settings ask for ", fcsVersion ] ]
 ];
 Print[ "ANYONICA_CHECK_OK ", If[ StringQ @ fcsDir && fcsDir =!= "", fcsDir, "the installed copy" ] ];
-Get[ fcsWorker ];
+Block[ { $ScriptCommandLine = Prepend[ fcsArgs, fcsWorker ] },
+	If[ Rest @ $ScriptCommandLine =!= fcsArgs,
+		fcsStop[ "this Mathematica does not let $ScriptCommandLine be set, so run_ring.wls would get no arguments" ]
+	];
+	Get[ fcsWorker ]
+];
 WLS
 	mv -f "$tmp" "$PINNED_WLS"
 }
@@ -1069,14 +1111,13 @@ ANYONICA_WHY=""
 # Sets OUTCOME to done | out_of_memory | timeout | crashed | env_error | wrong_anyonica
 run_attempt() {  # code attempt seconds
 	local code=$1 attempt=$2 slice=$3 dir="$BASEDIR/$1" wlog="$BASEDIR/$1/worker.log"
-	local before after oom_before rc timed_out=0 watcher script=$WORKER
+	local before after oom_before rc timed_out=0 watcher script=$PINNED_WLS
 
 	ELAPSED=0; EXIT_CODE=0; STAGES_DONE=0; NEW_FILES=""
 	CUR_T0=$(epoch)
 	# the Anyonica folder must still be at the commit of the settings
 	if ! ANYONICA_WHY=$(anyonica_ok); then OUTCOME=wrong_anyonica; return; fi
 	anyonica_ok > /dev/null   # once more in this shell: sets ANYONICA_HEAD
-	if uses_wrapper; then script=$PINNED_WLS; fi
 
 	rm -f "$dir/worker_started.txt"   # run_ring.wls writes it once Anyonica is loaded
 	before=$(stage_files "$code")
@@ -1085,6 +1126,7 @@ run_attempt() {  # code attempt seconds
 
 	CUR_T0=$(epoch)
 	FCS_ANYONICA_DIR=$ANYONICA_DIR FCS_ANYONICA_VERSION=$ANYONICA_VERSION FCS_WORKER=$WORKER \
+	FCS_CODE=$code FCS_BASEDIR=$BASEDIR FCS_MAXMEM=$MAX_MEMORY_BYTES \
 		timeout --signal=TERM --kill-after=60 "$slice" \
 		"${WOLFRAM_CMD[@]}" "$script" "$code" "$BASEDIR" "$MAX_MEMORY_BYTES" < /dev/null >> "$wlog" 2>&1 &
 	WORKER_PID=$!
@@ -1334,7 +1376,7 @@ worker_main() {  # script-dir level generation streak
 	elif ! why=$(anyonica_ok); then
 		log "$why"
 		settings_trouble=1
-	elif uses_wrapper && ! write_pinned_wls; then
+	elif ! write_pinned_wls; then
 		log "cannot write $PINNED_WLS"
 		env_trouble=1
 	elif ! setup_mathematica; then
@@ -1420,7 +1462,7 @@ check_main() {  # script-dir
 	guard_inside_job cpu "$QOS"
 	OWNER=$SLURM_JOB_ID
 	STATE_REAL=$STATE
-	local tmp="$STATE/check-$SLURM_JOB_ID" code rc bad=0 out k script=$WORKER why
+	local tmp="$STATE/check-$SLURM_JOB_ID" code rc bad=0 out k script why
 	mkdir -p "$tmp"
 	STATE=$tmp   # log lines of the test stay out of negishi.log
 	PINNED_WLS="$tmp/run_ring_pinned.wls"
@@ -1441,7 +1483,8 @@ check_main() {  # script-dir
 	else
 		say FAIL "$why"
 	fi
-	if uses_wrapper; then write_pinned_wls && script=$PINNED_WLS; fi
+	script=$PINNED_WLS
+	write_pinned_wls || say FAIL "cannot write $PINNED_WLS"
 
 	if setup_mathematica; then
 		say OK "Mathematica: ${WOLFRAM_CMD[*]} ($(command -v "${WOLFRAM_CMD[0]}"))"
@@ -1452,11 +1495,12 @@ check_main() {  # script-dir
 			say FAIL "run_ring.wls was not tried: Anyonica is not right (see above)"
 		else
 			FCS_ANYONICA_DIR=$ANYONICA_DIR FCS_ANYONICA_VERSION=$ANYONICA_VERSION FCS_WORKER=$WORKER \
+			FCS_CODE=$code FCS_BASEDIR=$tmp FCS_MAXMEM=$MAX_MEMORY_BYTES \
 				timeout --signal=TERM --kill-after=30 600 "${WOLFRAM_CMD[@]}" "$script" "$code" "$tmp" "$MAX_MEMORY_BYTES" < /dev/null > "$tmp/worker.log" 2>&1
 			rc=$?
 			if [[ $rc -eq 0 && -f $tmp/$code/summary.wxf ]]; then
 				say OK "run_ring.wls computed ring $code: $(grep -a -m 1 WORKER_READY "$tmp/worker.log")"
-				uses_wrapper && say OK "$(grep -a -m 1 ANYONICA_CHECK_OK "$tmp/worker.log" | sed 's/^ANYONICA_CHECK_OK/Anyonica was loaded from/')${ANYONICA_VERSION:+, version $ANYONICA_VERSION as the settings ask}"
+				say OK "$(grep -a -m 1 ANYONICA_CHECK_OK "$tmp/worker.log" | sed 's/^ANYONICA_CHECK_OK/Anyonica was loaded from/')${ANYONICA_VERSION:+, version $ANYONICA_VERSION as the settings ask}"
 				[[ -f $tmp/$code/log_pentagon/log.nb ]] || say FAIL "ring $code has no log_pentagon/log.nb: PrintLog does not work without a front end?"
 			else
 				say FAIL "run_ring.wls on ring $code gave exit code $rc. Its output:"
@@ -1832,6 +1876,17 @@ cmd_anyonica() {
 	return 0
 }
 
+# Old and new counts of rings that were computed again (compare_redo.wls). A few seconds of
+# Mathematica on the login node; it only reads the small summary files
+cmd_compare() {
+	local a
+	for a in "$@"; do valid_code "$a" || die "compare: '$a' is not a code"; done
+	[[ -f $SCRIPT_DIR/compare_redo.wls ]] || die "compare_redo.wls is not in $SCRIPT_DIR"
+	setup_mathematica > /dev/null || die "no Mathematica after 'module load $MATHEMATICA_MODULE'"
+	FCS_COMPARE_ARGS=$(printf '%s\n' "$BASEDIR" "$@") \
+		"${WOLFRAM_CMD[@]}" "$SCRIPT_DIR/compare_redo.wls" "$BASEDIR" "$@" < /dev/null
+}
+
 cmd_stop() {
 	local ids
 	mkdir -p "$STATE"
@@ -1859,6 +1914,7 @@ negishi_search.sh: fusion category search on Negishi
   ./negishi_search.sh redo CODE...          compute finished rings again from the first stage, with
   ./negishi_search.sh redo --all            the Anyonica of the settings; the results so far are kept
                                             in a subfolder of each ring's folder
+  ./negishi_search.sh compare [CODE...]     counts from before a redo next to the new ones
   ./negishi_search.sh anyonica              put the Anyonica folder at the commit of the settings
   ./negishi_search.sh stop [--after-ring]   cancel the jobs, or let them finish their ring
 
@@ -1871,10 +1927,10 @@ USAGE
 case "${1:-}" in
 	--worker)    shift; worker_main "$@" ;;
 	--check-job) shift; check_main "$@" ;;
-	start|check|status|push|retry|redo|anyonica|stop)
+	start|check|status|push|retry|redo|compare|anyonica|stop)
 		cmd=$1; shift
 		# Output cut short by a pipe (| head) must not stop a command half way through its git work
-		[[ $cmd == status ]] || trap '' PIPE
+		[[ $cmd == status || $cmd == compare ]] || trap '' PIPE
 		load_config "$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd -P)"
 		"cmd_$cmd" "$@"
 		;;

@@ -85,7 +85,7 @@ freshDirectory[ dir_ ] :=
 	);
 
 computeRing[ code_, dir_ ] :=
-	Module[ { r, file, t0, t1, t2, t3, t4, rawSol, pentSol, hexSol, pivSol, fullSol },
+	Module[ { r, file, t0, t1, t2, t3, t4, rawSol, pentSol, hexSol0, hexSol, pivSol, fullSol },
 		r    = FRBC @ code;
 		file = FileNameJoin @ { dir, # }&;
 
@@ -121,7 +121,7 @@ computeRing[ code_, dir_ ] :=
 				]
 			];
 
-		(* Stage 2: braided fusion categories. hexSol[[i]] are the braidings of pentSol[[i]] *)
+		(* Stage 2: braided fusion categories. hexSol0[[i]] are the braidings of pentSol[[i]] *)
 		stage[ "stage 2: hexagon solutions" ];
 		{ t2, hexSol0 } =
 			checkpoint[
@@ -150,12 +150,13 @@ computeRing[ code_, dir_ ] :=
 				)
 			];
 
-    hexSol =
-      Table[
-        If[ FilterRRules[hs] === { }, { pentSol[[i]] }, hexSol0[[i]] ]
-        ,
-        {i, Length @ hexSol0}
-      ];
+		(* For stage 4: a category without braiding keeps its pentagon solution, so that its
+		   pivotal structures still end up in the full solutions. hexSol0 stays what the solver found *)
+		hexSol =
+			Table[
+				If[ hexSol0[[i]] === { }, { pentSol[[i]] }, hexSol0[[i]] ],
+				{ i, Length @ hexSol0 }
+			];
 
 		(* Stage 3: pivotal fusion categories. pivSol[[i]] are the pivotal structures of pentSol[[i]] *)
 		stage[ "stage 3: pivotal structures" ];
@@ -204,7 +205,7 @@ computeRing[ code_, dir_ ] :=
 				"NumPentagon"        -> Length @ pentSol,
 				"UnitaryGauge"       -> ( UnitaryGaugeQ[ r, # ]& /@ pentSol ),
 				"NumHexagonTime"     -> t2,
-				"NumHexagon"         -> Length /@ hexSol,
+				"NumHexagon"         -> Length /@ hexSol0,
 				"PivotalTime"        -> t3,
 				"NumPivotal"         -> Length /@ pivSol,
 				"FullTime"           -> t4,
