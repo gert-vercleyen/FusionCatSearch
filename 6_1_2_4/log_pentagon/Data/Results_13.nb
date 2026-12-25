@@ -1,0 +1,2058 @@
+Notebook[
+ {Cell[BoxData[RowBox[{"\[LeftAssociation]", 
+      RowBox[{RowBox[{"\"Transforms\"", "\[Rule]", 
+          RowBox[{"{", RowBox[{RowBox[{RowBox[{"\[ScriptCapitalF]", "[", 
+                  RowBox[{"2", ",", "2", ",", "2", ",", "2", ",", "1", ",", 
+                    "1"}], "]"}], "\[Rule]", RowBox[{"\[ScriptCapitalF]", 
+                  "[", RowBox[{"2", ",", "2", ",", "2", ",", "2", ",", "1", 
+                    ",", "1"}], "]"}]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", ",", "3", 
+                    ",", "3", ",", "1", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "2", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", ",", 
+                       "3", ",", "3", ",", "1", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "3", "]"}], " ", RowBox[{"g", "[", 
+                     "4", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", ",", "4", 
+                    ",", "4", ",", "1", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "2", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", ",", 
+                       "4", ",", "4", ",", "1", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "3", "]"}], " ", RowBox[{"g", "[", 
+                     "4", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", ",", "5", 
+                    ",", "5", ",", "1", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "2", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", ",", 
+                       "5", ",", "5", ",", "1", ",", "5"}], "]"}]}], 
+                 SuperscriptBox[RowBox[{"g", "[", "5", "]"}], "2"]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                    "2", ",", "6", ",", "6", ",", "1", ",", "6"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], 
+                   " ", RowBox[{"g", "[", "2", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "2", ",", 
+                       "6", ",", "6", ",", "1", ",", "6"}], "]"}]}], 
+                 SuperscriptBox[RowBox[{"g", "[", "6", "]"}], "2"]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                    "3", ",", "2", ",", "3", ",", "4", ",", "4"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "3", "]"}], 
+                   " ", RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", ",", 
+                       "2", ",", "3", ",", "4", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "4", "]"}], " ", RowBox[{"g", "[", 
+                     "7", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", ",", "3", 
+                    ",", "1", ",", "4", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "3", "]"}], " ", 
+                   RowBox[{"g", "[", "13", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", ",", 
+                       "3", ",", "1", ",", "4", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "2", "]"}], " ", RowBox[{"g", "[", 
+                     "8", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", ",", "4", 
+                    ",", "2", ",", "4", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "3", "]"}], " ", 
+                   RowBox[{"g", "[", "14", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", ",", 
+                       "4", ",", "2", ",", "4", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "9", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", ",", "5", 
+                    ",", "6", ",", "4", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "3", "]"}], " ", 
+                   RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", ",", 
+                       "5", ",", "6", ",", "4", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "6", "]"}], " ", RowBox[{"g", "[", 
+                     "10", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", ",", "6", 
+                    ",", "5", ",", "4", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "3", "]"}], " ", 
+                   RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "3", ",", 
+                       "6", ",", "5", ",", "4", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "5", "]"}], " ", RowBox[{"g", "[", 
+                     "11", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "4", ",", "2", 
+                    ",", "4", ",", "3", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "4", "]"}], " ", 
+                   RowBox[{"g", "[", "7", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "4", ",", 
+                       "2", ",", "4", ",", "3", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "3", "]"}], " ", RowBox[{"g", "[", 
+                     "12", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "4", ",", "3", 
+                    ",", "2", ",", "3", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "4", "]"}], " ", 
+                   RowBox[{"g", "[", "8", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "4", ",", 
+                       "3", ",", "2", ",", "3", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "13", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "4", ",", "4", 
+                    ",", "1", ",", "3", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "4", "]"}], " ", 
+                   RowBox[{"g", "[", "9", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "4", ",", 
+                       "4", ",", "1", ",", "3", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "2", "]"}], " ", RowBox[{"g", "[", 
+                     "14", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "4", ",", "5", 
+                    ",", "6", ",", "3", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "4", "]"}], " ", 
+                   RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "4", ",", 
+                       "5", ",", "6", ",", "3", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "6", "]"}], " ", RowBox[{"g", "[", 
+                     "15", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "4", ",", "6", 
+                    ",", "5", ",", "3", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "4", "]"}], " ", 
+                   RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "4", ",", 
+                       "6", ",", "5", ",", "3", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "5", "]"}], " ", RowBox[{"g", "[", 
+                     "16", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", "2", 
+                    ",", "5", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", 
+                    "2", ",", "5", ",", "5", ",", "5"}], "]"}]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                    "5", ",", "3", ",", "6", ",", "5", ",", "6"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], 
+                   " ", RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                       "5", ",", "3", ",", "6", ",", "5", ",", "6"}], 
+                     "]"}]}], RowBox[{"g", "[", "6", "]"}]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                    "5", ",", "4", ",", "6", ",", "5", ",", "6"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], 
+                   " ", RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                       "5", ",", "4", ",", "6", ",", "5", ",", "6"}], 
+                     "]"}]}], RowBox[{"g", "[", "6", "]"}]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                    "5", ",", "5", ",", "1", ",", "5", ",", "2"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], 
+                   " ", RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", 
+                       "5", ",", "1", ",", "5", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "2", "]"}], " ", RowBox[{"g", "[", 
+                     "21", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", "5", 
+                    ",", "2", ",", "5", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", 
+                       "5", ",", "2", ",", "5", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", "5", 
+                    ",", "6", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", 
+                       ",", "5", ",", "6", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "6", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", 
+                    "6", ",", "3", ",", "5", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", 
+                       "6", ",", "3", ",", "5", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "4", "]"}], " ", RowBox[{"g", "[", 
+                     "24", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", "6", 
+                    ",", "4", ",", "5", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", 
+                       "6", ",", "4", ",", "5", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "3", "]"}], " ", RowBox[{"g", "[", 
+                     "23", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", "6", 
+                    ",", "5", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "5", ",", 
+                    "6", ",", "5", ",", "5", ",", "5"}], "]"}]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", 
+                    "6", ",", "2", ",", "6", ",", "6", ",", "6"}], "]"}], 
+                "\[Rule]", RowBox[{"\[ScriptCapitalF]", "[", RowBox[
+                   {"2", ",", "6", ",", "2", ",", "6", ",", "6", ",", "6"}], 
+                  "]"}]}], ",", RowBox[{RowBox[{"\[ScriptCapitalF]", "[", 
+                  RowBox[{"2", ",", "6", ",", "3", ",", "5", ",", "6", ",", 
+                    "5"}], "]"}], "\[Rule]", FractionBox[RowBox[
+                  {RowBox[{"g", "[", "6", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", 
+                       "3", ",", "5", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "5", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", 
+                    "4", ",", "5", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", 
+                       ",", "4", ",", "5", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "5", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", 
+                    "5", ",", "3", ",", "6", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", 
+                       "5", ",", "3", ",", "6", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "4", "]"}], " ", RowBox[{"g", "[", 
+                     "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", "5", 
+                    ",", "4", ",", "6", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", 
+                       "5", ",", "4", ",", "6", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "3", "]"}], " ", RowBox[{"g", "[", 
+                     "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", "5", 
+                    ",", "5", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", 
+                       ",", "5", ",", "5", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "5", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", 
+                    "6", ",", "1", ",", "6", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", 
+                       "6", ",", "1", ",", "6", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "2", "]"}], " ", RowBox[{"g", "[", 
+                     "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", "6", 
+                    ",", "2", ",", "6", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", 
+                       "6", ",", "2", ",", "6", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", "6", 
+                    ",", "6", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"2", ",", "6", ",", 
+                    "6", ",", "6", ",", "6", ",", "6"}], "]"}]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", 
+                    "2", ",", "2", ",", "3", ",", "4", ",", "1"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "7", "]"}], 
+                   " ", RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "2", ",", 
+                       "2", ",", "3", ",", "4", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "2", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "2", ",", "3", 
+                    ",", "1", ",", "4", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "7", "]"}], " ", 
+                   RowBox[{"g", "[", "13", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "2", ",", 
+                       "3", ",", "1", ",", "4", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "3", "]"}], " ", RowBox[{"g", "[", 
+                     "9", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "2", ",", "4", 
+                    ",", "2", ",", "4", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "7", "]"}], " ", 
+                   RowBox[{"g", "[", "14", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "2", ",", 
+                       "4", ",", "2", ",", "4", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "4", "]"}], " ", RowBox[{"g", "[", 
+                     "8", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "2", ",", "5", 
+                    ",", "6", ",", "4", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "7", "]"}], " ", 
+                   RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "2", ",", 
+                       "5", ",", "6", ",", "4", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "5", "]"}], " ", RowBox[{"g", "[", 
+                     "10", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "2", ",", "6", 
+                    ",", "5", ",", "4", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "7", "]"}], " ", 
+                   RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "2", ",", 
+                       "6", ",", "5", ",", "4", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "6", "]"}], " ", RowBox[{"g", "[", 
+                     "11", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "3", ",", "2", 
+                    ",", "1", ",", "2", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "2", "]"}], " ", 
+                   RowBox[{"g", "[", "8", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "3", ",", 
+                       "2", ",", "1", ",", "2", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "7", "]"}], " ", RowBox[{"g", "[", 
+                     "9", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "3", ",", "3", 
+                    ",", "4", ",", "2", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "3", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "3", 
+                       ",", "3", ",", "4", ",", "2", ",", "2"}], "]"}]}], 
+                 RowBox[{"g", "[", "7", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "3", ",", 
+                    "4", ",", "3", ",", "2", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "4", "]"}], " ", 
+                   RowBox[{"g", "[", "8", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "3", ",", 
+                       "4", ",", "3", ",", "2", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "9", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "3", ",", "5", 
+                    ",", "5", ",", "2", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"g", "[", "8", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "3", ",", 
+                       "5", ",", "5", ",", "2", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "11", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "3", ",", "6", 
+                    ",", "6", ",", "2", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"g", "[", "8", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "3", ",", 
+                       "6", ",", "6", ",", "2", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "11", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "4", ",", "2", 
+                    ",", "2", ",", "1", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "9", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "4", ",", 
+                       "2", ",", "2", ",", "1", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "8", "]"}], " ", RowBox[{"g", "[", 
+                     "12", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "4", ",", "3", 
+                    ",", "3", ",", "1", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "9", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "4", 
+                       ",", "3", ",", "3", ",", "1", ",", "1"}], "]"}]}], 
+                 RowBox[{"g", "[", "13", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "4", ",", 
+                    "4", ",", "4", ",", "1", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "9", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "4", ",", 
+                       "4", ",", "4", ",", "1", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "7", "]"}], " ", RowBox[{"g", "[", 
+                     "14", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "4", ",", "5", 
+                    ",", "5", ",", "1", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "9", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "4", ",", 
+                       "5", ",", "5", ",", "1", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "15", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "4", ",", "6", 
+                    ",", "6", ",", "1", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "9", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "4", ",", 
+                       "6", ",", "6", ",", "1", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "16", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", "2", 
+                    ",", "6", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", 
+                       ",", "2", ",", "6", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "17", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", 
+                    "3", ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", 
+                       "3", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "18", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", "4", 
+                    ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", 
+                       "4", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "19", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", "5", 
+                    ",", "3", ",", "6", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", 
+                       "5", ",", "3", ",", "6", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", "5", 
+                    ",", "4", ",", "6", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", 
+                       "5", ",", "4", ",", "6", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "7", "]"}], " ", RowBox[{"g", "[", 
+                     "21", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", "5", 
+                    ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", 
+                       "5", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "22", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", "6", 
+                    ",", "1", ",", "6", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", 
+                       "6", ",", "1", ",", "6", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "9", "]"}], " ", RowBox[{"g", "[", 
+                     "24", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", "6", 
+                    ",", "2", ",", "6", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", 
+                       "6", ",", "2", ",", "6", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "8", "]"}], " ", RowBox[{"g", "[", 
+                     "23", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", ",", "6", 
+                    ",", "6", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "34", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "5", 
+                       ",", "6", ",", "6", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "25", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", 
+                    "2", ",", "5", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", 
+                       ",", "2", ",", "5", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "26", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", 
+                    "3", ",", "6", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", 
+                       "3", ",", "6", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "27", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", "4", 
+                    ",", "6", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", 
+                       "4", ",", "6", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "28", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", "5", 
+                    ",", "1", ",", "5", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", 
+                       "5", ",", "1", ",", "5", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "9", "]"}], " ", RowBox[{"g", "[", 
+                     "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", "5", 
+                    ",", "2", ",", "5", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", 
+                       "5", ",", "2", ",", "5", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "8", "]"}], " ", RowBox[{"g", "[", 
+                     "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", "5", 
+                    ",", "6", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", 
+                       "5", ",", "6", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "31", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", "6", 
+                    ",", "3", ",", "5", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", 
+                       "6", ",", "3", ",", "5", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", "6", 
+                    ",", "4", ",", "5", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", 
+                       "6", ",", "4", ",", "5", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "7", "]"}], " ", RowBox[{"g", "[", 
+                     "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", ",", "6", 
+                    ",", "5", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"3", ",", "6", 
+                       ",", "6", ",", "5", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "34", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "2", ",", 
+                    "2", ",", "4", ",", "3", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "7", "]"}], " ", 
+                   RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "2", ",", 
+                       "2", ",", "4", ",", "3", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "2", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "2", ",", "3", 
+                    ",", "2", ",", "3", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "8", "]"}], " ", 
+                   RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "2", ",", 
+                       "3", ",", "2", ",", "3", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "3", "]"}], " ", RowBox[{"g", "[", 
+                     "14", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "2", ",", "4", 
+                    ",", "1", ",", "3", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "9", "]"}], " ", 
+                   RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "2", ",", 
+                       "4", ",", "1", ",", "3", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "4", "]"}], " ", RowBox[{"g", "[", 
+                     "13", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "2", ",", "5", 
+                    ",", "6", ",", "3", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "2", ",", 
+                       "5", ",", "6", ",", "3", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "5", "]"}], " ", RowBox[{"g", "[", 
+                     "15", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "2", ",", "6", 
+                    ",", "5", ",", "3", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "2", ",", 
+                       "6", ",", "5", ",", "3", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "6", "]"}], " ", RowBox[{"g", "[", 
+                     "16", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "3", ",", "2", 
+                    ",", "2", ",", "1", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "13", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "3", ",", 
+                       "2", ",", "2", ",", "1", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "7", "]"}], " ", RowBox[{"g", "[", 
+                     "14", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "3", ",", "3", 
+                    ",", "3", ",", "1", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "13", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "3", ",", 
+                       "3", ",", "3", ",", "1", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "8", "]"}], " ", RowBox[{"g", "[", 
+                     "12", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "3", ",", "4", 
+                    ",", "4", ",", "1", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "13", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "3", 
+                       ",", "4", ",", "4", ",", "1", ",", "1"}], "]"}]}], 
+                 RowBox[{"g", "[", "9", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "3", ",", 
+                    "5", ",", "5", ",", "1", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "13", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "3", ",", 
+                       "5", ",", "5", ",", "1", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "16", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "3", ",", "6", 
+                    ",", "6", ",", "1", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "13", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "3", ",", 
+                       "6", ",", "6", ",", "1", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "15", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "4", ",", "2", 
+                    ",", "1", ",", "2", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "2", "]"}], " ", 
+                   RowBox[{"g", "[", "14", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "4", ",", 
+                       "2", ",", "1", ",", "2", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"g", "[", "13", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "4", ",", "3", 
+                    ",", "4", ",", "2", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "3", "]"}], " ", 
+                   RowBox[{"g", "[", "14", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "4", ",", 
+                       "3", ",", "4", ",", "2", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "13", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "4", ",", "4", 
+                    ",", "3", ",", "2", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "4", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "4", 
+                       ",", "4", ",", "3", ",", "2", ",", "2"}], "]"}]}], 
+                 RowBox[{"g", "[", "12", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "4", ",", 
+                    "5", ",", "5", ",", "2", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"g", "[", "14", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "4", ",", 
+                       "5", ",", "5", ",", "2", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "16", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "4", ",", "6", 
+                    ",", "6", ",", "2", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"g", "[", "14", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "4", ",", 
+                       "6", ",", "6", ",", "2", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "16", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", "2", 
+                    ",", "6", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", 
+                       ",", "2", ",", "6", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "17", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", 
+                    "3", ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", 
+                       "3", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"g", "[", "18", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", "4", 
+                    ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", 
+                       "4", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"g", "[", "19", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", "5", 
+                    ",", "3", ",", "6", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", 
+                       "5", ",", "3", ",", "6", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"g", "[", "21", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", "5", 
+                    ",", "4", ",", "6", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", 
+                       "5", ",", "4", ",", "6", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", "5", 
+                    ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", 
+                       "5", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"g", "[", "22", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", "6", 
+                    ",", "1", ",", "6", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", 
+                       "6", ",", "1", ",", "6", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "13", "]"}], " ", RowBox[
+                    {"g", "[", "23", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", "6", 
+                    ",", "2", ",", "6", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", 
+                       "6", ",", "2", ",", "6", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "14", "]"}], " ", RowBox[
+                    {"g", "[", "24", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", ",", "6", 
+                    ",", "6", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "34", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "5", 
+                       ",", "6", ",", "6", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "25", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", 
+                    "2", ",", "5", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", 
+                       ",", "2", ",", "5", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "26", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", 
+                    "3", ",", "6", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", 
+                       "3", ",", "6", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "27", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", "4", 
+                    ",", "6", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", 
+                       "4", ",", "6", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "28", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", "5", 
+                    ",", "1", ",", "5", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", 
+                       "5", ",", "1", ",", "5", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "13", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", "5", 
+                    ",", "2", ",", "5", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", 
+                       "5", ",", "2", ",", "5", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "14", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", "5", 
+                    ",", "6", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", 
+                       "5", ",", "6", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "31", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", "6", 
+                    ",", "3", ",", "5", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", 
+                       "6", ",", "3", ",", "5", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", "6", 
+                    ",", "4", ",", "5", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", 
+                       "6", ",", "4", ",", "5", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", ",", "6", 
+                    ",", "5", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"4", ",", "6", 
+                       ",", "6", ",", "5", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "34", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", ",", 
+                    "2", ",", "5", ",", "5", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{SuperscriptBox[RowBox[{"g", "[", "17", 
+                      "]"}], "2"], " ", RowBox[{"\[ScriptCapitalF]", "[", 
+                     RowBox[{"5", ",", "2", ",", "2", ",", "5", ",", "5", 
+                       ",", "1"}], "]"}]}], RowBox[{RowBox[{"g", "[", "1", 
+                     "]"}], " ", RowBox[{"g", "[", "2", "]"}]}]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", 
+                    "2", ",", "3", ",", "6", ",", "5", ",", "4"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], 
+                   " ", RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", ",", 
+                       "3", ",", "6", ",", "5", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "3", "]"}], " ", RowBox[{"g", "[", 
+                     "19", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", ",", "4", 
+                    ",", "6", ",", "5", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", ",", 
+                       "4", ",", "6", ",", "5", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "4", "]"}], " ", RowBox[{"g", "[", 
+                     "18", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", ",", "5", 
+                    ",", "1", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", 
+                       ",", "5", ",", "1", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "5", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", ",", 
+                    "5", ",", "2", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", 
+                       ",", "5", ",", "2", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "5", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", ",", 
+                    "5", ",", "6", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", 
+                       ",", "5", ",", "6", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "5", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", ",", 
+                    "6", ",", "3", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", 
+                       ",", "6", ",", "3", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "6", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", ",", 
+                    "6", ",", "4", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", 
+                       ",", "6", ",", "4", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "6", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", ",", 
+                    "6", ",", "5", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "2", 
+                       ",", "6", ",", "5", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "6", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", 
+                    "2", ",", "6", ",", "6", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "26", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", 
+                       "2", ",", "6", ",", "6", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "7", "]"}], " ", RowBox[{"g", "[", 
+                     "19", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", "3", 
+                    ",", "5", ",", "6", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", 
+                       "3", ",", "5", ",", "6", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "8", "]"}], " ", RowBox[{"g", "[", 
+                     "17", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", "4", 
+                    ",", "5", ",", "6", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", 
+                       "4", ",", "5", ",", "6", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "9", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", "5", 
+                    ",", "3", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", 
+                       "5", ",", "3", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "23", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", "5", 
+                    ",", "4", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", 
+                       "5", ",", "4", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "24", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", "5", 
+                    ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", 
+                       "5", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "25", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", "6", 
+                    ",", "1", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", 
+                       "6", ",", "1", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", "6", 
+                    ",", "2", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", 
+                       "6", ",", "2", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "21", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", "6", 
+                    ",", "6", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "34", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "3", ",", 
+                       "6", ",", "6", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "22", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", "2", 
+                    ",", "6", ",", "6", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "26", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", 
+                       "2", ",", "6", ",", "6", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"g", "[", "18", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", "3", 
+                    ",", "5", ",", "6", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", 
+                       "3", ",", "5", ",", "6", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "13", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", "4", 
+                    ",", "5", ",", "6", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", 
+                       "4", ",", "5", ",", "6", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "14", "]"}], " ", RowBox[
+                    {"g", "[", "17", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", "5", 
+                    ",", "3", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", 
+                       "5", ",", "3", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "23", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", "5", 
+                    ",", "4", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", 
+                       "5", ",", "4", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "24", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", "5", 
+                    ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", 
+                       "5", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "25", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", "6", 
+                    ",", "1", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", 
+                       "6", ",", "1", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"g", "[", "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", "6", 
+                    ",", "2", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", 
+                       "6", ",", "2", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"g", "[", "21", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", "6", 
+                    ",", "6", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "34", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "4", ",", 
+                       "6", ",", "6", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"g", "[", "22", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "2", 
+                    ",", "1", ",", "2", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "2", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "2", ",", "1", ",", "2", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "17", "]"}], " ", RowBox[
+                    {"g", "[", "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "2", 
+                    ",", "2", ",", "1", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "2", ",", "2", ",", "1", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "17", "]"}], " ", RowBox[
+                    {"g", "[", "21", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "2", 
+                    ",", "6", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", 
+                       ",", "2", ",", "6", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "17", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                    "3", ",", "3", ",", "1", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "3", ",", "3", ",", "1", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "23", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "3", 
+                    ",", "4", ",", "2", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "3", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "3", ",", "4", ",", "2", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "24", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "3", 
+                    ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "3", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "25", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "4", 
+                    ",", "3", ",", "2", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "4", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "4", ",", "3", ",", "2", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "23", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "4", 
+                    ",", "4", ",", "1", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "4", ",", "4", ",", "1", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "24", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "4", 
+                    ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "4", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "25", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "5", 
+                    ",", "3", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "29", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", 
+                       ",", "5", ",", "3", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "23", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                    "5", ",", "4", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "30", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", 
+                       ",", "5", ",", "4", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "24", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                    "5", ",", "5", ",", "1", ",", "1"}], "]"}], "\[Rule]", 
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                    "5", ",", "5", ",", "1", ",", "1"}], "]"}]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", 
+                    "5", ",", "5", ",", "5", ",", "1", ",", "2"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], 
+                   " ", RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "5", ",", "5", ",", "1", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "17", "]"}], " ", RowBox[
+                    {"g", "[", "21", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "5", 
+                    ",", "5", ",", "1", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "5", ",", "5", ",", "1", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "25", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "5", 
+                    ",", "5", ",", "2", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "5", ",", "5", ",", "2", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "5", 
+                    ",", "5", ",", "2", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", 
+                       ",", "5", ",", "5", ",", "2", ",", "2"}], "]"}]}], 
+                 RowBox[{"g", "[", "17", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                    "5", ",", "5", ",", "2", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "5", ",", "5", ",", "2", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "25", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "5", 
+                    ",", "5", ",", "6", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "5", ",", "5", ",", "6", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "5", 
+                    ",", "5", ",", "6", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "5", ",", "5", ",", "6", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "17", "]"}], " ", RowBox[
+                    {"g", "[", "21", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "5", 
+                    ",", "5", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "31", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", 
+                       ",", "5", ",", "5", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "25", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                    "6", ",", "1", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "6", ",", "1", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"g", "[", "25", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "6", 
+                    ",", "2", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "6", ",", "2", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"g", "[", "25", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "6", 
+                    ",", "6", ",", "1", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "6", ",", "6", ",", "1", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "23", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "6", 
+                    ",", "6", ",", "1", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "6", ",", "6", ",", "1", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "24", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "6", 
+                    ",", "6", ",", "1", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "6", ",", "6", ",", "1", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "25", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "6", 
+                    ",", "6", ",", "2", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "6", ",", "6", ",", "2", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "23", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "6", 
+                    ",", "6", ",", "2", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "6", ",", "6", ",", "2", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "24", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "6", 
+                    ",", "6", ",", "2", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "6", ",", "6", ",", "2", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "25", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "6", 
+                    ",", "6", ",", "6", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "34", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "6", ",", "6", ",", "6", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "23", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "6", 
+                    ",", "6", ",", "6", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "34", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", 
+                       "6", ",", "6", ",", "6", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "24", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", ",", "6", 
+                    ",", "6", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "34", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "5", 
+                       ",", "6", ",", "6", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "25", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                    "2", ",", "3", ",", "4", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "12", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "2", ",", "3", ",", "4", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"g", "[", "26", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "2", 
+                    ",", "4", ",", "3", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "7", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "2", ",", "4", ",", "3", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"g", "[", "26", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "2", 
+                    ",", "5", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", 
+                       ",", "2", ",", "5", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "26", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                    "3", ",", "1", ",", "4", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "13", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "3", ",", "1", ",", "4", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"g", "[", "27", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "3", 
+                    ",", "2", ",", "3", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "8", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "3", ",", "2", ",", "3", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"g", "[", "27", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "3", 
+                    ",", "6", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "25", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "3", ",", "6", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "27", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "4", 
+                    ",", "1", ",", "3", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "9", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "4", ",", "1", ",", "3", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "20", "]"}], " ", RowBox[
+                    {"g", "[", "28", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "4", 
+                    ",", "2", ",", "4", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "14", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "4", ",", "2", ",", "4", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"g", "[", "28", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "4", 
+                    ",", "6", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "25", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "4", ",", "6", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "28", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "5", 
+                    ",", "1", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", 
+                       ",", "5", ",", "1", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "31", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                    "5", ",", "2", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", 
+                       ",", "5", ",", "2", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "31", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                    "5", ",", "6", ",", "3", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "5", ",", "6", ",", "3", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "5", 
+                    ",", "6", ",", "3", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "5", ",", "6", ",", "3", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "5", 
+                    ",", "6", ",", "3", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "5", ",", "6", ",", "3", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "31", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "5", 
+                    ",", "6", ",", "4", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "5", ",", "6", ",", "4", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "5", 
+                    ",", "6", ",", "4", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "5", ",", "6", ",", "4", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "5", 
+                    ",", "6", ",", "4", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "5", ",", "6", ",", "4", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "31", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "5", 
+                    ",", "6", ",", "5", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "25", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "5", ",", "6", ",", "5", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "5", 
+                    ",", "6", ",", "5", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "25", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "5", ",", "6", ",", "5", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "5", 
+                    ",", "6", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", 
+                       ",", "5", ",", "6", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "31", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                    "6", ",", "3", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", 
+                       ",", "6", ",", "3", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "34", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                    "6", ",", "4", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", 
+                       ",", "6", ",", "4", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "34", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                    "6", ",", "5", ",", "3", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "6", ",", "5", ",", "3", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "6", 
+                    ",", "5", ",", "3", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "6", ",", "5", ",", "3", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "17", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "6", 
+                    ",", "5", ",", "3", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "6", ",", "5", ",", "3", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "25", "]"}], " ", RowBox[
+                    {"g", "[", "34", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "6", 
+                    ",", "5", ",", "4", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "6", ",", "5", ",", "4", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "6", 
+                    ",", "5", ",", "4", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "6", ",", "5", ",", "4", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "17", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "6", 
+                    ",", "5", ",", "4", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "6", ",", "5", ",", "4", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "25", "]"}], " ", RowBox[
+                    {"g", "[", "34", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "6", 
+                    ",", "5", ",", "5", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{SuperscriptBox[RowBox[{"g", "[", "25", 
+                      "]"}], "2"], " ", RowBox[{"\[ScriptCapitalF]", "[", 
+                     RowBox[{"5", ",", "6", ",", "6", ",", "5", ",", "5", 
+                       ",", "1"}], "]"}]}], RowBox[{RowBox[{"g", "[", "1", 
+                     "]"}], " ", RowBox[{"g", "[", "32", "]"}]}]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", 
+                    "6", ",", "6", ",", "5", ",", "5", ",", "2"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{SuperscriptBox[RowBox[
+                     {"g", "[", "25", "]"}], "2"], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", 
+                       "6", ",", "5", ",", "5", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "17", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", ",", "6", 
+                    ",", "5", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"5", ",", "6", 
+                       ",", "6", ",", "5", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "34", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", ",", 
+                    "2", ",", "6", ",", "6", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{SuperscriptBox[RowBox[{"g", "[", "26", 
+                      "]"}], "2"], " ", RowBox[{"\[ScriptCapitalF]", "[", 
+                     RowBox[{"6", ",", "2", ",", "2", ",", "6", ",", "6", 
+                       ",", "1"}], "]"}]}], RowBox[{RowBox[{"g", "[", "1", 
+                     "]"}], " ", RowBox[{"g", "[", "2", "]"}]}]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", 
+                    "2", ",", "3", ",", "5", ",", "6", ",", "4"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], 
+                   " ", RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", ",", 
+                       "3", ",", "5", ",", "6", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "3", "]"}], " ", RowBox[{"g", "[", 
+                     "28", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", ",", "4", 
+                    ",", "5", ",", "6", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", ",", 
+                       "4", ",", "5", ",", "6", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "4", "]"}], " ", RowBox[{"g", "[", 
+                     "27", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", ",", "5", 
+                    ",", "3", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", 
+                       ",", "5", ",", "3", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "5", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", ",", 
+                    "5", ",", "4", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", 
+                       ",", "5", ",", "4", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "5", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", ",", 
+                    "5", ",", "5", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", 
+                       ",", "5", ",", "5", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "5", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", ",", 
+                    "6", ",", "1", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", 
+                       ",", "6", ",", "1", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "6", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", ",", 
+                    "6", ",", "2", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", 
+                       ",", "6", ",", "2", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "6", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", ",", 
+                    "6", ",", "6", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "26", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "2", 
+                       ",", "6", ",", "6", ",", "6", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "6", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", 
+                    "2", ",", "5", ",", "5", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", 
+                       "2", ",", "5", ",", "5", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "7", "]"}], " ", RowBox[{"g", "[", 
+                     "28", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", "3", 
+                    ",", "6", ",", "5", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", 
+                       "3", ",", "6", ",", "5", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "8", "]"}], " ", RowBox[{"g", "[", 
+                     "26", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", "4", 
+                    ",", "6", ",", "5", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", 
+                       "4", ",", "6", ",", "5", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "9", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", "5", 
+                    ",", "1", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "20", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", 
+                       "5", ",", "1", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", "5", 
+                    ",", "2", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "21", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", 
+                       "5", ",", "2", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", "5", 
+                    ",", "6", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", 
+                       "5", ",", "6", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "10", "]"}], " ", RowBox[
+                    {"g", "[", "34", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", "6", 
+                    ",", "3", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "23", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", 
+                       "6", ",", "3", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", "6", 
+                    ",", "4", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "24", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", 
+                       "6", ",", "4", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", "6", 
+                    ",", "5", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "3", ",", 
+                       "6", ",", "5", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "11", "]"}], " ", RowBox[
+                    {"g", "[", "31", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", "2", 
+                    ",", "5", ",", "5", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "17", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", 
+                       "2", ",", "5", ",", "5", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "12", "]"}], " ", RowBox[
+                    {"g", "[", "27", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", "3", 
+                    ",", "6", ",", "5", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "18", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", 
+                       "3", ",", "6", ",", "5", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "13", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", "4", 
+                    ",", "6", ",", "5", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "19", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", 
+                       "4", ",", "6", ",", "5", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "14", "]"}], " ", RowBox[
+                    {"g", "[", "26", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", "5", 
+                    ",", "1", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "20", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", 
+                       "5", ",", "1", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", "5", 
+                    ",", "2", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "21", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", 
+                       "5", ",", "2", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", "5", 
+                    ",", "6", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", 
+                       "5", ",", "6", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "15", "]"}], " ", RowBox[
+                    {"g", "[", "34", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", "6", 
+                    ",", "3", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "23", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", 
+                       "6", ",", "3", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", "6", 
+                    ",", "4", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "24", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", 
+                       "6", ",", "4", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", "6", 
+                    ",", "5", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "4", ",", 
+                       "6", ",", "5", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "16", "]"}], " ", RowBox[
+                    {"g", "[", "31", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "2", 
+                    ",", "3", ",", "4", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "12", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "2", ",", "3", ",", "4", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "17", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "2", 
+                    ",", "4", ",", "3", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "7", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "2", ",", "4", ",", "3", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "17", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "2", 
+                    ",", "5", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                    "2", ",", "5", ",", "5", ",", "5"}], "]"}]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", 
+                    "5", ",", "3", ",", "1", ",", "4", ",", "6"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "13", "]"}], 
+                   " ", RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "3", ",", "1", ",", "4", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "3", 
+                    ",", "2", ",", "3", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "8", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "3", ",", "2", ",", "3", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "18", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "3", 
+                    ",", "6", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "31", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", 
+                       ",", "3", ",", "6", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "34", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                    "4", ",", "1", ",", "3", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "9", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "4", ",", "1", ",", "3", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "4", 
+                    ",", "2", ",", "4", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "14", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "4", ",", "2", ",", "4", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "19", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "4", 
+                    ",", "6", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "31", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", 
+                       ",", "4", ",", "6", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "34", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                    "5", ",", "1", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "20", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "5", ",", "1", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "5", 
+                    ",", "2", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "21", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "5", ",", "2", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "5", 
+                    ",", "6", ",", "3", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "5", ",", "6", ",", "3", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "5", 
+                    ",", "6", ",", "3", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "5", ",", "6", ",", "3", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"g", "[", "26", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "5", 
+                    ",", "6", ",", "3", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "10", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "5", ",", "6", ",", "3", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "34", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "5", 
+                    ",", "6", ",", "4", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "5", ",", "6", ",", "4", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "5", 
+                    ",", "6", ",", "4", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "5", ",", "6", ",", "4", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"g", "[", "26", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "5", 
+                    ",", "6", ",", "4", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "15", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "5", ",", "6", ",", "4", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "22", "]"}], " ", RowBox[
+                    {"g", "[", "34", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "5", 
+                    ",", "6", ",", "5", ",", "1"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "5", ",", "6", ",", "5", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "20", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "5", 
+                    ",", "6", ",", "5", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "22", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "5", ",", "6", ",", "5", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "21", "]"}], " ", RowBox[
+                    {"g", "[", "26", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "5", 
+                    ",", "6", ",", "5", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "31", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", 
+                       ",", "5", ",", "6", ",", "5", ",", "6"}], "]"}]}], 
+                 RowBox[{"g", "[", "34", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                    "6", ",", "3", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "23", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "6", ",", "3", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "25", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "6", 
+                    ",", "4", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "24", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "6", ",", "4", ",", "5", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "25", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "6", 
+                    ",", "5", ",", "3", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "6", ",", "5", ",", "3", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"g", "[", "27", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "6", 
+                    ",", "5", ",", "3", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "6", ",", "5", ",", "3", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"g", "[", "28", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "6", 
+                    ",", "5", ",", "3", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "11", "]"}], " ", 
+                   RowBox[{"g", "[", "29", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "6", ",", "5", ",", "3", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "25", "]"}], " ", RowBox[
+                    {"g", "[", "31", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "6", 
+                    ",", "5", ",", "4", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "6", ",", "5", ",", "4", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"g", "[", "27", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "6", 
+                    ",", "5", ",", "4", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "6", ",", "5", ",", "4", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"g", "[", "28", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "6", 
+                    ",", "5", ",", "4", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "16", "]"}], " ", 
+                   RowBox[{"g", "[", "30", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "6", ",", "5", ",", "4", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "25", "]"}], " ", RowBox[
+                    {"g", "[", "31", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "6", 
+                    ",", "5", ",", "5", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "6", ",", "5", ",", "5", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "23", "]"}], " ", RowBox[
+                    {"g", "[", "27", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "6", 
+                    ",", "5", ",", "5", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "25", "]"}], " ", 
+                   RowBox[{"g", "[", "31", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                       "6", ",", "5", ",", "5", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "24", "]"}], " ", RowBox[
+                    {"g", "[", "28", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", "6", 
+                    ",", "5", ",", "5", ",", "5"}], "]"}], "\[Rule]", 
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "5", ",", 
+                    "6", ",", "5", ",", "5", ",", "5"}], "]"}]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", 
+                    "6", ",", "2", ",", "1", ",", "2", ",", "6"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "2", "]"}], 
+                   " ", RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "2", ",", "1", ",", "2", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "26", "]"}], " ", RowBox[
+                    {"g", "[", "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "2", 
+                    ",", "2", ",", "1", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "2", ",", "2", ",", "1", ",", "6"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "26", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "2", 
+                    ",", "6", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                    "2", ",", "6", ",", "6", ",", "6"}], "]"}]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", 
+                    "6", ",", "3", ",", "3", ",", "1", ",", "5"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], 
+                   " ", RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "3", ",", "3", ",", "1", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "3", 
+                    ",", "4", ",", "2", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "3", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "3", ",", "4", ",", "2", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "3", 
+                    ",", "5", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "34", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", 
+                       ",", "3", ",", "5", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "31", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                    "4", ",", "3", ",", "2", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "4", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "4", ",", "3", ",", "2", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "4", 
+                    ",", "4", ",", "1", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "4", ",", "4", ",", "1", ",", "5"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "4", 
+                    ",", "5", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "34", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", 
+                       ",", "4", ",", "5", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "31", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                    "5", ",", "3", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "34", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", 
+                       ",", "5", ",", "3", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "31", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                    "5", ",", "4", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "34", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", 
+                       ",", "5", ",", "4", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "31", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                    "5", ",", "5", ",", "1", ",", "3"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "5", ",", "5", ",", "1", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "5", 
+                    ",", "5", ",", "1", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "5", ",", "5", ",", "1", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "5", 
+                    ",", "5", ",", "1", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "5", ",", "5", ",", "1", ",", "5"}], "]"}]}], 
+                 SuperscriptBox[RowBox[{"g", "[", "31", "]"}], "2"]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", 
+                    "6", ",", "5", ",", "5", ",", "2", ",", "3"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], 
+                   " ", RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "5", ",", "5", ",", "2", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "5", 
+                    ",", "5", ",", "2", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "5", ",", "5", ",", "2", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "5", 
+                    ",", "5", ",", "2", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "5", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "5", ",", "5", ",", "2", ",", "5"}], "]"}]}], 
+                 SuperscriptBox[RowBox[{"g", "[", "31", "]"}], "2"]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", 
+                    "6", ",", "5", ",", "5", ",", "6", ",", "3"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "31", "]"}], 
+                   " ", RowBox[{"g", "[", "34", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "5", ",", "5", ",", "6", ",", "3"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "27", "]"}], " ", RowBox[
+                    {"g", "[", "29", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "5", 
+                    ",", "5", ",", "6", ",", "4"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "31", "]"}], " ", 
+                   RowBox[{"g", "[", "34", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "5", ",", "5", ",", "6", ",", "4"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "28", "]"}], " ", RowBox[
+                    {"g", "[", "30", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "5", 
+                    ",", "5", ",", "6", ",", "5"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "34", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", 
+                       ",", "5", ",", "5", ",", "6", ",", "5"}], "]"}]}], 
+                 RowBox[{"g", "[", "31", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                    "6", ",", "1", ",", "6", ",", "6"}], "]"}], "\[Rule]", 
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                    "6", ",", "1", ",", "6", ",", "6"}], "]"}]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", 
+                    "6", ",", "6", ",", "2", ",", "6", ",", "6"}], "]"}], 
+                "\[Rule]", RowBox[{"\[ScriptCapitalF]", "[", RowBox[
+                   {"6", ",", "6", ",", "6", ",", "2", ",", "6", ",", "6"}], 
+                  "]"}]}], ",", RowBox[{RowBox[{"\[ScriptCapitalF]", "[", 
+                  RowBox[{"6", ",", "6", ",", "6", ",", "6", ",", "1", ",", 
+                    "1"}], "]"}], "\[Rule]", RowBox[{"\[ScriptCapitalF]", 
+                  "[", RowBox[{"6", ",", "6", ",", "6", ",", "6", ",", "1", 
+                    ",", "1"}], "]"}]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "6", 
+                    ",", "6", ",", "1", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "6", ",", "6", ",", "1", ",", "2"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "26", "]"}], " ", RowBox[
+                    {"g", "[", "33", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "6", 
+                    ",", "6", ",", "1", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "1", "]"}], " ", 
+                   RowBox[{"g", "[", "32", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "6", ",", "6", ",", "1", ",", "6"}], "]"}]}], 
+                 SuperscriptBox[RowBox[{"g", "[", "34", "]"}], "2"]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", 
+                    "6", ",", "6", ",", "6", ",", "2", ",", "1"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], 
+                   " ", RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "6", ",", "6", ",", "2", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "6", 
+                    ",", "6", ",", "2", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", 
+                       ",", "6", ",", "6", ",", "2", ",", "2"}], "]"}]}], 
+                 RowBox[{"g", "[", "26", "]"}]]}], ",", RowBox[{
+                RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                    "6", ",", "6", ",", "2", ",", "6"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{RowBox[{"g", "[", "6", "]"}], " ", 
+                   RowBox[{"g", "[", "33", "]"}], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "6", ",", "6", ",", "2", ",", "6"}], "]"}]}], 
+                 SuperscriptBox[RowBox[{"g", "[", "34", "]"}], "2"]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", 
+                    "6", ",", "6", ",", "6", ",", "6", ",", "1"}], "]"}], 
+                "\[Rule]", FractionBox[RowBox[{SuperscriptBox[RowBox[
+                     {"g", "[", "34", "]"}], "2"], " ", RowBox[
+                    {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", 
+                       "6", ",", "6", ",", "6", ",", "1"}], "]"}]}], 
+                 RowBox[{RowBox[{"g", "[", "1", "]"}], " ", RowBox[{"g", "[", 
+                     "32", "]"}]}]]}], ",", RowBox[{RowBox[
+                 {"\[ScriptCapitalF]", "[", RowBox[{"6", ",", "6", ",", "6", 
+                    ",", "6", ",", "6", ",", "2"}], "]"}], "\[Rule]", 
+                FractionBox[RowBox[{SuperscriptBox[RowBox[{"g", "[", "34", 
+                      "]"}], "2"], " ", RowBox[{"\[ScriptCapitalF]", "[", 
+                     RowBox[{"6", ",", "6", ",", "6", ",", "6", ",", "6", 
+                       ",", "2"}], "]"}]}], RowBox[{RowBox[{"g", "[", "26", 
+                     "]"}], " ", RowBox[{"g", "[", "33", "]"}]}]]}], ",", 
+              RowBox[{RowBox[{"\[ScriptCapitalF]", "[", RowBox[{"6", ",", 
+                    "6", ",", "6", ",", "6", ",", "6", ",", "6"}], "]"}], 
+                "\[Rule]", RowBox[{"\[ScriptCapitalF]", "[", RowBox[
+                   {"6", ",", "6", ",", "6", ",", "6", ",", "6", ",", "6"}], 
+                  "]"}]}]}], "}"}]}], ",", RowBox[{"\"Symbols\"", "\[Rule]", 
+          RowBox[{"{", "g", "}"}]}]}], "\[RightAssociation]"}]], "Input"]}]
