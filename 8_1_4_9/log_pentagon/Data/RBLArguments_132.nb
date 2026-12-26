@@ -1,0 +1,911 @@
+Notebook[
+ {Cell[BoxData[RowBox[
+     {"{", RowBox[{RowBox[{"{", RowBox[{"\[LeftAssociation]", 
+            RowBox[{RowBox[{"\"Polynomials\"", "\[Rule]", RowBox[
+                 {"{", RowBox[{RowBox[{"1", "-", RowBox[{SqrtBox["3"], " ", 
+                        RowBox[{"z", "[", "1", "]"}]}], "-", RowBox[
+                       {"3", " ", SuperscriptBox[RowBox[{"z", "[", "1", 
+                          "]"}], "2"]}]}], ",", RowBox[{FractionBox[
+                       "\[ImaginaryI]", RowBox[{"\[ImaginaryI]", "+", 
+                         SqrtBox["3"]}]], "+", FractionBox[SqrtBox["3"], 
+                       RowBox[{"\[ImaginaryI]", "+", SqrtBox["3"]}]], "-", 
+                      FractionBox[RowBox[{"\[ImaginaryI]", " ", TemplateBox[
+                          <|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          1.73205080756887719317660412343684583902`15.8040747\
+72359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          1.7320508075688772 - 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          3, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 3|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         RowBox[{"z", "[", "1", "]"}]}], RowBox[
+                        {"\[ImaginaryI]", "+", SqrtBox["3"]}]], "-", 
+                      FractionBox[RowBox[{"3", " ", "\[ImaginaryI]", " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       RowBox[{"\[ImaginaryI]", "+", SqrtBox["3"]}]], "-", 
+                      FractionBox[RowBox[{"3", " ", SqrtBox["3"], " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       RowBox[{"\[ImaginaryI]", "+", SqrtBox["3"]}]]}], ",", 
+                    RowBox[{FractionBox["\[ImaginaryI]", RowBox[
+                        {"\[ImaginaryI]", "+", SqrtBox["3"]}]], "+", 
+                      FractionBox[SqrtBox["3"], RowBox[{"\[ImaginaryI]", "+", 
+                         SqrtBox["3"]}]], "+", FractionBox[RowBox[
+                        {"\[ImaginaryI]", " ", TemplateBox[<|"icon" -> 
+                          "Root", "small" -> RowBox[{InterpretationBox[
+                          StyleBox[TemplateBox[{"\"-1.73\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -1.73205080756887719317660412343684583902`15.804074\
+772359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -1.7320508075688772 + 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          2, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 2|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         RowBox[{"z", "[", "1", "]"}]}], RowBox[
+                        {"\[ImaginaryI]", "+", SqrtBox["3"]}]], "-", 
+                      FractionBox[RowBox[{"3", " ", "\[ImaginaryI]", " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       RowBox[{"\[ImaginaryI]", "+", SqrtBox["3"]}]], "-", 
+                      FractionBox[RowBox[{"3", " ", SqrtBox["3"], " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       RowBox[{"\[ImaginaryI]", "+", SqrtBox["3"]}]]}], ",", 
+                    RowBox[{RowBox[{"-", FractionBox["\[ImaginaryI]", 
+                         RowBox[{RowBox[{"-", "\[ImaginaryI]"}], "+", SqrtBox[
+                          "3"]}]]}], "+", FractionBox[SqrtBox["3"], RowBox[
+                        {RowBox[{"-", "\[ImaginaryI]"}], "+", SqrtBox[
+                          "3"]}]], "+", FractionBox[RowBox[{"\[ImaginaryI]", 
+                         " ", TemplateBox[<|"icon" -> "Root", "small" -> 
+                          RowBox[{InterpretationBox[StyleBox[TemplateBox[
+                          {"\"1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          1.73205080756887719317660412343684583902`15.8040747\
+72359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          1.7320508075688772 + 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          4, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 4|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         RowBox[{"z", "[", "1", "]"}]}], RowBox[{RowBox[
+                          {"-", "\[ImaginaryI]"}], "+", SqrtBox["3"]}]], "+", 
+                      FractionBox[RowBox[{"3", " ", "\[ImaginaryI]", " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       RowBox[{RowBox[{"-", "\[ImaginaryI]"}], "+", SqrtBox[
+                          "3"]}]], "-", FractionBox[RowBox[{"3", " ", 
+                         SqrtBox["3"], " ", SuperscriptBox[RowBox[{"z", "[", 
+                          "1", "]"}], "2"]}], RowBox[{RowBox[{"-", 
+                          "\[ImaginaryI]"}], "+", SqrtBox["3"]}]]}], ",", 
+                    RowBox[{RowBox[{"-", FractionBox["\[ImaginaryI]", 
+                         RowBox[{RowBox[{"-", "\[ImaginaryI]"}], "+", SqrtBox[
+                          "3"]}]]}], "+", FractionBox[SqrtBox["3"], RowBox[
+                        {RowBox[{"-", "\[ImaginaryI]"}], "+", SqrtBox[
+                          "3"]}]], "-", FractionBox[RowBox[{"\[ImaginaryI]", 
+                         " ", TemplateBox[<|"icon" -> "Root", "small" -> 
+                          RowBox[{InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          -1.73205080756887719317660412343684583902`15.804074\
+772359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -1.7320508075688772 - 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          1, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 1|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         RowBox[{"z", "[", "1", "]"}]}], RowBox[{RowBox[
+                          {"-", "\[ImaginaryI]"}], "+", SqrtBox["3"]}]], "+", 
+                      FractionBox[RowBox[{"3", " ", "\[ImaginaryI]", " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       RowBox[{RowBox[{"-", "\[ImaginaryI]"}], "+", SqrtBox[
+                          "3"]}]], "-", FractionBox[RowBox[{"3", " ", 
+                         SqrtBox["3"], " ", SuperscriptBox[RowBox[{"z", "[", 
+                          "1", "]"}], "2"]}], RowBox[{RowBox[{"-", 
+                          "\[ImaginaryI]"}], "+", SqrtBox["3"]}]]}], ",", 
+                    RowBox[{"1", "+", FractionBox[RowBox[{"z", "[", "1", 
+                         "]"}], TemplateBox[<|"icon" -> "Root", "small" -> 
+                          RowBox[{InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-0.577\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -0.57735026918962573105886804114561527967`15.804074\
+772359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -0.5773502691896257 + 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 2, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 2|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "-", 
+                      FractionBox[RowBox[{"\[ImaginaryI]", " ", SqrtBox["3"], 
+                         " ", RowBox[{"z", "[", "1", "]"}]}], TemplateBox[
+                        <|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-0.577\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -0.57735026918962573105886804114561527967`15.804074\
+772359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -0.5773502691896257 + 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 2, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 2|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{TemplateBox[<|"icon" -> "Root", 
+                          "small" -> RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.73\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.73205080756887719317660412343684583902`15.8040747\
+72359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          1.7320508075688772 - 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          3, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 3|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-0.577\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -0.57735026918962573105886804114561527967`15.804074\
+772359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -0.5773502691896257 + 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 2, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 2|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]]}], ",", 
+                    RowBox[{"1", "+", FractionBox[RowBox[{"z", "[", "1", 
+                         "]"}], TemplateBox[<|"icon" -> "Root", "small" -> 
+                          RowBox[{InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-0.577\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -0.57735026918962573105886804114561527967`15.804074\
+772359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -0.5773502691896257 - 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 1, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 1|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{"\[ImaginaryI]", " ", SqrtBox["3"], 
+                         " ", RowBox[{"z", "[", "1", "]"}]}], TemplateBox[
+                        <|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-0.577\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -0.57735026918962573105886804114561527967`15.804074\
+772359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -0.5773502691896257 - 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 1, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 1|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{TemplateBox[<|"icon" -> "Root", 
+                          "small" -> RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.73\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.73205080756887719317660412343684583902`15.8040747\
+72359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          1.7320508075688772 + 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          4, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 4|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-0.577\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -0.57735026918962573105886804114561527967`15.804074\
+772359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -0.5773502691896257 - 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 1, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 1|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]]}], ",", 
+                    RowBox[{"1", "-", FractionBox[RowBox[{"z", "[", "1", 
+                         "]"}], TemplateBox[<|"icon" -> "Root", "small" -> 
+                          RowBox[{InterpretationBox[StyleBox[TemplateBox[
+                          {"\"0.577\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          0.57735026918962573105886804114561527967`15.8040747\
+72359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          0.5773502691896257 - 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 3, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 3|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{"\[ImaginaryI]", " ", SqrtBox["3"], 
+                         " ", RowBox[{"z", "[", "1", "]"}]}], TemplateBox[
+                        <|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"0.577\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          0.57735026918962573105886804114561527967`15.8040747\
+72359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          0.5773502691896257 - 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 3, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 3|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{TemplateBox[<|"icon" -> "Root", 
+                          "small" -> RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"-1.73\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -1.73205080756887719317660412343684583902`15.804074\
+772359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -1.7320508075688772 + 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          2, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 2|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"0.577\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          0.57735026918962573105886804114561527967`15.8040747\
+72359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          0.5773502691896257 - 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 3, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 3|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]]}], ",", 
+                    RowBox[{"1", "-", FractionBox[RowBox[{"z", "[", "1", 
+                         "]"}], TemplateBox[<|"icon" -> "Root", "small" -> 
+                          RowBox[{InterpretationBox[StyleBox[TemplateBox[
+                          {"\"0.577\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          0.57735026918962573105886804114561527967`15.8040747\
+72359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          0.5773502691896257 + 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 4, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 4|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "-", 
+                      FractionBox[RowBox[{"\[ImaginaryI]", " ", SqrtBox["3"], 
+                         " ", RowBox[{"z", "[", "1", "]"}]}], TemplateBox[
+                        <|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"0.577\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          0.57735026918962573105886804114561527967`15.8040747\
+72359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          0.5773502691896257 + 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 4, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 4|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{TemplateBox[<|"icon" -> "Root", 
+                          "small" -> RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"-1.73\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -1.73205080756887719317660412343684583902`15.804074\
+772359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -1.7320508075688772 - 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          1, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 1|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"0.577\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          0.57735026918962573105886804114561527967`15.8040747\
+72359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"1.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.`16.042635399718844, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          0.5773502691896257 + 1.*I, "interp" -> 
+                          InterpretationBox["", Root[16 + 12*#1^2 + 
+                          9*#1^4 & , 4, 0]], "head" -> "Root", "big" -> 
+                          RowBox[{RowBox[{"16", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", RowBox[{"9", " ", 
+                          SuperscriptBox["#1", "4"]}]}], "&"}], "degree" -> 
+                          "4", "shortDegree" -> "4", "number" -> 4|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]]}], ",", 
+                    RowBox[{"1", "+", FractionBox[RowBox[{"3", " ", RowBox[
+                          {"z", "[", "1", "]"}]}], TemplateBox[<|"icon" -> 
+                          "Root", "small" -> RowBox[{InterpretationBox[
+                          StyleBox[TemplateBox[{"\"-1.73\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -1.73205080756887719317660412343684583902`15.804074\
+772359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -1.7320508075688772 + 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          2, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 2|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "-", 
+                      FractionBox[RowBox[{"3", " ", "\[ImaginaryI]", " ", 
+                         SqrtBox["3"], " ", RowBox[{"z", "[", "1", "]"}]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          -1.73205080756887719317660412343684583902`15.804074\
+772359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -1.7320508075688772 + 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          2, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 2|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{TemplateBox[<|"icon" -> "Root", 
+                          "small" -> RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"5.20\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          5.19615242270663202361902222037315368652`15.8040747\
+72359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"9.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          9.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          5.196152422706632 - 9.*I, "interp" -> 
+                          InterpretationBox["", Root[11664 + 108*#1^2 + 
+                          #1^4 & , 3, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"11664", "+", RowBox[{"108", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 3|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          -1.73205080756887719317660412343684583902`15.804074\
+772359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -1.7320508075688772 + 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          2, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 2|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]]}], ",", 
+                    RowBox[{"1", "-", FractionBox[RowBox[{"3", " ", RowBox[
+                          {"z", "[", "1", "]"}]}], TemplateBox[<|"icon" -> 
+                          "Root", "small" -> RowBox[{InterpretationBox[
+                          StyleBox[TemplateBox[{"\"1.73\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.73205080756887719317660412343684583902`15.8040747\
+72359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          1.7320508075688772 - 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          3, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 3|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{"3", " ", "\[ImaginaryI]", " ", 
+                         SqrtBox["3"], " ", RowBox[{"z", "[", "1", "]"}]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          1.73205080756887719317660412343684583902`15.8040747\
+72359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          1.7320508075688772 - 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          3, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 3|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{TemplateBox[<|"icon" -> "Root", 
+                          "small" -> RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"-5.20\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -5.19615242270663202361902222037315368652`15.804074\
+772359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"9.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          9.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -5.196152422706632 + 9.*I, "interp" -> 
+                          InterpretationBox["", Root[11664 + 108*#1^2 + 
+                          #1^4 & , 2, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"11664", "+", RowBox[{"108", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 2|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          1.73205080756887719317660412343684583902`15.8040747\
+72359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          1.7320508075688772 - 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          3, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 3|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]]}], ",", 
+                    RowBox[{"1", "+", FractionBox[RowBox[{"3", " ", RowBox[
+                          {"z", "[", "1", "]"}]}], TemplateBox[<|"icon" -> 
+                          "Root", "small" -> RowBox[{InterpretationBox[
+                          StyleBox[TemplateBox[{"\"-1.73\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -1.73205080756887719317660412343684583902`15.804074\
+772359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -1.7320508075688772 - 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          1, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 1|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{"3", " ", "\[ImaginaryI]", " ", 
+                         SqrtBox["3"], " ", RowBox[{"z", "[", "1", "]"}]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          -1.73205080756887719317660412343684583902`15.804074\
+772359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -1.7320508075688772 - 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          1, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 1|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{TemplateBox[<|"icon" -> "Root", 
+                          "small" -> RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"5.20\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          5.19615242270663202361902222037315368652`15.8040747\
+72359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"9.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          9.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          5.196152422706632 + 9.*I, "interp" -> 
+                          InterpretationBox["", Root[11664 + 108*#1^2 + 
+                          #1^4 & , 4, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"11664", "+", RowBox[{"108", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 4|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"-1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          -1.73205080756887719317660412343684583902`15.804074\
+772359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -1.7320508075688772 - 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          1, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 1|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]]}], ",", 
+                    RowBox[{"1", "-", FractionBox[RowBox[{"3", " ", RowBox[
+                          {"z", "[", "1", "]"}]}], TemplateBox[<|"icon" -> 
+                          "Root", "small" -> RowBox[{InterpretationBox[
+                          StyleBox[TemplateBox[{"\"1.73\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          1.73205080756887719317660412343684583902`15.8040747\
+72359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          1.7320508075688772 + 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          4, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 4|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "-", 
+                      FractionBox[RowBox[{"3", " ", "\[ImaginaryI]", " ", 
+                         SqrtBox["3"], " ", RowBox[{"z", "[", "1", "]"}]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          1.73205080756887719317660412343684583902`15.8040747\
+72359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          1.7320508075688772 + 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          4, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 4|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]], "+", 
+                      FractionBox[RowBox[{TemplateBox[<|"icon" -> "Root", 
+                          "small" -> RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"-5.20\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          -5.19615242270663202361902222037315368652`15.804074\
+772359012, Editable -> False], "-", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"9.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          9.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          -5.196152422706632 - 9.*I, "interp" -> 
+                          InterpretationBox["", Root[11664 + 108*#1^2 + 
+                          #1^4 & , 1, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"11664", "+", RowBox[{"108", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                          "shortDegree" -> "4", "number" -> 1|>, 
+                          "NumericalApproximationInterp", 
+                          InterpretationFunction -> (#interp & )], " ", 
+                         SuperscriptBox[RowBox[{"z", "[", "1", "]"}], "2"]}], 
+                       TemplateBox[<|"icon" -> "Root", "small" -> RowBox[
+                          {InterpretationBox[StyleBox[TemplateBox[
+                          {"\"1.73\"", DynamicBox[FEPrivate`FrontEndResource[
+                          "FEExpressions", "NumericalApproximationElider"]]}, 
+                          "RowDefault"], ShowStringCharacters -> False], 
+                          1.73205080756887719317660412343684583902`15.8040747\
+72359012, Editable -> False], "+", RowBox[{InterpretationBox[StyleBox[
+                          TemplateBox[{"\"3.00\"", DynamicBox[
+                          FEPrivate`FrontEndResource["FEExpressions", 
+                          "NumericalApproximationElider"]]}, "RowDefault"], 
+                          ShowStringCharacters -> False], 
+                          3.`16.04263539971884, Editable -> False], " ", 
+                          "\[ImaginaryI]"}]}], "approx" -> 
+                          1.7320508075688772 + 3.*I, "interp" -> 
+                          InterpretationBox["", Root[144 + 12*#1^2 + #1^4 & , 
+                          4, 0]], "head" -> "Root", "big" -> RowBox[
+                          {RowBox[{"144", "+", RowBox[{"12", " ", 
+                          SuperscriptBox["#1", "2"]}], "+", SuperscriptBox[
+                          "#1", "4"]}], "&"}], "degree" -> "4", 
+                         "shortDegree" -> "4", "number" -> 4|>, 
+                        "NumericalApproximationInterp", 
+                        InterpretationFunction -> (#interp & )]]}]}], 
+                  "}"}]}], ",", RowBox[{"\"Assumptions\"", "\[Rule]", 
+                RowBox[{RowBox[{"z", "[", "1", "]"}], "\[NotEqual]", "0"}]}], 
+              ",", RowBox[{"\"Rules\"", "\[Rule]", RowBox[{"{", RowBox[
+                   {RowBox[{"z", "[", "1", "]"}], "\[Rule]", RowBox[
+                     {"z", "[", "1", "]"}]}], "}"}]}], ",", 
+              RowBox[{"\"Parameter\"", "\[Rule]", "z"}]}], 
+            "\[RightAssociation]"}], "}"}], ",", RowBox[{"{", "}"}]}], 
+      "}"}]], "Input"]}]
