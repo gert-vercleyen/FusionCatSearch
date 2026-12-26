@@ -1,0 +1,2883 @@
+Notebook[{Cell[BoxData[InterpretationBox[DynamicModuleBox[
+      {Typeset`open = False}, TemplateBox[
+       {"List", StyleBox["\"Large amount of data\"", "IconizedCustomName", 
+         StripOnInput -> False], GridBox[
+         {{RowBox[{TagBox["\"Head: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["List", "IconizedItem"]}]}, 
+          {RowBox[{TagBox["\"Dimensions: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox[RowBox[{"{", RowBox[{"2", ",", 
+                  "214"}], "}"}], "IconizedItem"]}]}, 
+          {RowBox[{TagBox["\"Byte count: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["1133432", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+          "Column", GridBoxItemSize -> {"Columns" -> {{Automatic}}, 
+           "Rows" -> {{Automatic}}}], Dynamic[Typeset`open]}, 
+       "IconizedObject"]], 
+     {{((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4)/
+         2 == (3 + Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+           4) == (3 + Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0] + Root[-1 - 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0] + Root[-1 - 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0] + Root[-1 - 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0] + Root[-1 - 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+         2 == (1 + Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+           2) == (1 + Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0] + 
+         ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0] + (1 + Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]), 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0] + Root[-1 + 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0] + Root[-1 + 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0] + 
+         ((-3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/
+          2, Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0] + (-3 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]), 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4)/
+         2 == (-3 - Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+           4) == (-3 - Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0] + 
+         ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/
+          2, Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0] + (-1 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0] + Root[-1 + 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0] + Root[-1 + 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((-3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (-3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+            2) + Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+            2) + Root[1 + 7*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         ((3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         (3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 == 
+        ((-3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        (-3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            2]) + Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 == 
+        ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 + 
+         Root[1 + 7*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) + 
+         Root[1 + 7*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+            2) + Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/
+         2 == (3 - Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+           4) == (3 - Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0] + Root[-1 - 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0] + Root[-1 - 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0] + Root[-1 - 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0] + Root[-1 - 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+         2 == (1 - Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+           2) == (1 - Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0] + 
+         ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0] + (1 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0] + Root[-1 + 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0] + Root[-1 + 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0] + 
+         ((-3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/
+          2, Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0] + (-3 + Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/
+         2 == (-3 + Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+           4) == (-3 + Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/2 == 
+        ((-3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (-3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2) + Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2) + Root[1 + 7*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         ((3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         (3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         ((3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         (3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/2 == 
+        ((-3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (-3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1]) + Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/2 + 
+         Root[1 + 7*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]) + 
+         Root[1 + 7*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/2 == 
+        ((3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2) + Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0] + 
+         ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/
+          2, Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0] + (-1 + Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0] + Root[-1 + 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0] + Root[-1 + 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0] + 
+         ((3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0] + (3 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+         2 == (-1 + Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+           2) == (-1 + Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         ((-3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         (-3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/2 == 
+        ((3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/2 + 
+         Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]) + 
+         Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1]) + Root[1 + 7*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2) + Root[1 + 7*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         ((-3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         (-3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0] + 
+         ((3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0] + (3 + Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]), 
+       ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+         2 == (-1 - Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+           2) == (-1 - Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         ((-3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         (-3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 == 
+        ((3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 + 
+         Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        (3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) + 
+         Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 == 
+        ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            2]) + Root[1 + 7*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+            2) + Root[1 + 7*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((-3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (-3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       -(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        1 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       -(1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)) == 
+        1 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - #1^2 + #1^4 & , 2, 0] + Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - #1^2 + #1^4 & , 2, 0] + Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[-1 - #1^2 + #1^4 & , 4, 0] + Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[-1 - #1^2 + #1^4 & , 4, 0] + Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       (-I)*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        -I + Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-I)/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        -I - Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) + 
+         I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - #1^2 + #1^4 & , 1, 0] + Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - #1^2 + #1^4 & , 1, 0] + Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        (-1 - Sqrt[5])/2 - I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (-1 - Sqrt[5])/2 + I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] - I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0] + Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0] + Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[-1 - #1^2 + #1^4 & , 3, 0] + Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[-1 - #1^2 + #1^4 & , 3, 0] + Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        (-1 + Sqrt[5])/2 + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] - I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (-1 + Sqrt[5])/2 - I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] + I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + #1^2 + #1^4 & , 1, 0] + Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + #1^2 + #1^4 & , 1, 0] + Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        I - Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        I + Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) - 
+         I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        1 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        1 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        -I + ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1])/2 + ((-1 - Sqrt[5])*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 - 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-I)/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        I + (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1]) + (-1 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) + 
+         I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[-1 + #1^2 + #1^4 & , 2, 0] + Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[-1 + #1^2 + #1^4 & , 1, 0] + Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0] + Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0] + Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       -(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        -1 - I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] - 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        1 - I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] - 
+         I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        1 + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       -(1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3)) == 
+        -1 + I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-I)/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) + 
+         Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 - #1^2 + #1^4 & , 1, 0] + Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 - #1^2 + #1^4 & , 2, 0] + Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-I)/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) + 
+         Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - #1^2 + #1^4 & , 3, 0] + Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - #1^2 + #1^4 & , 4, 0] + Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        I + ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1])/2 + ((-1 + Sqrt[5])*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 + 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-I)/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        -I + (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1]) + (-1 + Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) - 
+         I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        -1 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        -1 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[-1 + #1^2 + #1^4 & , 1, 0] + Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[-1 + #1^2 + #1^4 & , 2, 0] + Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       (-I)*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) + 
+         Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - #1^2 + #1^4 & , 4, 0] + Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - #1^2 + #1^4 & , 3, 0] + Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0] + Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0] + Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       (-I)*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) + 
+         Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 - #1^2 + #1^4 & , 2, 0] + Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 - #1^2 + #1^4 & , 1, 0] + Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       (-I)*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        -I + ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1])/2 + ((1 - Sqrt[5])*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 - 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        I + (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1]) + (1 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) + 
+         I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       -(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (1 - Sqrt[5])/2 - I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       -(1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)) == 
+        (1 - Sqrt[5])/2 + I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] - I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + #1^2 + #1^4 & , 2, 0] + Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + #1^2 + #1^4 & , 2, 0] + Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       -(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (1 + Sqrt[5])/2 + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] - I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       -(1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)) == 
+        (1 + Sqrt[5])/2 - I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] + I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0] + Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0] + Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       -(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        -1 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       -(1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)) == 
+        -1 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])}, 
+      {((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4)/
+         2 == (3 + Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+           4) == (3 + Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0] + Root[-1 - 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0] + Root[-1 - 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0] + Root[-1 - 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0] + Root[-1 - 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+         2 == (1 + Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+           2) == (1 + Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0] + 
+         ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0] + (1 + Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]), 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0] + Root[-1 + 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0] + Root[-1 + 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0] + 
+         ((-3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/
+          2, Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0] + (-3 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]), 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4)/
+         2 == (-3 - Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+           4) == (-3 - Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0] + 
+         ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/
+          2, Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0] + (-1 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0] + Root[-1 + 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0] + Root[-1 + 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((-3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (-3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+            2) + Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+            2) + Root[1 + 7*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         ((3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         (3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 == 
+        ((-3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        (-3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            2]) + Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 == 
+        ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 + 
+         Root[1 + 7*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) + 
+         Root[1 + 7*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+            2) + Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/
+         2 == (3 - Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+           4) == (3 - Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0] + Root[-1 - 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0] + Root[-1 - 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0] + Root[-1 - 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0] + Root[-1 - 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+         2 == (1 - Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+           2) == (1 - Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0] + 
+         ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0] + (1 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0] + Root[-1 + 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0] + Root[-1 + 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0] + 
+         ((-3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/
+          2, Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0] + (-3 + Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/
+         2 == (-3 + Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+           4) == (-3 + Sqrt[5])/2 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/2 == 
+        ((-3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (-3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2) + Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 - 4*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2) + Root[1 + 7*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         ((3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         (3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         Root[-1 + 4*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         ((3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         (3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/2 == 
+        ((-3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (-3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1]) + Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/2 + 
+         Root[1 + 7*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]) + 
+         Root[1 + 7*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/2 == 
+        ((3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+          2 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2) + Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0] + 
+         ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/
+          2, Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0] + (-1 + Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0] + Root[-1 + 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0] + Root[-1 + 4*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0] + 
+         ((3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0] + (3 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+         2 == (-1 + Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+           2) == (-1 + Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         ((-3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 + 
+         (-3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)/2 == 
+        ((3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/2 + 
+         Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]) + 
+         Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1]) + Root[1 + 7*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+            2) + Root[1 + 7*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 7*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 7*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         ((-3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         (-3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0] + 
+         ((3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0] + (3 + Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]), 
+       ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2)/
+         2 == (-1 - Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^
+           2) == (-1 - Sqrt[5])/2 + Root[1 + 7*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1], 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         ((-3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 + 
+         (-3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 == 
+        ((3 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 + 
+         Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        (3 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) + 
+         Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[-1 + 4*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - 4*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 == 
+        ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            2]) + Root[1 + 7*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/2 == 
+        ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)/
+          2 + Root[1 + 7*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2, 
+       (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^
+            2) + Root[1 + 7*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2), 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[1 + 7*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[1 + 7*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[-1 - 4*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[-1 - 4*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + 4*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((-3 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (-3 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       -(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        1 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       -(1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)) == 
+        1 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - #1^2 + #1^4 & , 2, 0] + Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - #1^2 + #1^4 & , 2, 0] + Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[-1 - #1^2 + #1^4 & , 4, 0] + Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[-1 - #1^2 + #1^4 & , 4, 0] + Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       (-I)*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        -I - Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-I)/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        -I + Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) + 
+         I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - #1^2 + #1^4 & , 1, 0] + Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - #1^2 + #1^4 & , 1, 0] + Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        (-1 - Sqrt[5])/2 + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] - I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (-1 - Sqrt[5])/2 - I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] + I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0] + Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0] + Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[-1 - #1^2 + #1^4 & , 3, 0] + Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[-1 - #1^2 + #1^4 & , 3, 0] + Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        (-1 + Sqrt[5])/2 - I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (-1 + Sqrt[5])/2 + I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] - I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + #1^2 + #1^4 & , 1, 0] + Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + #1^2 + #1^4 & , 1, 0] + Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        I + Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        I - Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) - 
+         I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        1 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        1 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       (-I)*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        I + ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1])/2 + ((-1 - Sqrt[5])*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 + 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        -I + (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1]) + (-1 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) - 
+         I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[-1 + #1^2 + #1^4 & , 1, 0] + Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[-1 + #1^2 + #1^4 & , 2, 0] + Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0] + Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0] + Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        1 - I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] - 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       -(1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3)) == 
+        -1 - I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] - 
+         I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       -(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        -1 + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        1 + I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       (-I)*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) + 
+         Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 - #1^2 + #1^4 & , 2, 0] + Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 - #1^2 + #1^4 & , 1, 0] + Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       (-I)*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) + 
+         Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - #1^2 + #1^4 & , 4, 0] + Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - #1^2 + #1^4 & , 3, 0] + Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       (-I)*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        -I + ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1])/2 + ((-1 + Sqrt[5])*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2 - 
+         I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        I + (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1]) + (-1 + Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) + 
+         I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        -1 + Root[1 + 3*#1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        -1 + Root[1 + 3*#1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[-1 + #1^2 + #1^4 & , 2, 0] + Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[-1 + #1^2 + #1^4 & , 1, 0] + Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4 == 
+        Root[1 + 3*#1^2 + #1^4 & , 4, 0] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-I)/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        Root[1 + 3*#1^2 + #1^4 & , 3, 0] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) + 
+         Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 - #1^2 + #1^4 & , 3, 0] + Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 - #1^2 + #1^4 & , 4, 0] + Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0] + Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 2, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + #1^2 + #1^4 & , 4, 0] + Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[1 + 3*#1^2 + #1^4 & , 1, 0] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-I)/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[1 + 3*#1^2 + #1^4 & , 2, 0] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^(-1) + 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^(-1) + 
+         Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 - #1^2 + #1^4 & , 1, 0] + Root[-1 + #1^2 + #1^4 & , 4, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 - #1^2 + #1^4 & , 3, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 - #1^2 + #1^4 & , 2, 0] + Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        I + ((1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1])/
+          2 + ((1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            2])/2 + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       (-I)/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        -I + (1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+            1]) + (1 - Sqrt[5])/
+          (2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]) - 
+         I/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       -(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4) == 
+        (1 - Sqrt[5])/2 + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] - I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((-1 - Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       -(1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^4)) == 
+        (1 - Sqrt[5])/2 - I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] + I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (-1 - Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 3, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3 == 
+        Root[-1 + #1^2 + #1^4 & , 2, 0] + Root[-1 + #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 4, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^3) == 
+        Root[-1 + #1^2 + #1^4 & , 2, 0] + Root[-1 + #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 - #1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 1, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       -(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        (1 + Sqrt[5])/2 - I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] + I*Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         ((-1 + Sqrt[5])*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])/2, 
+       -(1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^4*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)) == 
+        (1 + Sqrt[5])/2 + I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][
+           1] - I/Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         (-1 + Sqrt[5])/(2*Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       Root[-1 + #1^2 + #1^4 & , 2, 0]*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2 == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0] + Root[-1 - #1^2 + #1^4 & , 1, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       Root[-1 + #1^2 + #1^4 & , 1, 0]/
+         (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^3*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        Root[-1 + #1^2 + #1^4 & , 3, 0] + Root[-1 - #1^2 + #1^4 & , 2, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[-1 + #1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] + 
+         Root[-1 - #1^2 + #1^4 & , 3, 0]/
+          (Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]), 
+       -(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2) == 
+        -1 + Root[1 + 3*#1^2 + #1^4 & , 2, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 3, 0]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2], 
+       -(1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]^2*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2]^2)) == 
+        -1 + Root[1 + 3*#1^2 + #1^4 & , 1, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][1] + 
+         Root[1 + 3*#1^2 + #1^4 & , 4, 0]/
+          Anyonica`PolyhedralSystems`PackagePrivate`z[1][2] - 
+         1/(Anyonica`PolyhedralSystems`PackagePrivate`z[1][1]*
+           Anyonica`PolyhedralSystems`PackagePrivate`z[1][2])}}, 
+     SelectWithContents -> True, Selectable -> False]], "Input"]}]
