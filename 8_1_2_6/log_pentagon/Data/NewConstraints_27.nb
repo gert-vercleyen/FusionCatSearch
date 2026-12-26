@@ -1,0 +1,728 @@
+Notebook[
+ {Cell[BoxData[RowBox[
+     {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"{", "}"}], ",", 
+            RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{"1", ",", RowBox[{"-", "1"}], ",", 
+                        "0"}], "}"}]}], "}"}], ",", RowBox[{"{", 
+                  RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", RowBox[
+                         {"-", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", 
+                          "1", "]"}]}], ",", RowBox[{"-", "1"}]}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}]}], ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "0"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", 
+                        SuperscriptBox[RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}], "2"]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"1", ",", RowBox[{"-", SuperscriptBox[
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], "2"]}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"0", ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "0"}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{"0", ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{"1", ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", 
+                        SuperscriptBox[RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}], "2"]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"1", ",", RowBox[{"-", SuperscriptBox[
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], "2"]}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", RowBox[{"-", 
+                          "1"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", "0"}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{"1", ",", RowBox[{"-", "1"}], ",", 
+                        "0"}], "}"}]}], "}"}], ",", RowBox[{"{", 
+                  RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"1", ",", RowBox[{"-", "1"}]}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{"1", ",", RowBox[
+                         {"-", "1"}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", RowBox[
+                         {"-", "1"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{"1", ",", RowBox[{"-", "1"}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{SuperscriptBox[
+                         RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], "2"], ",", "1"}], "}"}], ",", RowBox[
+                     {"{", RowBox[{SuperscriptBox[RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], "2"], ",", RowBox[
+                         {"-", "1"}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "0"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "1"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{"1", ",", RowBox[{"-", "1"}], ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{"0", ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{"1", ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"0", ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "0"}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        "1"}], "}"}], ",", RowBox[{"{", RowBox[{RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{"1", ",", "1", ",", "0"}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", "1"}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "0"}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{SuperscriptBox[RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], 
+                         "2"], ",", "1"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{SuperscriptBox[RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], "2"], ",", RowBox[{"-", 
+                          "1"}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"1", ",", RowBox[{"-", "1"}]}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{"1", ",", RowBox[
+                         {"-", "1"}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{SuperscriptBox[RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], 
+                         "2"], ",", "1"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{"-", SuperscriptBox[RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], "2"]}], 
+                        ",", "1"}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", RowBox[
+                         {"-", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", 
+                          "1", "]"}]}], ",", RowBox[{"-", "1"}]}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}]}], ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "0"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "1"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{"1", ",", RowBox[{"-", "1"}], ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{"1", ",", "0"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{"0", ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", RowBox[
+                         {"-", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", 
+                          "1", "]"}]}]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", "0"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{"0", ",", RowBox[
+                         {"-", "1"}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {"1", ",", "1", ",", "0"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{"-", "1"}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{"-", SuperscriptBox[RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], 
+                          "2"]}], ",", RowBox[{"-", "1"}]}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{SuperscriptBox[RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], "2"], ",", 
+                        RowBox[{"-", "1"}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", RowBox[{"-", 
+                          "1"}]}], "}"}], ",", RowBox[{"{", RowBox[{"1", ",", 
+                        RowBox[{"-", "1"}], ",", "0"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", RowBox[{"-", 
+                          "1"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", "0"}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {"1", ",", SuperscriptBox[RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], "2"]}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{"1", ",", RowBox[{"-", 
+                          SuperscriptBox[RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], "2"]}]}], "}"}]}], "}"}], 
+                ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[
+                         {"-", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", 
+                          "1", "]"}]}], ",", "0"}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"0", ",", "1"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}]}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{"1", ",", "0"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{"0", ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", RowBox[
+                         {"-", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", 
+                          "1", "]"}]}]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", 
+                        SuperscriptBox[RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}], "2"]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"1", ",", RowBox[{"-", SuperscriptBox[
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], "2"]}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", RowBox[{"-", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", RowBox[{"-", 
+                          "1"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", "0"}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}], ",", RowBox[{"-", "1"}]}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"-", "1"}], 
+                        ",", "1", ",", "0"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", RowBox[
+                         {"-", "1"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{"-", "1"}], ",", "1"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], "}"}]}], "}"}]}], "}"}]}], "}"}], ",", 
+        RowBox[{"{", RowBox[{RowBox[{"{", "}"}], ",", 
+            RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], ",", "1"}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", "1"}]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"1", ",", "1", ",", "0"}], "}"}]}], "}"}], 
+                ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "1"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{"\[ImaginaryI]", " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"\[ImaginaryI]", " ", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}]}], ",", 
+                        RowBox[{"-", "\[ImaginaryI]"}]}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "0"}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", SuperscriptBox[
+                         RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], "2"]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", "\[ImaginaryI]"}], ",", RowBox[
+                         {"\[ImaginaryI]", " ", SuperscriptBox[RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], 
+                          "2"]}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{"0", ",", "1"}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", "0"}], "}"}]}], "}"}], 
+                ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}]}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"0", ",", RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{"1", ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}]}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{"1", ",", SuperscriptBox[RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], 
+                         "2"]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {"\[ImaginaryI]", ",", RowBox[{RowBox[{"-", 
+                          "\[ImaginaryI]"}], " ", SuperscriptBox[RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], 
+                          "2"]}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", RowBox[
+                         {RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", "\[ImaginaryI]"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"\[ImaginaryI]", " ", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[
+                         {"\[ImaginaryI]", " ", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], ",", "1"}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}]}], ",", 
+                        RowBox[{RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {"1", ",", RowBox[{"-", "\[ImaginaryI]"}], ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[
+                         {"\[ImaginaryI]", " ", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}]}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{"1", ",", RowBox[{"-", 
+                          "\[ImaginaryI]"}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{"1", ",", 
+                        "\[ImaginaryI]"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", RowBox[
+                         {"-", "\[ImaginaryI]"}]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", "]"}], "[", 
+                          "1", "]"}], ",", RowBox[{"\[ImaginaryI]", " ", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", 
+                        "\[ImaginaryI]"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"-", "\[ImaginaryI]"}], 
+                          " ", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", 
+                          "1", "]"}]}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{SuperscriptBox[
+                         RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], "2"], ",", "1"}], "}"}], ",", RowBox[
+                     {"{", RowBox[{SuperscriptBox[RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], "2"], ",", RowBox[
+                         {"-", "1"}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", RowBox[
+                         {RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"-", "\[ImaginaryI]"}], 
+                          " ", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", 
+                          "1", "]"}]}], ",", RowBox[{"-", "1"}]}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[
+                         {"\[ImaginaryI]", " ", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], ",", "0"}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{"\[ImaginaryI]", " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "\[ImaginaryI]"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{"1", ",", RowBox[{"-", 
+                          "\[ImaginaryI]"}], ",", "0"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"0", ",", RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{"1", ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}]}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{"0", ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", "0"}], "}"}]}], "}"}], 
+                ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}]}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{"\[ImaginaryI]", " ", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", RowBox[{RowBox[{"-", 
+                          "\[ImaginaryI]"}], " ", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], ",", RowBox[
+                         {"-", "\[ImaginaryI]"}]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"1", ",", "1", ",", "0"}], "}"}]}], "}"}], 
+                ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "1"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", "1"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], ",", "0"}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {SuperscriptBox[RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}], "2"], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{"-", SuperscriptBox[RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], 
+                          "2"]}], ",", "1"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"\[ImaginaryI]", " ", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}]}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{"1", ",", RowBox[{"-", 
+                          "\[ImaginaryI]"}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{"1", ",", 
+                        "\[ImaginaryI]"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{SuperscriptBox[
+                         RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], "2"], ",", "1"}], "}"}], ",", RowBox[
+                     {"{", RowBox[{SuperscriptBox[RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], "2"], ",", RowBox[
+                         {"-", "1"}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", RowBox[
+                         {RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"-", "\[ImaginaryI]"}], 
+                          " ", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", 
+                          "1", "]"}]}], ",", RowBox[{"-", "1"}]}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[
+                         {"\[ImaginaryI]", " ", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], ",", "0"}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{"\[ImaginaryI]", " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "\[ImaginaryI]"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{"1", ",", RowBox[{"-", 
+                          "\[ImaginaryI]"}], ",", "0"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", "0"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{"0", ",", RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", "0"}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{"0", ",", "1"}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}]}], "}"}]}], "}"}], 
+                ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{"\[ImaginaryI]", " ", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", RowBox[{RowBox[{"-", 
+                          "\[ImaginaryI]"}], " ", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], ",", RowBox[
+                         {"-", "\[ImaginaryI]"}]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"1", ",", "1", ",", "0"}], "}"}]}], "}"}], 
+                ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "1"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], ",", "1"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], ",", "0"}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {SuperscriptBox[RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}], "2"], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{"-", SuperscriptBox[RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], 
+                          "2"]}], ",", "1"}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], ",", "1"}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", "1"}]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"1", ",", "1", ",", "0"}], "}"}]}], "}"}], 
+                ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[
+                         {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", "1"}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{"\[ImaginaryI]", " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"\[ImaginaryI]", " ", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}]}], ",", 
+                        RowBox[{"-", "\[ImaginaryI]"}]}], "}"}], ",", 
+                    RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{"-", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "0"}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", SuperscriptBox[
+                         RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], "2"]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{"-", "\[ImaginaryI]"}], ",", RowBox[
+                         {"\[ImaginaryI]", " ", SuperscriptBox[RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}], 
+                          "2"]}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", "0"}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{"0", ",", "1"}], "}"}]}], 
+                  "}"}], ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}]}], "}"}]}], "}"}], 
+                ",", RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", 
+                        "0"}], "}"}], ",", RowBox[{"{", RowBox[{"0", ",", 
+                        RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}], "}"}]}], "}"}], ",", RowBox[
+                 {"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}], ",", RowBox[{"-", 
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}]}]}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{"1", ",", 
+                        SuperscriptBox[RowBox[{RowBox[{"z", "[", "1", "]"}], 
+                          "[", "1", "]"}], "2"]}], "}"}], ",", RowBox[
+                     {"{", RowBox[{"\[ImaginaryI]", ",", RowBox[{RowBox[
+                          {"-", "\[ImaginaryI]"}], " ", SuperscriptBox[
+                          RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], "2"]}]}], "}"}]}], "}"}], ",", 
+                RowBox[{"{", RowBox[{RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {RowBox[{RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", RowBox[{"-", RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}]}], ",", "\[ImaginaryI]"}], 
+                      "}"}], ",", RowBox[{"{", RowBox[{RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}], ",", 
+                        RowBox[{"\[ImaginaryI]", " ", RowBox[{RowBox[{"z", 
+                          "[", "1", "]"}], "[", "1", "]"}]}], ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[
+                         {"\[ImaginaryI]", " ", RowBox[{RowBox[{"z", "[", 
+                          "1", "]"}], "[", "1", "]"}]}], ",", "1"}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{"-", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}]}], ",", 
+                        RowBox[{RowBox[{"-", "\[ImaginaryI]"}], " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}], 
+                        ",", "1"}], "}"}], ",", RowBox[{"{", RowBox[
+                       {"1", ",", RowBox[{"-", "\[ImaginaryI]"}], ",", "0"}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{"1", ",", RowBox[{"-", 
+                          "\[ImaginaryI]"}]}], "}"}], ",", RowBox[{"{", 
+                      RowBox[{RowBox[{RowBox[{"z", "[", "1", "]"}], "[", "1", 
+                          "]"}], ",", RowBox[{"\[ImaginaryI]", " ", RowBox[
+                          {RowBox[{"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}]}], "}"}], ",", RowBox[{"{", RowBox[
+                   {RowBox[{"{", RowBox[{"1", ",", "\[ImaginaryI]"}], "}"}], 
+                    ",", RowBox[{"{", RowBox[{RowBox[{RowBox[{"z", "[", "1", 
+                          "]"}], "[", "1", "]"}], ",", RowBox[{RowBox[
+                          {"-", "\[ImaginaryI]"}], " ", RowBox[{RowBox[
+                          {"z", "[", "1", "]"}], "[", "1", "]"}]}]}], 
+                      "}"}]}], "}"}]}], "}"}]}], "}"}]}], "}"}]], "Input"]}]
