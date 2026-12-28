@@ -16,3 +16,22 @@ Java::excptn: A Java exception occurred: java.lang.OutOfMemoryError: Java heap s
 JAVASparseHermiteDecomposition::failed: The calculation failed. If a message above mentions java.lang.OutOfMemoryError, give Java more memory with ReinstallJava[ JVMArguments -> "-Xmx16g" ] from J/Link (here 16 GB) and try again.
 
 SparseHermiteDecomposition::javafailed: No Hermite decomposition was obtained from Java. Using the built-in HermiteDecomposition instead, which is slow for large matrices.
+===== 2026-12-28T00:31:16Z attempt 1, Negishi job 48396392 on a181, at most 21600s, memory limit 115782922980 bytes, Anyonica d327caabb5e5cf6ea969c70839ab4d9c9ae9ffad (must be version 0.9.29.0) =====
+ANYONICA_CHECK_OK /home/gvercley/Anyonica
+WORKER_READY 2026-12-27T19:31:21 ring {8, 1, 0, 27} Anyonica 0.9.29.0
+2026-12-27T19:31:21 stage 0: raw pentagon solutions
+
+Java::excptn: A Java exception occurred: java.lang.OutOfMemoryError: Java heap space                                                                  .
+                                         	at anyonica.SparseNormalForms$Coo.<init>(SparseNormalForms.java:275)
+                                         	at anyonica.SparseNormalForms.hermite(SparseNormalForms.java:1376)
+                                         	at java.base/java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(DirectMethodHandle$Holder)
+                                         	at java.base/java.lang.invoke.LambdaForm$MH/0x00000001000cf400.invoke(LambdaForm$MH)
+                                         	at java.base/java.lang.invoke.Invokers$Holder.invokeExact_MT(Invokers$Holder)
+                                         	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl(DirectMethodHandleAccessor.java:153)
+                                         	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+                                         	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+
+JAVASparseHermiteDecomposition::failed: The calculation failed. If a message above mentions java.lang.OutOfMemoryError, give Java more memory with ReinstallJava[ JVMArguments -> "-Xmx16g" ] from J/Link (here 16 GB) and try again.
+
+SparseHermiteDecomposition::javafailed: No Hermite decomposition was obtained from Java. Using the built-in HermiteDecomposition instead, which is slow for large matrices.
+2026-12-27T20:25:03 result: out of memory
