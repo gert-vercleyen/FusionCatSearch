@@ -45,3 +45,26 @@ Java::excptn: A Java exception occurred: java.lang.OutOfMemoryError: Java heap s
 JAVASparseHermiteDecomposition::failed: The calculation failed. If a message above mentions java.lang.OutOfMemoryError, give Java more memory with ReinstallJava[ JVMArguments -> "-Xmx16g" ] from J/Link (here 16 GB) and try again.
 
 SparseHermiteDecomposition::javafailed: No Hermite decomposition was obtained from Java. Using the built-in HermiteDecomposition instead, which is slow for large matrices.
+===== 2026-12-28T15:38:44Z attempt 1, Negishi job 48487762 on b000, at most 21600s, memory limit 962139783150 bytes, Anyonica d327caabb5e5cf6ea969c70839ab4d9c9ae9ffad (must be version 0.9.29.0) =====
+ANYONICA_CHECK_OK /home/gvercley/Anyonica
+WORKER_READY 2026-12-28T10:38:49 ring {8, 1, 2, 24} Anyonica 0.9.29.0
+2026-12-28T10:38:49 stage 0: raw pentagon solutions
+
+Java::excptn: A Java exception occurred: java.lang.OutOfMemoryError: Java heap space                                                                  .
+                                         	at anyonica.SparseNormalForms.axpyLong(SparseNormalForms.java:149)
+                                         	at anyonica.SparseNormalForms.axpy(SparseNormalForms.java:131)
+                                         	at anyonica.SparseNormalForms.subQ(SparseNormalForms.java:676)
+                                         	at anyonica.SparseNormalForms.rowOp(SparseNormalForms.java:688)
+                                         	at anyonica.SparseNormalForms.pivotStep(SparseNormalForms.java:967)
+                                         	at anyonica.SparseNormalForms.eliminate(SparseNormalForms.java:949)
+                                         	at anyonica.SparseNormalForms.hermite(SparseNormalForms.java:1269)
+                                         	at java.base/java.lang.invoke.DirectMethodHandle$Holder.invokeSpecial(DirectMethodHandle$Holder)
+                                         	at java.base/java.lang.invoke.LambdaForm$MH/0x00000001000cf400.invoke(LambdaForm$MH)
+                                         	at java.base/java.lang.invoke.Invokers$Holder.invokeExact_MT(Invokers$Holder)
+                                         	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invokeImpl(DirectMethodHandleAccessor.java:153)
+                                         	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+                                         	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+
+JAVASparseHermiteDecomposition::failed: The calculation failed. If a message above mentions java.lang.OutOfMemoryError, give Java more memory with ReinstallJava[ JVMArguments -> "-Xmx16g" ] from J/Link (here 16 GB) and try again.
+
+SparseHermiteDecomposition::javafailed: No Hermite decomposition was obtained from Java. Using the built-in HermiteDecomposition instead, which is slow for large matrices.
