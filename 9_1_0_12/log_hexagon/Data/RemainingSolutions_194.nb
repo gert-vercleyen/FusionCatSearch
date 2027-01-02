@@ -1,0 +1,2002 @@
+Notebook[{Cell[BoxData[InterpretationBox[DynamicModuleBox[
+      {Typeset`open = False}, TemplateBox[
+       {"List", StyleBox["\"Large amount of data\"", "IconizedCustomName", 
+         StripOnInput -> False], GridBox[
+         {{RowBox[{TagBox["\"Head: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["List", "IconizedItem"]}]}, 
+          {RowBox[{TagBox["\"Length: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["15", "IconizedItem"]}]}, 
+          {RowBox[{TagBox["\"Byte count: \"", "IconizedLabel"], 
+             "\[InvisibleSpace]", TagBox["1331064", "IconizedItem"]}]}}, 
+         GridBoxAlignment -> {"Columns" -> {{Left}}}, DefaultBaseStyle -> 
+          "Column", GridBoxItemSize -> {"Columns" -> {{Automatic}}, 
+           "Rows" -> {{Automatic}}}], Dynamic[Typeset`open]}, 
+       "IconizedObject"]], {<|"Equations" -> {}, "Solution" -> 
+        Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> 1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> 1, 
+          \[ScriptCapitalR][2, 7, 7] -> -1, \[ScriptCapitalR][2, 8, 8] -> -1, 
+          \[ScriptCapitalR][2, 9, 9] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> 1, \[ScriptCapitalR][3, 3, 2] -> -1, 
+          \[ScriptCapitalR][3, 3, 9] -> 1, \[ScriptCapitalR][3, 4, 8] -> 1, 
+          \[ScriptCapitalR][3, 4, 9] -> 1, \[ScriptCapitalR][3, 5, 7] -> 1, 
+          \[ScriptCapitalR][3, 5, 8] -> 1, \[ScriptCapitalR][3, 6, 6] -> 1, 
+          \[ScriptCapitalR][3, 6, 7] -> 1, \[ScriptCapitalR][3, 7, 5] -> 1, 
+          \[ScriptCapitalR][3, 7, 6] -> 1, \[ScriptCapitalR][3, 8, 4] -> 1, 
+          \[ScriptCapitalR][3, 8, 5] -> 1, \[ScriptCapitalR][3, 9, 3] -> 1, 
+          \[ScriptCapitalR][3, 9, 4] -> 1, \[ScriptCapitalR][4, 2, 4] -> 1, 
+          \[ScriptCapitalR][4, 3, 8] -> 1, \[ScriptCapitalR][4, 3, 9] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 7] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 5, 9] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 6, 8] -> 1, \[ScriptCapitalR][4, 7, 4] -> 1, 
+          \[ScriptCapitalR][4, 7, 7] -> 1, \[ScriptCapitalR][4, 8, 3] -> 1, 
+          \[ScriptCapitalR][4, 8, 6] -> 1, \[ScriptCapitalR][4, 9, 3] -> 1, 
+          \[ScriptCapitalR][4, 9, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 7] -> 1, \[ScriptCapitalR][5, 3, 8] -> 1, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 4, 9] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> 1, \[ScriptCapitalR][5, 5, 2] -> -1, 
+          \[ScriptCapitalR][5, 5, 5] -> 1, \[ScriptCapitalR][5, 6, 4] -> 1, 
+          \[ScriptCapitalR][5, 6, 9] -> 1, \[ScriptCapitalR][5, 7, 3] -> 1, 
+          \[ScriptCapitalR][5, 7, 8] -> 1, \[ScriptCapitalR][5, 8, 3] -> 1, 
+          \[ScriptCapitalR][5, 8, 7] -> 1, \[ScriptCapitalR][5, 9, 4] -> 1, 
+          \[ScriptCapitalR][5, 9, 6] -> 1, \[ScriptCapitalR][6, 2, 6] -> 1, 
+          \[ScriptCapitalR][6, 3, 6] -> 1, \[ScriptCapitalR][6, 3, 7] -> 1, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 4, 8] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> 1, \[ScriptCapitalR][6, 5, 9] -> 1, 
+          \[ScriptCapitalR][6, 6, 1] -> 1, \[ScriptCapitalR][6, 6, 2] -> -1, 
+          \[ScriptCapitalR][6, 6, 3] -> 1, \[ScriptCapitalR][6, 7, 3] -> 1, 
+          \[ScriptCapitalR][6, 7, 9] -> 1, \[ScriptCapitalR][6, 8, 4] -> 1, 
+          \[ScriptCapitalR][6, 8, 8] -> 1, \[ScriptCapitalR][6, 9, 5] -> 1, 
+          \[ScriptCapitalR][6, 9, 7] -> 1, \[ScriptCapitalR][7, 2, 7] -> -1, 
+          \[ScriptCapitalR][7, 3, 5] -> 1, \[ScriptCapitalR][7, 3, 6] -> 1, 
+          \[ScriptCapitalR][7, 4, 4] -> 1, \[ScriptCapitalR][7, 4, 7] -> 1, 
+          \[ScriptCapitalR][7, 5, 3] -> 1, \[ScriptCapitalR][7, 5, 8] -> 1, 
+          \[ScriptCapitalR][7, 6, 3] -> 1, \[ScriptCapitalR][7, 6, 9] -> 1, 
+          \[ScriptCapitalR][7, 7, 1] -> 1, \[ScriptCapitalR][7, 7, 2] -> -1, 
+          \[ScriptCapitalR][7, 7, 4] -> 1, \[ScriptCapitalR][7, 8, 5] -> 1, 
+          \[ScriptCapitalR][7, 8, 9] -> 1, \[ScriptCapitalR][7, 9, 6] -> 1, 
+          \[ScriptCapitalR][7, 9, 8] -> 1, \[ScriptCapitalR][8, 2, 8] -> -1, 
+          \[ScriptCapitalR][8, 3, 4] -> 1, \[ScriptCapitalR][8, 3, 5] -> 1, 
+          \[ScriptCapitalR][8, 4, 3] -> 1, \[ScriptCapitalR][8, 4, 6] -> 1, 
+          \[ScriptCapitalR][8, 5, 3] -> 1, \[ScriptCapitalR][8, 5, 7] -> 1, 
+          \[ScriptCapitalR][8, 6, 4] -> 1, \[ScriptCapitalR][8, 6, 8] -> 1, 
+          \[ScriptCapitalR][8, 7, 5] -> 1, \[ScriptCapitalR][8, 7, 9] -> 1, 
+          \[ScriptCapitalR][8, 8, 1] -> 1, \[ScriptCapitalR][8, 8, 2] -> -1, 
+          \[ScriptCapitalR][8, 8, 6] -> 1, \[ScriptCapitalR][8, 9, 7] -> 1, 
+          \[ScriptCapitalR][8, 9, 9] -> 1, \[ScriptCapitalR][9, 2, 9] -> -1, 
+          \[ScriptCapitalR][9, 3, 3] -> 1, \[ScriptCapitalR][9, 3, 4] -> 1, 
+          \[ScriptCapitalR][9, 4, 3] -> 1, \[ScriptCapitalR][9, 4, 5] -> 1, 
+          \[ScriptCapitalR][9, 5, 4] -> 1, \[ScriptCapitalR][9, 5, 6] -> 1, 
+          \[ScriptCapitalR][9, 6, 5] -> 1, \[ScriptCapitalR][9, 6, 7] -> 1, 
+          \[ScriptCapitalR][9, 7, 6] -> 1, \[ScriptCapitalR][9, 7, 8] -> 1, 
+          \[ScriptCapitalR][9, 8, 7] -> 1, \[ScriptCapitalR][9, 8, 9] -> 1, 
+          \[ScriptCapitalR][9, 9, 1] -> 1, \[ScriptCapitalR][9, 9, 2] -> -1, 
+          \[ScriptCapitalR][9, 9, 8] -> 1}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> 1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> 1, \[ScriptCapitalR][2, 7, 7] -> -1, 
+          \[ScriptCapitalR][2, 8, 8] -> -1, \[ScriptCapitalR][2, 9, 9] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][3, 3, 2] -> Root[1 + #1 - #1^3 - #1^4 - #1^5 + 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][3, 3, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][3, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][3, 4, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][3, 5, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 8] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 8] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 9] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 7, 3] -> 1, 
+          \[ScriptCapitalR][5, 7, 8] -> 1, \[ScriptCapitalR][5, 8, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 8, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> 1, 
+          \[ScriptCapitalR][6, 3, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][6, 3, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][6, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][6, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 9] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][6, 6, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][6, 6, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][6, 7, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][6, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][6, 8, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][6, 8, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][6, 9, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][6, 9, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][7, 2, 7] -> -1, 
+          \[ScriptCapitalR][7, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 4, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 5, 3] -> 1, \[ScriptCapitalR][7, 5, 8] -> 1, 
+          \[ScriptCapitalR][7, 6, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 6, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 7, 1] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 7, 2] -> 
+           Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 9, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 9, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 2, 8] -> -1, 
+          \[ScriptCapitalR][8, 3, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][8, 3, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][8, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 4, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 5, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 6, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][8, 6, 8] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][8, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 8, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][8, 8, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][8, 8, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][8, 9, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][8, 9, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][9, 2, 9] -> -1, 
+          \[ScriptCapitalR][9, 3, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][9, 3, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][9, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][9, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 6, 5] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][9, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][9, 7, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][9, 7, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 8, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][9, 8, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][9, 9, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][9, 9, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][9, 9, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0]}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> 1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> 1, \[ScriptCapitalR][2, 7, 7] -> -1, 
+          \[ScriptCapitalR][2, 8, 8] -> -1, \[ScriptCapitalR][2, 9, 9] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][3, 3, 2] -> Root[1 + #1 - #1^3 - #1^4 - #1^5 + 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][3, 3, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][3, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][3, 4, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][3, 5, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 8] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 8] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 9] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 7, 3] -> 1, 
+          \[ScriptCapitalR][5, 7, 8] -> 1, \[ScriptCapitalR][5, 8, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 8, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> 1, 
+          \[ScriptCapitalR][6, 3, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][6, 3, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][6, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][6, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 9] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][6, 6, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][6, 6, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][6, 7, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][6, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][6, 8, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][6, 8, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][6, 9, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][6, 9, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][7, 2, 7] -> -1, 
+          \[ScriptCapitalR][7, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 4, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 5, 3] -> 1, \[ScriptCapitalR][7, 5, 8] -> 1, 
+          \[ScriptCapitalR][7, 6, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 6, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 7, 1] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 7, 2] -> 
+           Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 9, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 9, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 2, 8] -> -1, 
+          \[ScriptCapitalR][8, 3, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][8, 3, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][8, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 4, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 5, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 6, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][8, 6, 8] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][8, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 8, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][8, 8, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][8, 8, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][8, 9, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][8, 9, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][9, 2, 9] -> -1, 
+          \[ScriptCapitalR][9, 3, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][9, 3, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][9, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][9, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 6, 5] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][9, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][9, 7, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][9, 7, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 8, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][9, 8, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][9, 9, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][9, 9, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][9, 9, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0]}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> 1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> 1, \[ScriptCapitalR][2, 7, 7] -> -1, 
+          \[ScriptCapitalR][2, 8, 8] -> -1, \[ScriptCapitalR][2, 9, 9] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][3, 3, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][3, 3, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][3, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][3, 4, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][3, 5, 7] -> 1, \[ScriptCapitalR][3, 5, 8] -> 1, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 1, 
+          \[ScriptCapitalR][5, 3, 8] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][5, 6, 9] -> 1, 
+          \[ScriptCapitalR][5, 7, 3] -> 1, \[ScriptCapitalR][5, 7, 8] -> 1, 
+          \[ScriptCapitalR][5, 8, 3] -> 1, \[ScriptCapitalR][5, 8, 7] -> 1, 
+          \[ScriptCapitalR][5, 9, 4] -> 1, \[ScriptCapitalR][5, 9, 6] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> 1, \[ScriptCapitalR][6, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][6, 3, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][6, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][6, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 5, 9] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][6, 6, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][6, 6, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][6, 7, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][6, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][6, 8, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][6, 8, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][6, 9, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][6, 9, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 2, 7] -> -1, \[ScriptCapitalR][7, 3, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 3, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 4, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 4, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 5, 3] -> 1, 
+          \[ScriptCapitalR][7, 5, 8] -> 1, \[ScriptCapitalR][7, 6, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 6, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 7, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 7, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 7, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 8, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 8, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 9, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 9, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 2, 8] -> -1, \[ScriptCapitalR][8, 3, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 4, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 4, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 5, 3] -> 1, 
+          \[ScriptCapitalR][8, 5, 7] -> 1, \[ScriptCapitalR][8, 6, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 6, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 7, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 8, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 8, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 9, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 9, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 2, 9] -> -1, \[ScriptCapitalR][9, 3, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 3, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][9, 4, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][9, 5, 4] -> 1, 
+          \[ScriptCapitalR][9, 5, 6] -> 1, \[ScriptCapitalR][9, 6, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 6, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][9, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 7, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][9, 8, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][9, 9, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 9, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][9, 9, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0]}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> 1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> 1, 
+          \[ScriptCapitalR][2, 7, 7] -> -1, \[ScriptCapitalR][2, 8, 8] -> -1, 
+          \[ScriptCapitalR][2, 9, 9] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][3, 3, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][3, 3, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][3, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][3, 4, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][3, 5, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 8] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 8] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 9] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 7, 3] -> 1, 
+          \[ScriptCapitalR][5, 7, 8] -> 1, \[ScriptCapitalR][5, 8, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 8, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> 1, 
+          \[ScriptCapitalR][6, 3, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][6, 3, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][6, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][6, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 9] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][6, 6, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][6, 6, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][6, 7, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][6, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][6, 8, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][6, 8, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][6, 9, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][6, 9, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][7, 2, 7] -> -1, 
+          \[ScriptCapitalR][7, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 4, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 5, 3] -> 1, \[ScriptCapitalR][7, 5, 8] -> 1, 
+          \[ScriptCapitalR][7, 6, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 6, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 7, 1] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 7, 2] -> 
+           Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 9, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 9, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 2, 8] -> -1, 
+          \[ScriptCapitalR][8, 3, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][8, 3, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][8, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 4, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 5, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 6, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][8, 6, 8] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][8, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 8, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][8, 8, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][8, 8, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][8, 9, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][8, 9, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][9, 2, 9] -> -1, 
+          \[ScriptCapitalR][9, 3, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][9, 3, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][9, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][9, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 6, 5] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][9, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][9, 7, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][9, 7, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 8, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][9, 8, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][9, 9, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][9, 9, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][9, 9, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0]}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> 1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> 1, \[ScriptCapitalR][2, 7, 7] -> -1, 
+          \[ScriptCapitalR][2, 8, 8] -> -1, \[ScriptCapitalR][2, 9, 9] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 3, 9] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 4, 8] -> 1, 
+          \[ScriptCapitalR][3, 4, 9] -> 1, \[ScriptCapitalR][3, 5, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 5, 8] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 6, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 7, 5] -> 1, 
+          \[ScriptCapitalR][3, 7, 6] -> 1, \[ScriptCapitalR][3, 8, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][3, 8, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 9, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][3, 9, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][4, 2, 4] -> 1, 
+          \[ScriptCapitalR][4, 3, 8] -> 1, \[ScriptCapitalR][4, 3, 9] -> 1, 
+          \[ScriptCapitalR][4, 4, 1] -> 1, \[ScriptCapitalR][4, 4, 2] -> -1, 
+          \[ScriptCapitalR][4, 4, 7] -> 1, \[ScriptCapitalR][4, 5, 6] -> 1, 
+          \[ScriptCapitalR][4, 5, 9] -> 1, \[ScriptCapitalR][4, 6, 5] -> 1, 
+          \[ScriptCapitalR][4, 6, 8] -> 1, \[ScriptCapitalR][4, 7, 4] -> 1, 
+          \[ScriptCapitalR][4, 7, 7] -> 1, \[ScriptCapitalR][4, 8, 3] -> 1, 
+          \[ScriptCapitalR][4, 8, 6] -> 1, \[ScriptCapitalR][4, 9, 3] -> 1, 
+          \[ScriptCapitalR][4, 9, 5] -> 1, \[ScriptCapitalR][5, 2, 5] -> 1, 
+          \[ScriptCapitalR][5, 3, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 3, 8] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 4, 6] -> 1, \[ScriptCapitalR][5, 4, 9] -> 1, 
+          \[ScriptCapitalR][5, 5, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 5, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 6, 9] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 7, 3] -> 1, \[ScriptCapitalR][5, 7, 8] -> 1, 
+          \[ScriptCapitalR][5, 8, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 8, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 9, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][5, 9, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 2, 6] -> 1, \[ScriptCapitalR][6, 3, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 3, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 4, 5] -> 1, 
+          \[ScriptCapitalR][6, 4, 8] -> 1, \[ScriptCapitalR][6, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 5, 9] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 6, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 7, 3] -> 1, 
+          \[ScriptCapitalR][6, 7, 9] -> 1, \[ScriptCapitalR][6, 8, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 8, 8] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 9, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 9, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][7, 2, 7] -> -1, 
+          \[ScriptCapitalR][7, 3, 5] -> 1, \[ScriptCapitalR][7, 3, 6] -> 1, 
+          \[ScriptCapitalR][7, 4, 4] -> 1, \[ScriptCapitalR][7, 4, 7] -> 1, 
+          \[ScriptCapitalR][7, 5, 3] -> 1, \[ScriptCapitalR][7, 5, 8] -> 1, 
+          \[ScriptCapitalR][7, 6, 3] -> 1, \[ScriptCapitalR][7, 6, 9] -> 1, 
+          \[ScriptCapitalR][7, 7, 1] -> 1, \[ScriptCapitalR][7, 7, 2] -> -1, 
+          \[ScriptCapitalR][7, 7, 4] -> 1, \[ScriptCapitalR][7, 8, 5] -> 1, 
+          \[ScriptCapitalR][7, 8, 9] -> 1, \[ScriptCapitalR][7, 9, 6] -> 1, 
+          \[ScriptCapitalR][7, 9, 8] -> 1, \[ScriptCapitalR][8, 2, 8] -> -1, 
+          \[ScriptCapitalR][8, 3, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 3, 5] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 4, 3] -> 1, \[ScriptCapitalR][8, 4, 6] -> 1, 
+          \[ScriptCapitalR][8, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 5, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 6, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 6, 8] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 7, 5] -> 1, \[ScriptCapitalR][8, 7, 9] -> 1, 
+          \[ScriptCapitalR][8, 8, 1] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 8, 2] -> (1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 8, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 9, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 9, 9] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 2, 9] -> -1, \[ScriptCapitalR][9, 3, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][9, 3, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][9, 4, 3] -> 1, 
+          \[ScriptCapitalR][9, 4, 5] -> 1, \[ScriptCapitalR][9, 5, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][9, 5, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][9, 6, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][9, 6, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][9, 7, 6] -> 1, 
+          \[ScriptCapitalR][9, 7, 8] -> 1, \[ScriptCapitalR][9, 8, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][9, 8, 9] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][9, 9, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][9, 9, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][9, 9, 8] -> 
+           (-1 + I*Sqrt[3])/2}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> 1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> 1, \[ScriptCapitalR][2, 7, 7] -> -1, 
+          \[ScriptCapitalR][2, 8, 8] -> -1, \[ScriptCapitalR][2, 9, 9] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][3, 3, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][3, 3, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][3, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][3, 4, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][3, 5, 7] -> 1, \[ScriptCapitalR][3, 5, 8] -> 1, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 1, 
+          \[ScriptCapitalR][5, 3, 8] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][5, 6, 9] -> 1, 
+          \[ScriptCapitalR][5, 7, 3] -> 1, \[ScriptCapitalR][5, 7, 8] -> 1, 
+          \[ScriptCapitalR][5, 8, 3] -> 1, \[ScriptCapitalR][5, 8, 7] -> 1, 
+          \[ScriptCapitalR][5, 9, 4] -> 1, \[ScriptCapitalR][5, 9, 6] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> 1, \[ScriptCapitalR][6, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][6, 3, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][6, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][6, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 5, 9] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][6, 6, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][6, 6, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][6, 7, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][6, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][6, 8, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][6, 8, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][6, 9, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][6, 9, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 2, 7] -> -1, \[ScriptCapitalR][7, 3, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 3, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 4, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 4, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 5, 3] -> 1, 
+          \[ScriptCapitalR][7, 5, 8] -> 1, \[ScriptCapitalR][7, 6, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 6, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 7, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 7, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 7, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 8, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 8, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 9, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 9, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 2, 8] -> -1, \[ScriptCapitalR][8, 3, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 4, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 4, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 5, 3] -> 1, 
+          \[ScriptCapitalR][8, 5, 7] -> 1, \[ScriptCapitalR][8, 6, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 6, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 7, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 8, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 8, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 9, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 9, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 2, 9] -> -1, \[ScriptCapitalR][9, 3, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 3, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][9, 4, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][9, 5, 4] -> 1, 
+          \[ScriptCapitalR][9, 5, 6] -> 1, \[ScriptCapitalR][9, 6, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 6, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][9, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 7, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][9, 8, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][9, 9, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 9, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][9, 9, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0]}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> 1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> 1, 
+          \[ScriptCapitalR][2, 7, 7] -> -1, \[ScriptCapitalR][2, 8, 8] -> -1, 
+          \[ScriptCapitalR][2, 9, 9] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][3, 3, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][3, 3, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][3, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][3, 4, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][3, 5, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 8] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 8] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 9] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 7, 3] -> 1, 
+          \[ScriptCapitalR][5, 7, 8] -> 1, \[ScriptCapitalR][5, 8, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 8, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> 1, 
+          \[ScriptCapitalR][6, 3, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][6, 3, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][6, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][6, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 9] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][6, 6, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][6, 6, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][6, 7, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][6, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][6, 8, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][6, 8, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][6, 9, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][6, 9, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][7, 2, 7] -> -1, 
+          \[ScriptCapitalR][7, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 4, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 5, 3] -> 1, \[ScriptCapitalR][7, 5, 8] -> 1, 
+          \[ScriptCapitalR][7, 6, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 6, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 7, 1] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 7, 2] -> 
+           Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 9, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 9, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 2, 8] -> -1, 
+          \[ScriptCapitalR][8, 3, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][8, 3, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][8, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 4, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 5, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 6, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][8, 6, 8] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][8, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 8, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][8, 8, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][8, 8, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][8, 9, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][8, 9, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][9, 2, 9] -> -1, 
+          \[ScriptCapitalR][9, 3, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][9, 3, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][9, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][9, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 6, 5] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][9, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][9, 7, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][9, 7, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 8, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][9, 8, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][9, 9, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][9, 9, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][9, 9, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0]}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> 1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> 1, \[ScriptCapitalR][2, 7, 7] -> -1, 
+          \[ScriptCapitalR][2, 8, 8] -> -1, \[ScriptCapitalR][2, 9, 9] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][3, 3, 2] -> Root[1 + #1 - #1^3 - #1^4 - #1^5 + 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][3, 3, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][3, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][3, 4, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][3, 5, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 8] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 8] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 9] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 7, 3] -> 1, 
+          \[ScriptCapitalR][5, 7, 8] -> 1, \[ScriptCapitalR][5, 8, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 8, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> 1, 
+          \[ScriptCapitalR][6, 3, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][6, 3, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][6, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][6, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 9] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][6, 6, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][6, 6, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][6, 7, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][6, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][6, 8, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][6, 8, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][6, 9, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][6, 9, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][7, 2, 7] -> -1, 
+          \[ScriptCapitalR][7, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 4, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 5, 3] -> 1, \[ScriptCapitalR][7, 5, 8] -> 1, 
+          \[ScriptCapitalR][7, 6, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 6, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 7, 1] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 7, 2] -> 
+           Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 9, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 9, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 2, 8] -> -1, 
+          \[ScriptCapitalR][8, 3, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][8, 3, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][8, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 4, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 5, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 6, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][8, 6, 8] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][8, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 8, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][8, 8, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][8, 8, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][8, 9, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][8, 9, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][9, 2, 9] -> -1, 
+          \[ScriptCapitalR][9, 3, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][9, 3, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][9, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][9, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 6, 5] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][9, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][9, 7, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][9, 7, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 8, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][9, 8, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][9, 9, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][9, 9, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][9, 9, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0]}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> 1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> 1, \[ScriptCapitalR][2, 7, 7] -> -1, 
+          \[ScriptCapitalR][2, 8, 8] -> -1, \[ScriptCapitalR][2, 9, 9] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][3, 3, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][3, 3, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][3, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][3, 4, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][3, 5, 7] -> 1, \[ScriptCapitalR][3, 5, 8] -> 1, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 1, 
+          \[ScriptCapitalR][5, 3, 8] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][5, 6, 9] -> 1, 
+          \[ScriptCapitalR][5, 7, 3] -> 1, \[ScriptCapitalR][5, 7, 8] -> 1, 
+          \[ScriptCapitalR][5, 8, 3] -> 1, \[ScriptCapitalR][5, 8, 7] -> 1, 
+          \[ScriptCapitalR][5, 9, 4] -> 1, \[ScriptCapitalR][5, 9, 6] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> 1, \[ScriptCapitalR][6, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][6, 3, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][6, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][6, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 5, 9] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][6, 6, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][6, 6, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][6, 7, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][6, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][6, 8, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][6, 8, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][6, 9, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][6, 9, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 2, 7] -> -1, \[ScriptCapitalR][7, 3, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 3, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 4, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 4, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 5, 3] -> 1, 
+          \[ScriptCapitalR][7, 5, 8] -> 1, \[ScriptCapitalR][7, 6, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 6, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 7, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 7, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 7, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 8, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 8, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 9, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 9, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 2, 8] -> -1, \[ScriptCapitalR][8, 3, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 4, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 4, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 5, 3] -> 1, 
+          \[ScriptCapitalR][8, 5, 7] -> 1, \[ScriptCapitalR][8, 6, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 6, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 7, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 8, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 8, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 9, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 9, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 2, 9] -> -1, \[ScriptCapitalR][9, 3, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 3, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][9, 4, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][9, 5, 4] -> 1, 
+          \[ScriptCapitalR][9, 5, 6] -> 1, \[ScriptCapitalR][9, 6, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 6, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][9, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 7, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][9, 8, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][9, 9, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 9, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][9, 9, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0]}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> 1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> 1, 
+          \[ScriptCapitalR][2, 7, 7] -> -1, \[ScriptCapitalR][2, 8, 8] -> -1, 
+          \[ScriptCapitalR][2, 9, 9] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 3, 9] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 4, 8] -> 1, \[ScriptCapitalR][3, 4, 9] -> 1, 
+          \[ScriptCapitalR][3, 5, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 8] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 7, 5] -> 1, \[ScriptCapitalR][3, 7, 6] -> 1, 
+          \[ScriptCapitalR][3, 8, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 8, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 9, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 9, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 1, 
+          \[ScriptCapitalR][4, 3, 9] -> 1, \[ScriptCapitalR][4, 4, 1] -> 1, 
+          \[ScriptCapitalR][4, 4, 2] -> -1, \[ScriptCapitalR][4, 4, 7] -> 1, 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> 1, \[ScriptCapitalR][4, 6, 8] -> 1, 
+          \[ScriptCapitalR][4, 7, 4] -> 1, \[ScriptCapitalR][4, 7, 7] -> 1, 
+          \[ScriptCapitalR][4, 8, 3] -> 1, \[ScriptCapitalR][4, 8, 6] -> 1, 
+          \[ScriptCapitalR][4, 9, 3] -> 1, \[ScriptCapitalR][4, 9, 5] -> 1, 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 8] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 9] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 7, 3] -> 1, 
+          \[ScriptCapitalR][5, 7, 8] -> 1, \[ScriptCapitalR][5, 8, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 8, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> 1, 
+          \[ScriptCapitalR][6, 3, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 3, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 4, 5] -> 1, \[ScriptCapitalR][6, 4, 8] -> 1, 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 9] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 7, 3] -> 1, \[ScriptCapitalR][6, 7, 9] -> 1, 
+          \[ScriptCapitalR][6, 8, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 8, 8] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 9, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 9, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][7, 2, 7] -> -1, \[ScriptCapitalR][7, 3, 5] -> 1, 
+          \[ScriptCapitalR][7, 3, 6] -> 1, \[ScriptCapitalR][7, 4, 4] -> 1, 
+          \[ScriptCapitalR][7, 4, 7] -> 1, \[ScriptCapitalR][7, 5, 3] -> 1, 
+          \[ScriptCapitalR][7, 5, 8] -> 1, \[ScriptCapitalR][7, 6, 3] -> 1, 
+          \[ScriptCapitalR][7, 6, 9] -> 1, \[ScriptCapitalR][7, 7, 1] -> 1, 
+          \[ScriptCapitalR][7, 7, 2] -> -1, \[ScriptCapitalR][7, 7, 4] -> 1, 
+          \[ScriptCapitalR][7, 8, 5] -> 1, \[ScriptCapitalR][7, 8, 9] -> 1, 
+          \[ScriptCapitalR][7, 9, 6] -> 1, \[ScriptCapitalR][7, 9, 8] -> 1, 
+          \[ScriptCapitalR][8, 2, 8] -> -1, \[ScriptCapitalR][8, 3, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][8, 3, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][8, 4, 3] -> 1, 
+          \[ScriptCapitalR][8, 4, 6] -> 1, \[ScriptCapitalR][8, 5, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][8, 5, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][8, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][8, 6, 8] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][8, 7, 5] -> 1, 
+          \[ScriptCapitalR][8, 7, 9] -> 1, \[ScriptCapitalR][8, 8, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][8, 8, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][8, 8, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][8, 9, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][8, 9, 9] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][9, 2, 9] -> -1, 
+          \[ScriptCapitalR][9, 3, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 3, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 4, 3] -> 1, \[ScriptCapitalR][9, 4, 5] -> 1, 
+          \[ScriptCapitalR][9, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 6, 5] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 6, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 7, 6] -> 1, \[ScriptCapitalR][9, 7, 8] -> 1, 
+          \[ScriptCapitalR][9, 8, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 8, 9] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 9, 1] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 9, 2] -> (1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 9, 8] -> (-1 - I*Sqrt[3])/2}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> 1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> 1, 
+          \[ScriptCapitalR][2, 7, 7] -> -1, \[ScriptCapitalR][2, 8, 8] -> -1, 
+          \[ScriptCapitalR][2, 9, 9] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][3, 3, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][3, 3, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][3, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][3, 4, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][3, 5, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 8] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 8] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 9] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 7, 3] -> 1, 
+          \[ScriptCapitalR][5, 7, 8] -> 1, \[ScriptCapitalR][5, 8, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 8, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> 1, 
+          \[ScriptCapitalR][6, 3, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][6, 3, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][6, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][6, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 9] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][6, 6, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][6, 6, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][6, 7, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][6, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][6, 8, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][6, 8, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][6, 9, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][6, 9, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][7, 2, 7] -> -1, 
+          \[ScriptCapitalR][7, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 4, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 5, 3] -> 1, \[ScriptCapitalR][7, 5, 8] -> 1, 
+          \[ScriptCapitalR][7, 6, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 6, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 7, 1] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 7, 2] -> 
+           Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 9, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 9, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 2, 8] -> -1, 
+          \[ScriptCapitalR][8, 3, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][8, 3, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][8, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 4, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 5, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 6, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][8, 6, 8] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][8, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 8, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][8, 8, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][8, 8, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][8, 9, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][8, 9, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][9, 2, 9] -> -1, 
+          \[ScriptCapitalR][9, 3, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][9, 3, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][9, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][9, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 6, 5] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][9, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][9, 7, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][9, 7, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 8, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][9, 8, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][9, 9, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][9, 9, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][9, 9, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0]}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> 1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> 1, \[ScriptCapitalR][2, 7, 7] -> -1, 
+          \[ScriptCapitalR][2, 8, 8] -> -1, \[ScriptCapitalR][2, 9, 9] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][3, 3, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][3, 3, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][3, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][3, 4, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][3, 5, 7] -> 1, \[ScriptCapitalR][3, 5, 8] -> 1, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 1, 
+          \[ScriptCapitalR][5, 3, 8] -> 1, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 1, 
+          \[ScriptCapitalR][5, 5, 2] -> -1, \[ScriptCapitalR][5, 5, 5] -> 1, 
+          \[ScriptCapitalR][5, 6, 4] -> 1, \[ScriptCapitalR][5, 6, 9] -> 1, 
+          \[ScriptCapitalR][5, 7, 3] -> 1, \[ScriptCapitalR][5, 7, 8] -> 1, 
+          \[ScriptCapitalR][5, 8, 3] -> 1, \[ScriptCapitalR][5, 8, 7] -> 1, 
+          \[ScriptCapitalR][5, 9, 4] -> 1, \[ScriptCapitalR][5, 9, 6] -> 1, 
+          \[ScriptCapitalR][6, 2, 6] -> 1, \[ScriptCapitalR][6, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][6, 3, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][6, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][6, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][6, 5, 4] -> 1, 
+          \[ScriptCapitalR][6, 5, 9] -> 1, \[ScriptCapitalR][6, 6, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][6, 6, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][6, 6, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][6, 7, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][6, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][6, 8, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][6, 8, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][6, 9, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][6, 9, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 2, 7] -> -1, \[ScriptCapitalR][7, 3, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 3, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 4, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 4, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 5, 3] -> 1, 
+          \[ScriptCapitalR][7, 5, 8] -> 1, \[ScriptCapitalR][7, 6, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 6, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 7, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 7, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 7, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 8, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 8, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 9, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 9, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 2, 8] -> -1, \[ScriptCapitalR][8, 3, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][8, 4, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 4, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 5, 3] -> 1, 
+          \[ScriptCapitalR][8, 5, 7] -> 1, \[ScriptCapitalR][8, 6, 4] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 6, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 7, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 8, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 8, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][8, 9, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 9, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 2, 9] -> -1, \[ScriptCapitalR][9, 3, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 3, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][9, 4, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][9, 5, 4] -> 1, 
+          \[ScriptCapitalR][9, 5, 6] -> 1, \[ScriptCapitalR][9, 6, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 6, 7] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][9, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 7, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][9, 8, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][9, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][9, 9, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 9, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][9, 9, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0]}], 
+       "Constraints" -> {{}, {}}|>, <|"Equations" -> {}, 
+       "Solution" -> Dispatch[{\[ScriptCapitalR][2, 2, 1] -> 1, 
+          \[ScriptCapitalR][2, 3, 3] -> -1, \[ScriptCapitalR][2, 4, 4] -> 1, 
+          \[ScriptCapitalR][2, 5, 5] -> 1, \[ScriptCapitalR][2, 6, 6] -> 1, 
+          \[ScriptCapitalR][2, 7, 7] -> -1, \[ScriptCapitalR][2, 8, 8] -> -1, 
+          \[ScriptCapitalR][2, 9, 9] -> -1, \[ScriptCapitalR][3, 2, 3] -> -1, 
+          \[ScriptCapitalR][3, 3, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][3, 3, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][3, 3, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][3, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][3, 4, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][3, 5, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 8] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 8] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 9] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 7, 3] -> 1, 
+          \[ScriptCapitalR][5, 7, 8] -> 1, \[ScriptCapitalR][5, 8, 3] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 8, 7] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 4] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 6] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> 1, 
+          \[ScriptCapitalR][6, 3, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][6, 3, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][6, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][6, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 9] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][6, 6, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][6, 6, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][6, 7, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][6, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][6, 8, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][6, 8, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][6, 9, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][6, 9, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][7, 2, 7] -> -1, 
+          \[ScriptCapitalR][7, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 4, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 5, 3] -> 1, \[ScriptCapitalR][7, 5, 8] -> 1, 
+          \[ScriptCapitalR][7, 6, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 6, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 7, 1] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 7, 2] -> 
+           Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 9, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 9, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 2, 8] -> -1, 
+          \[ScriptCapitalR][8, 3, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][8, 3, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][8, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][8, 4, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][8, 5, 3] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 5, 7] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 6, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][8, 6, 8] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 4, 0], 
+          \[ScriptCapitalR][8, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 8, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][8, 8, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][8, 8, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][8, 9, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][8, 9, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][9, 2, 9] -> -1, 
+          \[ScriptCapitalR][9, 3, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][9, 3, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][9, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][9, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][9, 5, 4] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 5, 6] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 6, 5] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][9, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][9, 7, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][9, 7, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 8, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][9, 8, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][9, 9, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][9, 9, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][9, 9, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0]}], "Constraints" -> {{}, {}}|>, 
+      <|"Equations" -> {}, "Solution" -> Dispatch[
+         {\[ScriptCapitalR][2, 2, 1] -> 1, \[ScriptCapitalR][2, 3, 3] -> -1, 
+          \[ScriptCapitalR][2, 4, 4] -> 1, \[ScriptCapitalR][2, 5, 5] -> 1, 
+          \[ScriptCapitalR][2, 6, 6] -> 1, \[ScriptCapitalR][2, 7, 7] -> -1, 
+          \[ScriptCapitalR][2, 8, 8] -> -1, \[ScriptCapitalR][2, 9, 9] -> -1, 
+          \[ScriptCapitalR][3, 2, 3] -> -1, \[ScriptCapitalR][3, 3, 1] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][3, 3, 2] -> Root[1 + #1 - #1^3 - #1^4 - #1^5 + 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][3, 3, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][3, 4, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][3, 4, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][3, 5, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 5, 8] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][3, 6, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][3, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][3, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][3, 7, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][3, 8, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][3, 8, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][3, 9, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][3, 9, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][4, 2, 4] -> 1, \[ScriptCapitalR][4, 3, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 3, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 4, 1] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][4, 4, 2] -> Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 5, 6] -> 1, \[ScriptCapitalR][4, 5, 9] -> 1, 
+          \[ScriptCapitalR][4, 6, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][4, 6, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][4, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][4, 7, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][4, 8, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][4, 8, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][4, 9, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][4, 9, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][5, 2, 5] -> 1, \[ScriptCapitalR][5, 3, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 3, 8] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 4, 6] -> 1, 
+          \[ScriptCapitalR][5, 4, 9] -> 1, \[ScriptCapitalR][5, 5, 1] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 2] -> 
+           (1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 5, 5] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 6, 9] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 7, 3] -> 1, 
+          \[ScriptCapitalR][5, 7, 8] -> 1, \[ScriptCapitalR][5, 8, 3] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][5, 8, 7] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 4] -> 
+           (-1 - I*Sqrt[3])/2, \[ScriptCapitalR][5, 9, 6] -> 
+           (-1 + I*Sqrt[3])/2, \[ScriptCapitalR][6, 2, 6] -> 1, 
+          \[ScriptCapitalR][6, 3, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][6, 3, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][6, 4, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][6, 4, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][6, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 5, 9] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][6, 6, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][6, 6, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][6, 6, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0], \[ScriptCapitalR][6, 7, 3] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][6, 7, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][6, 8, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][6, 8, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][6, 9, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 7, 0], 
+          \[ScriptCapitalR][6, 9, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][7, 2, 7] -> -1, 
+          \[ScriptCapitalR][7, 3, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 3, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][7, 4, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][7, 4, 7] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 5, 3] -> 1, \[ScriptCapitalR][7, 5, 8] -> 1, 
+          \[ScriptCapitalR][7, 6, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][7, 6, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 7, 1] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][7, 7, 2] -> 
+           Root[1 - #1 + #1^2 - #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][7, 7, 4] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 8, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 2, 0], 
+          \[ScriptCapitalR][7, 8, 9] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            1, 0], \[ScriptCapitalR][7, 9, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][7, 9, 8] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 2, 8] -> -1, 
+          \[ScriptCapitalR][8, 3, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][8, 3, 5] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 3, 0], 
+          \[ScriptCapitalR][8, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            3, 0], \[ScriptCapitalR][8, 4, 6] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 4, 0], 
+          \[ScriptCapitalR][8, 5, 3] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 5, 7] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][8, 6, 4] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 5, 0], \[ScriptCapitalR][8, 6, 8] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 6, 0], 
+          \[ScriptCapitalR][8, 7, 5] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][8, 7, 9] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][8, 8, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 8, 0], \[ScriptCapitalR][8, 8, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][8, 8, 6] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][8, 9, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 2, 0], 
+          \[ScriptCapitalR][8, 9, 9] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 1, 0], \[ScriptCapitalR][9, 2, 9] -> -1, 
+          \[ScriptCapitalR][9, 3, 3] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 6, 0], \[ScriptCapitalR][9, 3, 4] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][9, 4, 3] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            2, 0], \[ScriptCapitalR][9, 4, 5] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 1, 0], 
+          \[ScriptCapitalR][9, 5, 4] -> (-1 - I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 5, 6] -> (-1 + I*Sqrt[3])/2, 
+          \[ScriptCapitalR][9, 6, 5] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 7, 0], \[ScriptCapitalR][9, 6, 7] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 8, 0], 
+          \[ScriptCapitalR][9, 7, 6] -> Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 
+            4, 0], \[ScriptCapitalR][9, 7, 8] -> 
+           Root[1 + #1 + #1^2 + #1^3 + #1^4 & , 3, 0], 
+          \[ScriptCapitalR][9, 8, 7] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 2, 0], \[ScriptCapitalR][9, 8, 9] -> 
+           Root[1 - #1 + #1^3 - #1^4 + #1^5 - #1^7 + #1^8 & , 1, 0], 
+          \[ScriptCapitalR][9, 9, 1] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 4, 0], \[ScriptCapitalR][9, 9, 2] -> 
+           Root[1 + #1 - #1^3 - #1^4 - #1^5 + #1^7 + #1^8 & , 5, 0], 
+          \[ScriptCapitalR][9, 9, 8] -> Root[1 - #1 + #1^3 - #1^4 + #1^5 - 
+              #1^7 + #1^8 & , 3, 0]}], "Constraints" -> {{}, {}}|>}, 
+     SelectWithContents -> True, Selectable -> False]], "Input"]}]
